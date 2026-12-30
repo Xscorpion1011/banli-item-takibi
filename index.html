@@ -187,7 +187,7 @@ dialog{padding:20px 18px}
 
 <div class="en"><div id="kur" hidden>
   <svg class="ik" aria-hidden="true"><use href="#i-paylas"/></svg>
-  <div><h2>Önce ana ekrana ekle</h2><p>Safari'de Paylaş simgesine dokun, "Ana Ekrana Ekle"yi seç. Itemlerini oradan açtığın uygulamaya yaz: ana ekrandaki liste Safari'dekinden ayrı tutulur.</p></div>
+  <div><h2>Önce ana ekrana ekle</h2><p>Tarayıcında Paylaş simgesine dokun, "Ana Ekrana Ekle"yi seç. Itemlerini oradan açtığın uygulamaya yaz: ana ekrandaki liste tarayıcıdakinden ayrı tutulur.</p></div>
   <button id="kur-kapat" type="button" aria-label="Kapat"><svg class="ik"><use href="#i-carpi"/></svg></button>
 </div></div>
 
@@ -527,7 +527,13 @@ const ics=x=>['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Banli item takibi//TR',
 function hatirlat(x){
   $('ht-yazi').textContent=`${x.ad} için ban bitince (${tarih(x.bitis)}) takvimin seni uyarır.`;
   $('ht-g').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Ban bitiyor: '+x.ad)+`&dates=${takvim(x.bitis)}/${takvim(x.bitis+SA/2)}`;
-  $('ht-ics').onclick=()=>{$('hatirlat').close();dosyaVer('ban-bitiyor.ics',ics(x),'text/calendar').catch(()=>bildir('Takvim açılamadı. Google Takvim seçeneğini dene.'))};
+  $('ht-ics').onclick=()=>{$('hatirlat').close();
+    if(IOS&&(KURULU||/CriOS|GSA\//.test(navigator.userAgent))){ // Ana ekran uygulaması ve Chrome .ics açamıyor: sayfayı Safari'de aç
+      const u=new URL('takvim.html',location.href); u.hash=new URLSearchParams({ad:x.ad,t:x.bitis,kim:[x.no,x.satici].filter(Boolean).join(', ')});
+      setTimeout(()=>{if(!document.hidden)bildir('Safari açılmadıysa Hatırlat\'tan Google Takvim\'i seç.')},2500);
+      location.href='x-safari-'+u.href; return;
+    }
+    dosyaVer('ban-bitiyor.ics',ics(x),'text/calendar').catch(()=>bildir('Takvim açılamadı. Google Takvim seçeneğini dene.'))};
   $('hatirlat').showModal();
 }
 $('ht-g').onclick=$('ht-kapat').onclick=()=>$('hatirlat').close();

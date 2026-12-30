@@ -1,6 +1,6 @@
 // İnternet yokken de açılsın diye sayfayı ve yazı tiplerini saklar. Itemler burada tutulmaz.
-const DEPO = 'banli-item-1';
-const TEMEL = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
+const DEPO = 'banli-item-2';
+const TEMEL = ['./', 'takvim.html', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(DEPO).then(d => d.addAll(TEMEL)).then(() => self.skipWaiting()));
@@ -18,10 +18,12 @@ self.addEventListener('fetch', e => {
 
   // Sayfa: önce internet (güncel sürüm), olmazsa saklanan kopya
   if (r.mode === 'navigate') {
+    if (u.origin !== location.origin) return;
+    const ad = u.pathname.endsWith('/takvim.html') ? 'takvim.html' : './';
     e.respondWith(fetch(r).then(c => {
-      if (c.ok) { const k = c.clone(); e.waitUntil(caches.open(DEPO).then(d => d.put('./', k))); }
+      if (c.ok) { const k = c.clone(); e.waitUntil(caches.open(DEPO).then(d => d.put(ad, k))); }
       return c;
-    }).catch(() => caches.match('./')));
+    }).catch(() => caches.match(ad)));
     return;
   }
 

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Takvime ekle</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4a1b2e">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="icon-512.png">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:48px 20px;background:radial-gradient(900px 520px at 30% -8%,#5a2138,rgb(90 33 56/0) 70%) no-repeat,#2b0e1a;color:#fdf3ec;font:17px/1.5 system-ui,sans-serif;text-align:center}
+main{max-width:420px;margin:auto}img{width:84px;border-radius:20px}
+h1{font-size:30px;line-height:1.15;font-weight:600;margin:22px 0 8px;overflow-wrap:anywhere}p{color:#d0b1b0;margin:0 0 26px}
+a{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:12px;border-radius:26px;border:1px solid rgb(255 226 205/.3);color:#fdf3ec;text-decoration:none;font-weight:600}
+a.ana{border:0;color:#260c17;background:linear-gradient(170deg,#fdeccd,#e2b97f)}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-180.png" alt="">
+  <h1 id="ad">Bu bağlantıda item yok</h1>
+  <p id="zaman">Uygulamada itemin altındaki "Hatırlat"a basıp yeniden dene.</p>
+  <div id="yollar" hidden>
+    <a class="ana" id="y1">Takvime ekle</a>
+    <a id="y2">Açılmadıysa buna dokun</a>
+    <a id="y3">Google Takvim'e ekle</a>
+  </div>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const z=t=>new Date(t).toISOString().replace(/[-:]|\.\d{3}/g,'');
+const kac=s=>String(s).replace(/([\\;,])/g,'\\$1').replace(/\r?\n/g,'\\n');
+const katla=s=>{const a=[...s],p=[];for(let i=0;i<a.length;i+=34)p.push(a.slice(i,i+34).join(''));return p.join('\r\n ')};
+function kur(){
+  // Bilgi adresin # kısmından gelir; bu kısım sunucuya gönderilmez.
+  const q=new URLSearchParams(location.hash.slice(1)), ad=(q.get('ad')||'').slice(0,120), t=Number(q.get('t'));
+  if(!ad||!(t>0&&t<=4e12))return;
+  const bilgi=(q.get('kim')||'').slice(0,130), son=t+18e5;
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Banli item takibi//TR','METHOD:PUBLISH','BEGIN:VEVENT',
+    `UID:${t}-${Math.random().toString(36).slice(2)}@banli-item`,'DTSTAMP:'+z(Date.now()),'DTSTART:'+z(t),'DTEND:'+z(son),
+    'SUMMARY:'+kac('Ban bitiyor: '+ad),'DESCRIPTION:'+kac(bilgi),
+    'BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:PT0S','DESCRIPTION:'+kac('Banı bitti: '+ad),'END:VALARM','END:VEVENT','END:VCALENDAR'].map(katla).join('\r\n')+'\r\n';
+  $('ad').textContent=ad;
+  $('zaman').textContent='Ban bitişi: '+new Date(t).toLocaleString('tr-TR',{day:'numeric',month:'long',year:'numeric',weekday:'long',hour:'2-digit',minute:'2-digit'});
+  $('y1').href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+  $('y2').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(ics);
+  $('y3').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Ban bitiyor: '+ad)+`&dates=${z(t)}/${z(son)}`;
+  $('yollar').hidden=false;
+}
+kur(); addEventListener('hashchange',kur);
+}
+</script>
+</body>
+</html>
