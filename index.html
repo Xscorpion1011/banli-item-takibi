@@ -147,6 +147,10 @@ input::-webkit-date-and-time-value{text-align:left;margin:0}
 #hatirlat p{color:var(--mute);margin-top:10px;overflow-wrap:anywhere}
 #hatirlat div{display:grid;gap:10px;margin-top:22px}
 #hatirlat a{display:flex;align-items:center;justify-content:center}
+.oner{position:relative}
+#oneri{position:absolute;z-index:6;top:calc(100% + 6px);left:0;right:0;display:block;max-height:264px;overflow:auto;-webkit-overflow-scrolling:touch;padding:6px;border:1px solid var(--cizgi2);border-radius:14px;background:#4a1e31;box-shadow:0 22px 44px -8px rgb(0 0 0/.85)}
+#oneri li{display:block;min-height:44px;padding:10px 12px;border:0;border-radius:9px;background:none;box-shadow:none;font-size:15px;line-height:1.4;overflow-wrap:anywhere;cursor:pointer}
+#oneri li[aria-selected=true]{background:rgb(255 226 205/.16)}
 footer{border-top:1px solid var(--cizgi);padding-block:24px calc(32px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
 footer p{color:var(--mute);font-size:15px;max-width:56ch}
 footer div{display:flex;flex-wrap:wrap;gap:10px}
@@ -263,7 +267,7 @@ dialog{padding:20px 18px}
 <dialog id="pencere" aria-labelledby="p-baslik">
   <h2 id="p-baslik">Item ekle</h2>
   <form id="form" novalidate>
-    <div><label for="f-ad">Item adı</label><input id="f-ad" maxlength="120" autocomplete="off"></div>
+    <div><label for="f-ad">Item adı</label><div class="oner"><input id="f-ad" maxlength="120" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="oneri" aria-autocomplete="list" placeholder="Türkçe ya da İngilizce ara, örn. ak redline ft"><ul id="oneri" role="listbox" aria-label="Item önerileri" hidden></ul></div></div>
     <div class="iki">
       <div><label for="f-no">Satıcının numarası</label><input id="f-no" type="tel" maxlength="40" list="numaralar" placeholder="05xx xxx xx xx" autocomplete="off"></div>
       <div><label for="f-satici">Adı <small>(istersen)</small></label><input id="f-satici" maxlength="80" autocomplete="off"></div>
@@ -506,6 +510,90 @@ const depo={doc:(id=yeniId())=>({
   update:async g=>{const l=depoOku(),i=l.findIndex(x=>x.id===id);if(i<0)throw Error('yok');l[i]={...l[i],...g};depoYaz(l)},
   delete:async()=>depoYaz(depoOku().filter(x=>x.id!==id))
 })};
+
+/* Item arama: Skinslink fiyat aracındaki aramanın aynısı. Türkçe yazılsa da İngilizce ad kaydedilir. */
+let oneriKapat=()=>{};
+{
+  const WEAR={fn:'factory new',mw:'minimal wear',ft:'field tested',ww:'well worn',bs:'battle scarred',st:'stattrak'};
+  const WEAR_AR={fn:'fabrikadan yeni cikmis',mw:'az asinmis',ft:'gorevde kullanilmis',ww:'eskimis',bs:'savas gormus',st:'stattrak'};
+  const WEAR_TR={'Factory New':'Fabrikadan Yeni Çıkmış','Minimal Wear':'Az Aşınmış','Field-Tested':'Görevde Kullanılmış','Well-Worn':'Eskimiş','Battle-Scarred':'Savaş Görmüş'};
+  const EK=[['stattrak'],['souvenir','hatira'],['sticker','cikartma'],['graffiti','grafiti'],['charm','sus'],['patch','yama']];
+  const sade=s=>s.replace(/[ıİ]/g,'i').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const TR=new Map(); let ad=[],norm=[],trAd=[],trNorm=[],yuk=null,liste=[],sec=0,bekle=0;
+  function turkce(name){
+    const [,star='',st='',sv='',base,wear]=name.match(/^(★ )?(StatTrak™ )?(Souvenir )?(.*?)(?: \((Factory New|Minimal Wear|Field-Tested|Well-Worn|Battle-Scarred)\))?$/);
+    const seg=base.split(' | '), butun=TR.get(base);
+    const parca=s=>{
+      const t=TR.get(seg[0]+' | '+s), m=s.match(/^(.*) (\([^()]+\))$/);
+      if(t||!m)return t||s;
+      const p=TR.get(m[2]);
+      return (TR.get(seg[0]+' | '+m[1])||m[1])+' '+(p?`(${p})`:m[2]);
+    };
+    const govde=butun&&(seg.length===1||butun.includes(' | '))?butun:[TR.get(seg[0])||seg[0],...seg.slice(1).map(parca)].join(' | ');
+    return star+st+(sv&&'Hatıra ')+govde+(wear?` (${WEAR_TR[wear]})`:'');
+  }
+  const al=f=>fetch(f).then(r=>{if(!r.ok)throw Error(f);return r.text()});
+  function yukle(){
+    return yuk??=Promise.all([al('itemler.txt'),al('turkce.txt').catch(()=>'')]).then(([t,tr])=>{
+      for(const l of tr.split('\n')){const [en,tu]=l.trim().split('\t');if(tu)TR.set(en,tu.replace(/\\"/g,'"'))}
+      ad=t.split('\n').map(s=>s.trim()).filter(Boolean); norm=ad.map(sade);
+      if(TR.size){trAd=ad.map(turkce);trNorm=trAd.map(sade)}
+      if(document.activeElement===$('f-ad')&&$('f-ad').value)ara();
+    }).catch(()=>{yuk=null});
+  }
+  // Bütün kelimeleri içeren itemler; tam kelime, kelime başından daha değerli
+  function bul(metin,kel){
+    const v=[];let uyum=0;
+    metin.forEach((n,i)=>{
+      let puan=n.length,f=0; const s=' '+n+' ';
+      for(const w of kel){
+        const bas=s.includes(' '+w);
+        if(!bas&&!n.includes(w))return;
+        if(!bas)puan+=100;
+        f+=s.includes(' '+w+' ')?100:bas?1:0;
+      }
+      for(const e of EK)if(norm[i].includes(e[0])&&!kel.some(w=>e.some(x=>x.startsWith(w))))puan+=200;
+      if(f>uyum)uyum=f; v.push([puan,i]);
+    });
+    return{uyum,v:v.sort((a,b)=>a[0]-b[0]).slice(0,40).map(h=>h[1])};
+  }
+  function sonuc(q){
+    const y=sade(q).split(' ').filter(Boolean); if(!y.length)return[];
+    const goster=(v,m)=>v.map(i=>({ad:ad[i],yazi:m[i]}));
+    const en=bul(norm,y.map(w=>WEAR[w]||w)); if(!TR.size)return goster(en.v,ad);
+    const tr=bul(trNorm,y.map(w=>WEAR_AR[w]||w));
+    if(tr.v.length&&(!en.v.length||/[çğıöşüİ]/i.test(q)||tr.uyum>en.uyum))return goster(tr.v,trAd);
+    if(en.v.length)return goster(en.v,ad);
+    return goster(bul(norm.map((n,i)=>n+' '+trNorm[i]),y.map(w=>WEAR[w]||w)).v,ad);
+  }
+  function cizOneri(){
+    $('oneri').hidden=!liste.length; $('f-ad').setAttribute('aria-expanded',!!liste.length);
+    $('oneri').replaceChildren(...liste.map((o,i)=>{
+      const li=document.createElement('li'); li.id='on-'+i; li.setAttribute('role','option'); li.textContent=o.yazi;
+      li.onclick=()=>secti(o.ad); return li;
+    }));
+    isaretle();
+  }
+  function isaretle(){
+    [...$('oneri').children].forEach((li,i)=>li.setAttribute('aria-selected',i===sec));
+    const li=$('oneri').children[sec]; li?.scrollIntoView({block:'nearest'});
+    if(li)$('f-ad').setAttribute('aria-activedescendant',li.id);else $('f-ad').removeAttribute('aria-activedescendant');
+  }
+  oneriKapat=()=>{clearTimeout(bekle);liste=[];cizOneri()};
+  const secti=n=>{$('f-ad').value=n;oneriKapat();hataGoster('')};
+  const ara=()=>{sec=0;liste=sonuc($('f-ad').value);cizOneri()};
+  $('oneri').onmousedown=e=>e.preventDefault();
+  $('f-ad').onfocus=yukle;
+  $('f-ad').oninput=()=>{yukle();clearTimeout(bekle);bekle=setTimeout(ara,90)};
+  $('f-ad').onblur=()=>oneriKapat();
+  $('f-ad').onkeydown=e=>{
+    if(!liste.length)return;
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){sec=(sec+(e.key==='ArrowDown'?1:-1)+liste.length)%liste.length;isaretle();e.preventDefault()}
+    else if(e.key==='Enter'){secti(liste[sec].ad);e.preventDefault()}
+    else if(e.key==='Escape'){oneriKapat();e.preventDefault();e.stopPropagation()}
+  };
+  $('pencere').addEventListener('close',()=>oneriKapat());
+}
 
 /* Dosya ve takvim */
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);

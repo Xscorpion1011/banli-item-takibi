@@ -1,0 +1,3352 @@
+'Blueberries' Buckshot | NSWC SEAL	\"Yaban Mersini\" Saçma | NSWC SEAL
+'Medium Rare' Crasswater | Guerrilla Warfare	\"Orta Pişmiş\" Crasswater | Gerilla Savaşı
+'The Doctor' Romanov | Sabre	\"Doktor\" Romanov | Sabre
+'Two Times' McCoy | TACP Cavalry	\"Çift Dikiş\" McCoy | TACP Süvarisi
+'Two Times' McCoy | USAF TACP	\"Çift Dikiş\" McCoy | USAF TACP
+(Battle Green)	Savaş Yeşili
+(Bazooka Pink)	Bazuka Pembesi
+(Blood Red)	Kan Kırmızısı
+(Brick Red)	Tuğla Kırmızısı
+(Cash Green)	Nakit Yeşili
+(Desert Amber)	Çöl Kızılı
+(Dust Brown)	Toz Kahverengi
+(Frog Green)	Kaplumbağa Yeşili
+(Jungle Green)	Orman Yeşili
+(Monarch Blue)	Kral Kelebeği Mavisi
+(Monster Purple)	Canavar Moru
+(Princess Pink)	Prenses Pembesi
+(SWAT Blue)	SWAT Mavisi
+(Shark White)	Köpekbalığı Beyazı
+(Tiger Orange)	Kaplan Turuncusu
+(Tracer Yellow)	İz Sarısı
+(Violent Violet)	Şiddetli Menekşe
+(War Pig Pink)	Pembe Savaş Domuzu
+(Wire Blue)	Kablo Mavisi
+10 Year Birthday Sticker Capsule	10. Yaş Günü Çıkartma Kapsülü
+1st Lieutenant Farlow | SWAT	Üsteğmen Farlow | SWAT
+2020 RMR Challengers	Meydan Okuyanlar | 2020 RMR
+2020 RMR Contenders	Mücadeleciler | 2020 RMR
+2020 RMR Legends	Efsaneler | 2020 RMR
+2021 Community Sticker Capsule	2021 Topluluk Çıkartma Kapsülü
+3rd Commando Company | KSK	3. Komando Bölüğü | KSK
+AK-47 | Aphrodite	Afrodit
+AK-47 | Aquamarine Revenge	Akuamarin İntikam
+AK-47 | B the Monster	Canavar B
+AK-47 | Baroque Purple	Barok Moru
+AK-47 | Black Laminate	Siyah Laminant
+AK-47 | Bloodsport	Avcılık Sporu
+AK-47 | Blue Laminate	Mavi Laminant
+AK-47 | Breakthrough	Atılım
+AK-47 | Cartel	Kartel
+AK-47 | Case Hardened	Sertleştirilmiş Kasa
+AK-47 | Consequence of the Jinn	Cinin Alâmetleri
+AK-47 | Crane Flight	Uçan Turna
+AK-47 | Crossfade	Çapraz Geçiş
+AK-47 | Elite Build	Seçkin Yapım
+AK-47 | Emerald Pinstripe	Zümrüt Çizgili
+AK-47 | Fire Serpent	Ateş Yılanı
+AK-47 | First Class	Birinci Sınıf
+AK-47 | Fuel Injector	Yakıt Enjektörü
+AK-47 | Gold Arabesque	Altın Arabesk
+AK-47 | Green Laminate	Yeşil Laminant
+AK-47 | Head Shot	Kafadan Vuruş
+AK-47 | Hydroponic	Hidroponik
+AK-47 | Ice Coaled	Buz Kaplamalı
+AK-47 | Inheritance	Miras
+AK-47 | Jet Set	Zengin Sınıfı
+AK-47 | Jungle Spray	Orman Spreyi
+AK-47 | Legion of Anubis	Anubis'in Lejyonu
+AK-47 | Midnight Laminate	Geceyarısı Boyası
+AK-47 | Neon Revolution	Neon Devrimi
+AK-47 | Neon Rider	Neon Sürücü
+AK-47 | Nightwish	Gece Uykusu
+AK-47 | Nouveau Rouge	Yeni Kızıl
+AK-47 | Olive Polycam	Zeytin Kamuflaj
+AK-47 | Phantom Disruptor	Hayalet Bozguncu
+AK-47 | Point Disarray	Kargaşa Noktası
+AK-47 | Predator	Yırtıcı
+AK-47 | Rat Rod	Yarış Faresi
+AK-47 | Red Laminate	Kırmızı Laminant
+AK-47 | Redline	Kırmızı Çizgi
+AK-47 | Safari Mesh	Safari Ağı
+AK-47 | Safety Net	Emniyet Ağı
+AK-47 | Searing Rage	Kavurucu Öfke
+AK-47 | Slate	Simsiyah
+AK-47 | Steel Delta	Çelik Delta
+AK-47 | The Empress	İmparatoriçe
+AK-47 | The Oligarch	Oligark
+AK-47 | The Outsiders	Dışlanmışlar
+AK-47 | Uncharted	Keşfedilmemiş
+AK-47 | VariCamo Grey	Gri Vari Kamuflaj
+AK-47 | Vulcan	Vulkan
+AK-47 | Wasteland Rebel	Çöl İsyancısı
+AK-47 | Wild Lotus	Yabani Lotus
+AK-47 | Wintergreen	Kış Yeşili
+AK-47 | X-Ray	Röntgen
+AUG | Akihabara Accept	Akihabara Benimsemesi
+AUG | Amber Fade	Solgun Sarı
+AUG | Amber Slipstream	Kehribar Rüzgârı
+AUG | Anodized Navy	Eloksal Donanma
+AUG | Arctic Wolf	Kutup Kurdu
+AUG | Aristocrat	Aristokrat
+AUG | Bengal Tiger	Bengal Kaplanı
+AUG | Carved Jade	Oyulmuş Yeşim
+AUG | Chameleon	Bukalemun
+AUG | Colony	Koloni
+AUG | Commando Company	Komando Bölüğü
+AUG | Condemned	Mahkûm
+AUG | Contractor	Paralı Asker
+AUG | Copperhead	Bakır Kafalı
+AUG | Creep	Kâbus
+AUG | Daedalus	Daidalus
+AUG | Eye of Zapems	Zapems'in Gözü
+AUG | Flame Jörmungandr	Turuncu Jörmungandr
+AUG | Fleet Flock	Filo Yığını
+AUG | Hot Rod	Sıcak Güç
+AUG | Lapis Lazuli	Lacivert Taş
+AUG | Lil' Pig	Küçük Domuzcuk
+AUG | Luxe Trim	Lüks Kıyafet
+AUG | Midnight Lily	Gece Yarısı Zambağı
+AUG | Navy Murano	Lacivert Murano
+AUG | Plague	Veba
+AUG | Radiation Hazard	Radyasyon Tehlikesi
+AUG | Random Access	Rastgele Erişim
+AUG | Sand Storm	Kum Fırtınası
+AUG | Signal Scanner	Sinyal Tarayıcı
+AUG | Snake Pit	Yılan Çukuru
+AUG | Spalted Wood	Kuru Ahşap
+AUG | Steel Sentinel	Çelik Nöbetçi
+AUG | Storm	Fırtına
+AUG | Surveillance	Gözetleme
+AUG | Sweeper	Tarayıcı
+AUG | Tom Cat	Haylaz Kedi
+AUG | Torque	Tork
+AUG | Trigger Discipline	Tetik Disiplini
+AUG | Triqua	Üç Kenarlı
+AUG | Wings	Kanatlar
+AWP | Arsenic Spill	Arsenik Dökülmesi
+AWP | Black Box	Kara Kutu
+AWP | Black Nile	Kara Nil
+AWP | Capillary	Kılcal Damar
+AWP | Chromatic Aberration	Renk Sapmaları
+AWP | Chrome Cannon	Krom Topu
+AWP | Containment Breach	Karantinadan Kaçış
+AWP | Corticera	Mercan Ağacı
+AWP | Desert Hydra	Çöl Hidrası
+AWP | Dragon Lore	Bilgin Ejderha
+AWP | Duality	İkililik
+AWP | Electric Hive	Elektrikli Kovan
+AWP | Elite Build	Seçkin Yapım
+AWP | Exoskeleton	Dış İskelet
+AWP | Exothermic	Ekzotermik
+AWP | Fade	Solgun
+AWP | Fever Dream	Hezeyan
+AWP | Graphite	Grafit
+AWP | Green Energy	Yeşil Enerji
+AWP | Hyper Beast	Hiper Canavar
+AWP | Ice Coaled	Buz Kaplamalı
+AWP | Lightning Strike	Yıldırım Çarpması
+AWP | Mortis	Ölüm
+AWP | PAW	PATİ
+AWP | POP AWP	Gazlı AWP
+AWP | Pink DDPAT	Pembe DDPAT
+AWP | Pit Viper	Çıngıraklı Yılan
+AWP | Queen's Gambit	Kraliçenin Fermanı
+AWP | Redline	Kırmızı Çizgi
+AWP | Safari Mesh	Safari Ağı
+AWP | Silk Tiger	İpek Kaplan
+AWP | Snake Camo	Yılan Kamuflaj
+AWP | Sovereign Flame	Hükûmran Ateş
+AWP | Sun in Leo	Aslan'daki Güneş
+AWP | The Prince	Prens
+AWP | Wildfire	Yaban Ateşi
+AWP | Worm God	Solucan Tanrısı
+Aces High Pin	Maça Ası Broşu
+Alyx Pin	Alyx Broşu
+Ambush Sticker Capsule	Pusu Çıkartma Kapsülü
+Antwerp 2022 Ancient Souvenir Package	Antwerp 2022 Ancient Hatıra Paketi
+Antwerp 2022 Challengers Autograph Capsule	Antwerp 2022 Meydan Okuyanlar İmza Kapsülü
+Antwerp 2022 Challengers Sticker Capsule	Antwerp 2022 Meydan Okuyanlar Çıkartma Kapsülü
+Antwerp 2022 Champions Autograph Capsule	Antwerp 2022 Şampiyonlar İmza Kapsülü
+Antwerp 2022 Contenders Autograph Capsule	Antwerp 2022 Mücadeleciler İmza Kapsülü
+Antwerp 2022 Contenders Sticker Capsule	Antwerp 2022 Mücadeleciler Çıkartma Kapsülü
+Antwerp 2022 Dust II Souvenir Package	Antwerp 2022 Dust II Hatıra Paketi
+Antwerp 2022 Inferno Souvenir Package	Antwerp 2022 Inferno Hatıra Paketi
+Antwerp 2022 Legends Autograph Capsule	Antwerp 2022 Efsaneler İmza Kapsülü
+Antwerp 2022 Legends Sticker Capsule	Antwerp 2022 Efsaneler Çıkartma Kapsülü
+Antwerp 2022 Mirage Souvenir Package	Antwerp 2022 Mirage Hatıra Paketi
+Antwerp 2022 Nuke Souvenir Package	Antwerp 2022 Nuke Hatıra Paketi
+Antwerp 2022 Overpass Souvenir Package	Antwerp 2022 Overpass Hatıra Paketi
+Antwerp 2022 Vertigo Souvenir Package	Antwerp 2022 Vertigo Hatıra Paketi
+Antwerp 2022 Viewer Pass	Antwerp 2022 İzleyici Bileti
+Antwerp 2022 Viewer Pass + 3 Souvenir Tokens	Antwerp 2022 İzleyici Bileti + 3 Hatıra Paketi Jetonu
+Anubis Collection Package	Anubis Koleksiyon Paketi
+Arno The Overgrown | Guerrilla Warfare	Azman Arno | Gerilla Savaşı
+Atlanta 2017 Cache Souvenir Package	Atlanta 2017 Cache Hatıra Paketi
+Atlanta 2017 Cobblestone Souvenir Package	Atlanta 2017 Cobblestone Hatıra Paketi
+Atlanta 2017 Dust II Souvenir Package	Atlanta 2017 Dust II Hatıra Paketi
+Atlanta 2017 Mirage Souvenir Package	Atlanta 2017 Mirage Hatıra Paketi
+Atlanta 2017 Nuke Souvenir Package	Atlanta 2017 Nuke Hatıra Paketi
+Atlanta 2017 Overpass Souvenir Package	Atlanta 2017 Overpass Hatıra Paketi
+Atlanta 2017 Train Souvenir Package	Atlanta 2017 Train Hatıra Paketi
+Audience Participation Parcel	Seyirci Katılım Paketi
+Austin 2025 Ancient Souvenir Highlight Package	Austin 2025 Ancient Önemli An Hatıra Paketi
+Austin 2025 Ancient Souvenir Package	Austin 2025 Ancient Hatıra Paketi
+Austin 2025 Anubis Souvenir Highlight Package	Austin 2025 Anubis Önemli An Hatıra Paketi
+Austin 2025 Anubis Souvenir Package	Austin 2025 Anubis Hatıra Paketi
+Austin 2025 Challengers Autograph Capsule	Austin 2025 Meydan Okuyanlar İmza Kapsülü
+Austin 2025 Challengers Sticker Capsule	Austin 2025 Meydan Okuyanlar Çıkartma Kapsülü
+Austin 2025 Champions Autograph Capsule	Austin 2025 Şampiyonlar İmza Kapsülü
+Austin 2025 Contenders Autograph Capsule	Austin 2025 Mücadeleciler İmza Kapsülü
+Austin 2025 Contenders Sticker Capsule	Austin 2025 Mücadeleciler Çıkartma Kapsülü
+Austin 2025 Dust II Souvenir Highlight Package	Austin 2025 Dust II Önemli An Hatıra Paketi
+Austin 2025 Dust II Souvenir Package	Austin 2025 Dust II Hatıra Paketi
+Austin 2025 Inferno Souvenir Highlight Package	Austin 2025 Inferno Önemli An Hatıra Paketi
+Austin 2025 Inferno Souvenir Package	Austin 2025 Inferno Hatıra Paketi
+Austin 2025 Legends Autograph Capsule	Austin 2025 Efsaneler İmza Kapsülü
+Austin 2025 Legends Sticker Capsule	Austin 2025 Efsaneler Çıkartma Kapsülü
+Austin 2025 Mirage Souvenir Highlight Package	Austin 2025 Mirage Önemli An Hatıra Paketi
+Austin 2025 Mirage Souvenir Package	Austin 2025 Mirage Hatıra Paketi
+Austin 2025 Nuke Souvenir Highlight Package	Austin 2025 Nuke Önemli An Hatıra Paketi
+Austin 2025 Nuke Souvenir Package	Austin 2025 Nuke Hatıra Paketi
+Austin 2025 Train Souvenir Highlight Package	Austin 2025 Train Önemli An Hatıra Paketi
+Austin 2025 Train Souvenir Package	Austin 2025 Train Hatıra Paketi
+Austin 2025 Viewer Pass	Austin 2025 İzleyici Bileti
+Austin 2025 Viewer Pass + 3 Souvenir Tokens	Austin 2025 İzleyici Bileti + 3 Hatıra Paketi Jetonu
+Autograph Capsule | Astralis | Atlanta 2017	İmza Kapsülü | Astralis | Atlanta 2017
+Autograph Capsule | Astralis | Cologne 2016	İmza Kapsülü | Astralis | Köln 2016
+Autograph Capsule | Astralis | MLG Columbus 2016	İmza Kapsülü | Astralis | MLG Columbus 2016
+Autograph Capsule | Challengers (Foil) | Atlanta 2017	İmza Kapsülü | Meydan Okuyanlar (Parlak) | Atlanta 2017
+Autograph Capsule | Challengers (Foil) | Cluj-Napoca 2015	İmza Kapsülü | Meydan Okuyanlar (Parlak) | Kaloşvar 2015
+Autograph Capsule | Challengers (Foil) | Cologne 2016	İmza Kapsülü | Meydan Okuyanlar (Parlak) | Köln 2016
+Autograph Capsule | Challengers (Foil) | MLG Columbus 2016	İmza Kapsülü | Meydan Okuyanlar (Parlak) | MLG Columbus 2016
+Autograph Capsule | Cloud9 G2A | Cologne 2015	İmza Kapsülü | Cloud9 G2A | Köln 2015
+Autograph Capsule | Cloud9 | Cluj-Napoca 2015	İmza Kapsülü | Cloud9 | Kaloşvar 2015
+Autograph Capsule | Cloud9 | MLG Columbus 2016	İmza Kapsülü | Cloud9 | MLG Columbus 2016
+Autograph Capsule | Counter Logic Gaming | Cluj-Napoca 2015	İmza Kapsülü | Counter Logic Gaming | Kaloşvar 2015
+Autograph Capsule | Counter Logic Gaming | Cologne 2015	İmza Kapsülü | Counter Logic Gaming | Köln 2015
+Autograph Capsule | Counter Logic Gaming | Cologne 2016	İmza Kapsülü | Counter Logic Gaming | Köln 2016
+Autograph Capsule | Counter Logic Gaming | MLG Columbus 2016	İmza Kapsülü | Counter Logic Gaming | MLG Columbus 2016
+Autograph Capsule | FaZe Clan | Atlanta 2017	İmza Kapsülü | FaZe Clan | Atlanta 2017
+Autograph Capsule | FaZe Clan | Cologne 2016	İmza Kapsülü | FaZe Clan | Köln 2016
+Autograph Capsule | FaZe Clan | MLG Columbus 2016	İmza Kapsülü | FaZe Clan | MLG Columbus 2016
+Autograph Capsule | Flipsid3 Tactics | Atlanta 2017	İmza Kapsülü | Flipsid3 Tactics | Atlanta 2017
+Autograph Capsule | Flipsid3 Tactics | Cluj-Napoca 2015	İmza Kapsülü | Flipsid3 Tactics | Kaloşvar 2015
+Autograph Capsule | Flipsid3 Tactics | Cologne 2015	İmza Kapsülü | Flipsid3 Tactics | Köln 2015
+Autograph Capsule | Flipsid3 Tactics | Cologne 2016	İmza Kapsülü | Flipsid3 Tactics | Köln 2016
+Autograph Capsule | Flipsid3 Tactics | MLG Columbus 2016	İmza Kapsülü | Flipsid3 Tactics | MLG Columbus 2016
+Autograph Capsule | Fnatic | Atlanta 2017	İmza Kapsülü | Fnatic | Atlanta 2017
+Autograph Capsule | Fnatic | Cluj-Napoca 2015	İmza Kapsülü | Fnatic | Kaloşvar 2015
+Autograph Capsule | Fnatic | Cologne 2015	İmza Kapsülü | Fnatic | Köln 2015
+Autograph Capsule | Fnatic | Cologne 2016	İmza Kapsülü | Fnatic | Köln 2016
+Autograph Capsule | Fnatic | MLG Columbus 2016	İmza Kapsülü | Fnatic | MLG Columbus 2016
+Autograph Capsule | G2 Esports | Atlanta 2017	İmza Kapsülü | G2 Esports | Atlanta 2017
+Autograph Capsule | G2 Esports | Cluj-Napoca 2015	İmza Kapsülü | G2 Esports | Kaloşvar 2015
+Autograph Capsule | G2 Esports | Cologne 2016	İmza Kapsülü | G2 Esports | Köln 2016
+Autograph Capsule | G2 Esports | MLG Columbus 2016	İmza Kapsülü | G2 Esports | MLG Columbus 2016
+Autograph Capsule | GODSENT | Atlanta 2017	İmza Kapsülü | GODSENT | Atlanta 2017
+Autograph Capsule | Gambit Gaming | Atlanta 2017	İmza Kapsülü | Gambit Gaming | Atlanta 2017
+Autograph Capsule | Gambit Gaming | Cologne 2016	İmza Kapsülü | Gambit Gaming | Köln 2016
+Autograph Capsule | Gambit Gaming | MLG Columbus 2016	İmza Kapsülü | Gambit Gaming | MLG Columbus 2016
+Autograph Capsule | Group A (Foil) | Cologne 2015	İmza Kapsülü | Grup A (Parlak) | Köln 2015
+Autograph Capsule | Group B (Foil) | Cologne 2015	İmza Kapsülü | Grup B (Parlak) | Köln 2015
+Autograph Capsule | Group C (Foil) | Cologne 2015	İmza Kapsülü | Grup C (Parlak) | Köln 2015
+Autograph Capsule | Group D (Foil) | Cologne 2015	İmza Kapsülü | Grup D (Parlak) | Köln 2015
+Autograph Capsule | HellRaisers | Atlanta 2017	İmza Kapsülü | HellRaisers | Atlanta 2017
+Autograph Capsule | Legends (Foil) | Atlanta 2017	İmza Kapsülü | Efsaneler (Parlak) | Atlanta 2017
+Autograph Capsule | Legends (Foil) | Cluj-Napoca 2015	İmza Kapsülü | Efsaneler (Parlak) | Kaloşvar 2015
+Autograph Capsule | Legends (Foil) | Cologne 2016	İmza Kapsülü | Efsaneler (Parlak) | Köln 2016
+Autograph Capsule | Legends (Foil) | MLG Columbus 2016	İmza Kapsülü | Efsaneler (Parlak) | MLG Columbus 2016
+Autograph Capsule | Luminosity Gaming | Cluj-Napoca 2015	İmza Kapsülü | Luminosity Gaming | Kaloşvar 2015
+Autograph Capsule | Luminosity Gaming | Cologne 2015	İmza Kapsülü | Luminosity Gaming | Köln 2015
+Autograph Capsule | Luminosity Gaming | MLG Columbus 2016	İmza Kapsülü | Luminosity Gaming | MLG Columbus 2016
+Autograph Capsule | Natus Vincere | Atlanta 2017	İmza Kapsülü | Natus Vincere | Atlanta 2017
+Autograph Capsule | Natus Vincere | Cluj-Napoca 2015	İmza Kapsülü | Natus Vincere | Kaloşvar 2015
+Autograph Capsule | Natus Vincere | Cologne 2015	İmza Kapsülü | Natus Vincere | Köln 2015
+Autograph Capsule | Natus Vincere | Cologne 2016	İmza Kapsülü | Natus Vincere | Köln 2016
+Autograph Capsule | Natus Vincere | MLG Columbus 2016	İmza Kapsülü | Natus Vincere | MLG Columbus 2016
+Autograph Capsule | Ninjas in Pyjamas | Cluj-Napoca 2015	İmza Kapsülü | Ninjas in Pyjamas | Kaloşvar 2015
+Autograph Capsule | Ninjas in Pyjamas | Cologne 2015	İmza Kapsülü | Ninjas in Pyjamas | Köln 2015
+Autograph Capsule | Ninjas in Pyjamas | Cologne 2016	İmza Kapsülü | Ninjas in Pyjamas | Köln 2016
+Autograph Capsule | Ninjas in Pyjamas | MLG Columbus 2016	İmza Kapsülü | Ninjas in Pyjamas | MLG Columbus 2016
+Autograph Capsule | North | Atlanta 2017	İmza Kapsülü | North | Atlanta 2017
+Autograph Capsule | OpTic Gaming | Atlanta 2017	İmza Kapsülü | OpTic Gaming | Atlanta 2017
+Autograph Capsule | OpTic Gaming | Cologne 2016	İmza Kapsülü | OpTic Gaming | Köln 2016
+Autograph Capsule | Renegades | Cologne 2015	İmza Kapsülü | Renegades | Köln 2015
+Autograph Capsule | SK Gaming | Atlanta 2017	İmza Kapsülü | SK Gaming | Atlanta 2017
+Autograph Capsule | SK Gaming | Cologne 2016	İmza Kapsülü | SK Gaming | Köln 2016
+Autograph Capsule | Splyce | MLG Columbus 2016	İmza Kapsülü | Splyce | MLG Columbus 2016
+Autograph Capsule | Team Dignitas | Cluj-Napoca 2015	İmza Kapsülü | Team Dignitas | Kaloşvar 2015
+Autograph Capsule | Team Dignitas | Cologne 2016	İmza Kapsülü | Team Dignitas | Köln 2016
+Autograph Capsule | Team EnVyUs | Atlanta 2017	İmza Kapsülü | Team EnVyUs | Atlanta 2017
+Autograph Capsule | Team EnVyUs | Cluj-Napoca 2015	İmza Kapsülü | Team EnVyUs | Kaloşvar 2015
+Autograph Capsule | Team EnVyUs | Cologne 2015	İmza Kapsülü | Team EnVyUs | Köln 2015
+Autograph Capsule | Team EnVyUs | Cologne 2016	İmza Kapsülü | Team EnVyUs | Köln 2016
+Autograph Capsule | Team EnVyUs | MLG Columbus 2016	İmza Kapsülü | Team EnVyUs | MLG Columbus 2016
+Autograph Capsule | Team Immunity | Cologne 2015	İmza Kapsülü | Team Immunity | Köln 2015
+Autograph Capsule | Team Kinguin | Cologne 2015	İmza Kapsülü | Team Kinguin | Köln 2015
+Autograph Capsule | Team Liquid | Atlanta 2017	İmza Kapsülü | Team Liquid | Atlanta 2017
+Autograph Capsule | Team Liquid | Cluj-Napoca 2015	İmza Kapsülü | Team Liquid | Kaloşvar 2015
+Autograph Capsule | Team Liquid | Cologne 2016	İmza Kapsülü | Team Liquid | Köln 2016
+Autograph Capsule | Team Liquid | MLG Columbus 2016	İmza Kapsülü | Team Liquid | MLG Columbus 2016
+Autograph Capsule | Team SoloMid | Cluj-Napoca 2015	İmza Kapsülü | Team SoloMid | Kaloşvar 2015
+Autograph Capsule | Team SoloMid | Cologne 2015	İmza Kapsülü | Team SoloMid | Köln 2015
+Autograph Capsule | Team eBettle | Cologne 2015	İmza Kapsülü | Team eBettle | Köln 2015
+Autograph Capsule | Titan | Cluj-Napoca 2015	İmza Kapsülü | Titan | Kaloşvar 2015
+Autograph Capsule | Titan | Cologne 2015	İmza Kapsülü | Titan | Köln 2015
+Autograph Capsule | Vexed Gaming | Cluj-Napoca 2015	İmza Kapsülü | Vexed Gaming | Kaloşvar 2015
+Autograph Capsule | Virtus.Pro | Atlanta 2017	İmza Kapsülü | Virtus.Pro | Atlanta 2017
+Autograph Capsule | Virtus.Pro | Cluj-Napoca 2015	İmza Kapsülü | Virtus.Pro | Kaloşvar 2015
+Autograph Capsule | Virtus.Pro | Cologne 2015	İmza Kapsülü | Virtus.Pro | Köln 2015
+Autograph Capsule | Virtus.Pro | Cologne 2016	İmza Kapsülü | Virtus.Pro | Köln 2016
+Autograph Capsule | Virtus.Pro | MLG Columbus 2016	İmza Kapsülü | Virtus.Pro | MLG Columbus 2016
+Autograph Capsule | mousesports | Atlanta 2017	İmza Kapsülü | mousesports | Atlanta 2017
+Autograph Capsule | mousesports | Cluj-Napoca 2015	İmza Kapsülü | mousesports | Kaloşvar 2015
+Autograph Capsule | mousesports | Cologne 2015	İmza Kapsülü | mousesports | Köln 2015
+Autograph Capsule | mousesports | Cologne 2016	İmza Kapsülü | mousesports | Köln 2016
+Autograph Capsule | mousesports | MLG Columbus 2016	İmza Kapsülü | mousesports | MLG Columbus 2016
+B Squadron Officer | SAS	B Bölüğü Subayı | SAS
+Baggage Pin	Baggage Broşu
+Battlefield 2042 Sticker Capsule	Battlefield 2042 Çıkartma Kapsülü
+Bayonet | Autotronic	Ototronik
+Bayonet | Black Laminate	Siyah Laminant
+Bayonet | Blue Steel	Mavi Çelik
+Bayonet | Boreal Forest	Kuzey Ormanı
+Bayonet | Bright Water	Parlak Su
+Bayonet | Case Hardened	Sertleştirilmiş Kasa
+Bayonet | Crimson Web	Kızıl Ağ
+Bayonet | Damascus Steel	Şam Çeliği
+Bayonet | Fade	Solgun
+Bayonet | Forest DDPAT	Orman DDPAT
+Bayonet | Freehand	Boşel
+Bayonet | Lore	Mazi
+Bayonet | Marble Fade	Solgun Mermer
+Bayonet | Night	Gece
+Bayonet | Rust Coat	Pas Kaplı
+Bayonet | Safari Mesh	Safari Ağı
+Bayonet | Scorched	Alazlanmış
+Bayonet | Slaughter	Katliam
+Bayonet | Stained	Lekeli
+Bayonet | Tiger Tooth	Kaplan Dişi
+Bayonet | Ultraviolet	Morötesi
+Bayonet | Urban Masked	Gizli Şehir
+Berlin 2019 Dust II Souvenir Package	Berlin 2019 Dust II Hatıra Paketi
+Berlin 2019 Inferno Souvenir Package	Berlin 2019 Inferno Hatıra Paketi
+Berlin 2019 Legends Autograph Capsule	Berlin 2019 Efsaneleri İmza Kapsülü
+Berlin 2019 Minor Challengers Autograph Capsule	Berlin 2019 Minör Meydan Okuyanları İmza Kapsülü
+Berlin 2019 Mirage Souvenir Package	Berlin 2019 Mirage Hatıra Paketi
+Berlin 2019 Nuke Souvenir Package	Berlin 2019 Nuke Hatıra Paketi
+Berlin 2019 Overpass Souvenir Package	Berlin 2019 Overpass Hatıra Paketi
+Berlin 2019 Returning Challengers Autograph Capsule	Berlin 2019 Geri Dönen Meydan Okuyanlar İmza Kapsülü
+Berlin 2019 Train Souvenir Package	Berlin 2019 Train Hatıra Paketi
+Berlin 2019 Vertigo Souvenir Package	Berlin 2019 Vertigo Hatıra Paketi
+Berlin 2019 Viewer Pass	Berlin 2019 İzleyici Bileti
+Berlin 2019 Viewer Pass + 3 Souvenir Tokens	Berlin 2019 İzleyici Bileti + 3 Hatıra Paketi Jetonu
+Bestiary Capsule	Yaratık Ansiklopedisi Kapsülü
+Bio-Haz Specialist | SWAT	Biyolojik Tehlike Uzmanı | SWAT
+Black Mesa Pin	Black Mesa Broşu
+Blackwolf | Sabre	Kara Kurt | Sabre
+Bloodhound Gloves	Kan Tazısı Eldivenleri
+Bloodhound Gloves | Bronzed	Bronzlaştırılmış
+Bloodhound Gloves | Charred	Alazlanmış
+Bloodhound Gloves | Guerrilla	Gerilla
+Bloodhound Gloves | Snakebite	Yılan Isırığı
+Bloodhound Pin	Kan Tazısı Broşu
+Bloody Darryl The Strapped | The Professionals	Meteliksiz Kanlı Darryl | Profesyoneller
+Boston 2018 Attending Legends Autograph Capsule	2018 Boston Turnuvanın Efsaneleri İmza Kapsülü
+Boston 2018 Cache Souvenir Package	Boston 2018 Cache Hatıra Paketi
+Boston 2018 Cobblestone Souvenir Package	Boston 2018 Cobblestone Hatıra Paketi
+Boston 2018 Inferno Souvenir Package	Boston 2018 Inferno Hatıra Paketi
+Boston 2018 Legends Autograph Capsule	Boston 2018 Efsaneler İmza Kapsülü
+Boston 2018 Minor Challengers Autograph Capsule	Boston 2018 Minör Meydan Okuyucuları İmza Kapsülü
+Boston 2018 Minor Challengers with Flash Gaming Autograph Capsule	Flash Gaming ile birlikte Boston 2018 Minor Meydan Okuyanlar İmza Kapsülü
+Boston 2018 Mirage Souvenir Package	Boston 2018 Mirage Hatıra Paketi
+Boston 2018 Nuke Souvenir Package	Boston 2018 Nuke Hatıra Paketi
+Boston 2018 Overpass Souvenir Package	Boston 2018 Overpass Hatıra Paketi
+Boston 2018 Returning Challengers Autograph Capsule	Boston 2018 Geri Dönen Meydan Okuyanlar İmza Kapsülü
+Boston 2018 Train Souvenir Package	Boston 2018 Train Hatıra Paketi
+Bowie Knife	Bowie Bıçağı
+Bowie Knife | Autotronic	Ototronik
+Bowie Knife | Black Laminate	Siyah Laminant
+Bowie Knife | Blue Steel	Mavi Çelik
+Bowie Knife | Boreal Forest	Kuzey Ormanı
+Bowie Knife | Bright Water	Parlak Su
+Bowie Knife | Case Hardened	Sertleştirilmiş Kasa
+Bowie Knife | Crimson Web	Kızıl Ağ
+Bowie Knife | Damascus Steel	Şam Çeliği
+Bowie Knife | Fade	Solgun
+Bowie Knife | Forest DDPAT	Orman DDPAT
+Bowie Knife | Freehand	Boşel
+Bowie Knife | Lore	Mazi
+Bowie Knife | Marble Fade	Solgun Mermer
+Bowie Knife | Night	Gece
+Bowie Knife | Rust Coat	Pas Kaplı
+Bowie Knife | Safari Mesh	Safari Ağı
+Bowie Knife | Scorched	Alazlanmış
+Bowie Knife | Slaughter	Katliam
+Bowie Knife | Stained	Lekeli
+Bowie Knife | Tiger Tooth	Kaplan Dişi
+Bowie Knife | Ultraviolet	Morötesi
+Bowie Knife | Urban Masked	Gizli Şehir
+Bravo Pin	Bravo Broşu
+Brigadier General Pin	Tuğgeneral Broşu
+Broken Fang Gloves	Kırık Diş Eldivenleri
+Broken Fang Gloves | Jade	Yeşim
+Broken Fang Gloves | Needle Point	İğne Ucu
+Broken Fang Gloves | Unhinged	Gevşek Çene
+Broken Fang Gloves | Yellow-banded	Sarı Çizgili
+Buckshot | NSWC SEAL	Saçma | NSWC SEAL
+Budapest 2025 Ancient Souvenir Highlight Package	Budapeşte 2025 Ancient Önemli An Hatıra Paketi
+Budapest 2025 Ancient Souvenir Package	Budapeşte 2025 Ancient Hatıra Paketi
+Budapest 2025 Challengers Autograph Capsule	Budapeşte 2025 Meydan Okuyanlar İmza Kapsülü
+Budapest 2025 Challengers Sticker Capsule	Budapeşte 2025 Meydan Okuyanlar Çıkartma Kapsülü
+Budapest 2025 Champions Autograph Capsule	Budapeşte 2025 Şampiyonlar İmza Kapsülü
+Budapest 2025 Contenders Autograph Capsule	Budapeşte 2025 Mücadeleciler İmza Kapsülü
+Budapest 2025 Contenders Sticker Capsule	Budapeşte 2025 Mücadeleciler Çıkartma Kapsülü
+Budapest 2025 Dust II Souvenir Highlight Package	Budapeşte 2025 Dust II Önemli An Hatıra Paketi
+Budapest 2025 Dust II Souvenir Package	Budapeşte 2025 Dust II Hatıra Paketi
+Budapest 2025 Inferno Souvenir Highlight Package	Budapeşte 2025 Inferno Önemli An Hatıra Paketi
+Budapest 2025 Inferno Souvenir Package	Budapeşte 2025 Inferno Hatıra Paketi
+Budapest 2025 Legends Autograph Capsule	Budapeşte 2025 Efsaneler İmza Kapsülü
+Budapest 2025 Legends Sticker Capsule	Budapeşte 2025 Efsaneler Çıkartma Kapsülü
+Budapest 2025 Mirage Souvenir Highlight Package	Budapeşte 2025 Mirage Önemli An Hatıra Paketi
+Budapest 2025 Mirage Souvenir Package	Budapeşte 2025 Mirage Hatıra Paketi
+Budapest 2025 Nuke Souvenir Highlight Package	Budapeşte 2025 Nuke Önemli An Hatıra Paketi
+Budapest 2025 Nuke Souvenir Package	Budapeşte 2025 Nuke Hatıra Paketi
+Budapest 2025 Overpass Souvenir Highlight Package	Budapeşte 2025 Overpass Önemli An Hatıra Paketi
+Budapest 2025 Overpass Souvenir Package	Budapeşte 2025 Overpass Hatıra Paketi
+Budapest 2025 Train Souvenir Highlight Package	Budapeşte 2025 Train Önemli An Hatıra Paketi
+Budapest 2025 Train Souvenir Package	Budapeşte 2025 Train Hatıra Paketi
+Budapest 2025 Viewer Pass	Budapeşte 2025 İzleyici Bileti
+Budapest 2025 Viewer Pass + 3 Souvenir Tokens	Budapeşte 2025 İzleyici Bileti + 3 Hatıra Jetonu
+Butterfly Knife	Kelebek Bıçak
+Butterfly Knife | Autotronic	Ototronik
+Butterfly Knife | Black Laminate	Siyah Laminant
+Butterfly Knife | Blue Steel	Mavi Çelik
+Butterfly Knife | Boreal Forest	Kuzey Ormanı
+Butterfly Knife | Bright Water	Parlak Su
+Butterfly Knife | Case Hardened	Sertleştirilmiş Kasa
+Butterfly Knife | Crimson Web	Kızıl Ağ
+Butterfly Knife | Damascus Steel	Şam Çeliği
+Butterfly Knife | Fade	Solgun
+Butterfly Knife | Forest DDPAT	Orman DDPAT
+Butterfly Knife | Freehand	Boşel
+Butterfly Knife | Lore	Mazi
+Butterfly Knife | Marble Fade	Solgun Mermer
+Butterfly Knife | Night	Gece
+Butterfly Knife | Rust Coat	Pas Kaplı
+Butterfly Knife | Safari Mesh	Safari Ağı
+Butterfly Knife | Scorched	Alazlanmış
+Butterfly Knife | Slaughter	Katliam
+Butterfly Knife | Stained	Lekeli
+Butterfly Knife | Tiger Tooth	Kaplan Dişi
+Butterfly Knife | Ultraviolet	Morötesi
+Butterfly Knife | Urban Masked	Gizli Şehir
+CMB Pin	CMB Broşu
+CS20 Case	CS20 Kasası
+CS20 Case Key	CS20 Kasa Anahtarı
+CS20 Sticker Capsule	CS20 Çıkartma Kapsülü
+CS:GO Capsule Key	CS:GO Kapsülü Anahtarı
+CS:GO Case Key	CS:GO Kasası Anahtarı
+CS:GO Graffiti Box	CS:GO Grafiti Kutusu
+CS:GO Patch Pack	CS:GO Yama Paketi
+CS:GO Weapon Case	CS:GO Silah Kasası
+CS:GO Weapon Case 2	CS:GO Silah Kasası 2
+CS:GO Weapon Case 3	CS:GO Silah Kasası 3
+CZ75-Auto	CZ75-Otomatik
+CZ75-Auto | Army Sheen	Parlak Ordu
+CZ75-Auto | Chalice	Kadeh
+CZ75-Auto | Circaetus	Yılan Kartalı
+CZ75-Auto | Copper Fiber	Bakır Fiber
+CZ75-Auto | Crimson Web	Kızıl Ağ
+CZ75-Auto | Distressed	Yıpranmış
+CZ75-Auto | Eco	Eko
+CZ75-Auto | Emerald	Zümrüt
+CZ75-Auto | Emerald Quartz	Yeşil Kuvars
+CZ75-Auto | Framework	Çerçeve
+CZ75-Auto | Green Plaid	Yeşil Ekose
+CZ75-Auto | Hexane	Heksan
+CZ75-Auto | Honey Paisley	Ballı Pateh
+CZ75-Auto | Hydraulics	Hidrolik
+CZ75-Auto | Imprint	Damga
+CZ75-Auto | Indigo	Çivit
+CZ75-Auto | Jungle Dashed	Orman Tireli
+CZ75-Auto | Midnight Palm	Gece Yarısı Palmiyesi
+CZ75-Auto | Pink Pearl	Pembe İnci
+CZ75-Auto | Poison Dart	Zehirli Dart
+CZ75-Auto | Pole Position	Pol Pozisyon
+CZ75-Auto | Polymer	Polimer
+CZ75-Auto | Red Astor	Kırmızı Astor
+CZ75-Auto | Silver	Gümüş
+CZ75-Auto | Syndicate	Sendika
+CZ75-Auto | The Fuschia Is Now	Fuşya Zamanı
+CZ75-Auto | Tigris	Kaplan
+CZ75-Auto | Tread Plate	Baskı Plaka
+CZ75-Auto | Tuxedo	Smokin
+CZ75-Auto | Twist	Girdap
+CZ75-Auto | Vendetta	İntikam
+CZ75-Auto | Yellow Jacket	Sarı Ceket
+Cache Pin	Cache Broşu
+Canals Pin	Canals Broşu
+Charm	Süs
+Charm | 8 Ball IGL	Top 8 IGL
+Charm | Baby Karat CT	Mini Karat (AT)
+Charm | Baby Karat T	Mini Karat (T)
+Charm | Baby's AK	Mini AK
+Charm | Backsplash	Geri Tepici
+Charm | Big Brain	Koca Beyin
+Charm | Big Kev	Büyük Kev
+Charm | Biomech	Biyomakine
+Charm | Bomb Tag	Grafitili Bomba
+Charm | Butane Buddy	Bütan Küresi
+Charm | Chicken Lil'	Minik Tavuk
+Charm | Dead Weight	Ölü Ağırlık
+Charm | Diamond Dog	Elmas Sosisli
+Charm | Die-cast AK	Kalıp Döküm AK
+Charm | Diner Dog	Renkli Sosisli
+Charm | Disco MAC	Disko MAC
+Charm | Eye of Ball	Küre Göz
+Charm | Flash Bomb	Flaş Bombası
+Charm | Fluffy	Tombik
+Charm | Glamour Shot	Göz Alıcı Atış
+Charm | Glitter Bomb	Simli Bomba
+Charm | Gritty	Cesur
+Charm | Hang Loose	Keyif Düşkünü
+Charm | Hot Hands	Yanık Eller
+Charm | Hot Howl	Uluyan Sosis
+Charm | Hot Sauce	Acı Sos
+Charm | Hot Wurst	Sıcak Sosis
+Charm | Hungry Eyes	Aç Gözler
+Charm | Lil' Ava	Minik Ava
+Charm | Lil' Baller	Minik Topçu
+Charm | Lil' Bloody	Kanlı Ufaklık
+Charm | Lil' Boo	Minik Ruh
+Charm | Lil' Buns	Mini Burger
+Charm | Lil' Cackle	Geveze Minik
+Charm | Lil' Cap Gun	Minik Oyuncak Silah
+Charm | Lil' Chirp	Minik Kuş
+Charm | Lil' Chomper	Minik Isırıcı
+Charm | Lil' Crass	Minik Serseri
+Charm | Lil' Curse	Minik Lanet
+Charm | Lil' Dumplin'	Tombulcuk
+Charm | Lil' Eco	Minik Çevreci
+Charm | Lil' Eldritch	Tuhaf Minik
+Charm | Lil' Facelift	Minik Surat
+Charm | Lil' Ferno	Alev Topu
+Charm | Lil' Goop	Minik Sümüklü
+Charm | Lil' Happy	Mutlu Minik
+Charm | Lil' Hero	Kahramancık
+Charm | Lil' Moments	Foto Minik
+Charm | Lil' Monster	Minik Canavar
+Charm | Lil' No. 2	Minik Kalem
+Charm | Lil' Prick	Mini Kaktüs
+Charm | Lil' SAS	Minik SAS
+Charm | Lil' Sandy	Kumlu Ufaklık
+Charm | Lil' Serpent	Yılancık
+Charm | Lil' Smokey	Yanık Minik
+Charm | Lil' Squatch	Minik Ayak
+Charm | Lil' Squirt	Minik Su Tüfeği
+Charm | Lil' Teacup	Minik Fincan
+Charm | Lil' Tusk	Minik Fil
+Charm | Lil' Vino	Minik Mantar
+Charm | Lil' Whiskers	Tüylü Ufaklık
+Charm | Lil' Yeti	Minik Yeti
+Charm | Lil' Zen	Minik Zen
+Charm | Magmatude	Magmatüd
+Charm | POP Art	POP Sanatı
+Charm | Pinch O' Salt	Tuzluk Kafa
+Charm | Piñatita	Minik Pinyata
+Charm | Pocket AWP	Mini AWP
+Charm | Pocket Pop	Dondurmacık
+Charm | Quick Silver	Cıva Adam
+Charm | Semi-Precious	Yarı Değerli
+Charm | Splatter Cat	Vahşi Kedicik
+Charm | Stitch-Loaded	Örgülü Silah
+Charm | That's Bananas	Muz Kafa
+Charm | Titeenium AWP	Titanyum AWP
+Charm | Whittle Guy	Yontma Adam
+Charm | Whittle Knife	Yontma Bıçak
+Chem-Haz Specialist | SWAT	Kimyasal Tehlike Uzmanı | SWAT
+Chicken Capsule	Tavuk Kapsülü
+Chroma 2 Case	Kroma 2 Kasası
+Chroma 2 Case Key	Kroma 2 Kasası Anahtarı
+Chroma 3 Case	Kroma 3 Kasası
+Chroma 3 Case Key	Kroma 3 Kasası Anahtarı
+Chroma Case	Kroma Kasası
+Chroma Case Key	Kroma Kasası Anahtarı
+Chroma Pin	Kroma Broşu
+City 17 Pin	Şehir 17 Broşu
+Civil Protection Pin	Milis Broşu
+Classic Knife	Klasik Bıçak
+Classic Knife | Blue Steel	Mavi Çelik
+Classic Knife | Boreal Forest	Kuzey Ormanı
+Classic Knife | Case Hardened	Sertleştirilmiş Kasa
+Classic Knife | Crimson Web	Kızıl Ağ
+Classic Knife | Fade	Solgun
+Classic Knife | Forest DDPAT	Orman DDPAT
+Classic Knife | Night Stripe	Gece Çizgisi
+Classic Knife | Safari Mesh	Safari Ağı
+Classic Knife | Scorched	Alazlanmış
+Classic Knife | Slaughter	Katliam
+Classic Knife | Stained	Lekeli
+Classic Knife | Urban Masked	Gizli Şehir
+Clutch Case	Clutch Kasası
+Clutch Case Key	Clutch Kasa Anahtarı
+Cmdr. Davida 'Goggles' Fernandez | SEAL Frogman	Bnb. Davida \"Gözlük\" Fernandez | SEAL Kurbağa Adamı
+Cmdr. Frank 'Wet Sox' Baroud | SEAL Frogman	Bnb. Frank \"Islak Çorap\" Baroud | SEAL Kurbağa Adamı
+Cmdr. Mae 'Dead Cold' Jamison | SWAT	Bnb. Mae \"Donuk\" Jamison | SWAT
+Cobblestone Pin	Cobblestone Broşu
+Col. Mangos Dabisi | Guerrilla Warfare	Albay Mangos Dabisi | Gerilla Savaşı
+Collectible Pins Capsule Series 1	Toplanabilir Broş Kapsülü - Seri 1
+Collectible Pins Capsule Series 2	Toplanabilir Broş Kapsülü - Seri 2
+Collectible Pins Capsule Series 3	Toplanabilir Broş Kapsülü - Seri 3
+Cologne 2016 Cache Souvenir Package	Köln 2016 Cache Hatıra Paketi
+Cologne 2016 Cobblestone Souvenir Package	Köln 2016 Cobblestone Hatıra Paketi
+Cologne 2016 Dust II Souvenir Package	Köln 2016 Dust II Hatıra Paketi
+Cologne 2016 Mirage Souvenir Package	Köln 2016 Mirage Hatıra Paketi
+Cologne 2016 Nuke Souvenir Package	Köln 2016 Nuke Hatıra Paketi
+Cologne 2016 Overpass Souvenir Package	Köln 2016 Overpass Hatıra Paketi
+Cologne 2016 Train Souvenir Package	Köln 2016 Train Hatıra Paketi
+Cologne 2026 Viewer Pass	Köln 2026 İzleyici Bileti
+Cologne 2026 Viewer Pass + 900 Tokens	Köln 2026 İzleyici Bileti + 900 Jeton
+Combine Helmet Pin	İttifak Miğferi Broşu
+Community Capsule 2018	2018 Topluluk Kapsülü
+Community Graffiti Box 1	Topluluk Grafiti Kutusu 1
+Community Sticker Capsule 1	Topluluk Çıkartma Kapsülü 1
+Community Sticker Capsule 1 Key	Topluluk Çıkartma Kapsülü 1 Anahtarı
+Copenhagen 2024 Ancient Souvenir Package	Kopenhag 2024 Ancient Hatıra Paketi
+Copenhagen 2024 Anubis Souvenir Package	Kopenhag 2024 Anubis Hatıra Paketi
+Copenhagen 2024 Challengers Autograph Capsule	Kopenhag 2024 Meydan Okuyanlar İmza Kapsülü
+Copenhagen 2024 Challengers Sticker Capsule	Kopenhag 2024 Meydan Okuyanlar Çıkartma Kapsülü
+Copenhagen 2024 Champions Autograph Capsule	Kopenhag 2024 Şampiyonlar İmza Kapsülü
+Copenhagen 2024 Contenders Autograph Capsule	Kopenhag 2024 Mücadeleciler İmza Kapsülü
+Copenhagen 2024 Contenders Sticker Capsule	Kopenhag 2024 Mücadeleciler Çıkartma Kapsülü
+Copenhagen 2024 Inferno Souvenir Package	Kopenhag 2024 Inferno Hatıra Paketi
+Copenhagen 2024 Legends Autograph Capsule	Kopenhag 2024 Efsaneler İmza Kapsülü
+Copenhagen 2024 Legends Sticker Capsule	Kopenhag 2024 Efsaneler Çıkartma Kapsülü
+Copenhagen 2024 Mirage Souvenir Package	Kopenhag 2024 Mirage Hatıra Paketi
+Copenhagen 2024 Nuke Souvenir Package	Kopenhag 2024 Nuke Hatıra Paketi
+Copenhagen 2024 Overpass Souvenir Package	Kopenhag 2024 Overpass Hatıra Paketi
+Copenhagen 2024 Vertigo Souvenir Package	Kopenhag 2024 Vertigo Hatıra Paketi
+Copenhagen 2024 Viewer Pass	Kopenhag 2024 İzleyici Bileti
+Copenhagen 2024 Viewer Pass + 3 Souvenir Tokens	Kopenhag 2024 İzleyici Bileti + 3 Hatıra Jetonu
+Copper Lambda Pin	Bakır Lambda Broşu
+Crasswater The Forgotten | Guerrilla Warfare	Unutulmuş Crasswater | Gerilla Savaşı
+D Squadron Officer | NZSAS	D Bölüğü Subayı | NZSAS
+Danger Zone Case	Tehlikeli Bölge Kasası
+Danger Zone Case Key	Tehlikeli Bölge Kasası Anahtarı
+Death Sentence Pin	Ölüm Cezası Broşu
+Deluge Music Kit Box	Deluge Müzik Kiti Kutusu
+Desert Eagle | Blaze	Alev
+Desert Eagle | Blue Ply	Mavi Kaplama
+Desert Eagle | Bronze Deco	Bronz Deko
+Desert Eagle | Calligraffiti	Kaligrafiti
+Desert Eagle | Cobalt Disruption	Parçalı Kobalt
+Desert Eagle | Code Red	Kırmızı Alarm
+Desert Eagle | Conspiracy	Suikast
+Desert Eagle | Corinthian	Korint
+Desert Eagle | Crimson Web	Kızıl Ağ
+Desert Eagle | Directive	Yönerge
+Desert Eagle | Eastern Enigma	Doğu Muamması
+Desert Eagle | Emerald Jörmungandr	Zümrüt Jörmungandr
+Desert Eagle | Fennec Fox	Çöl Tilkisi
+Desert Eagle | Firebreathing	Alev Soluk
+Desert Eagle | Golden Koi	Altın Koi
+Desert Eagle | Hand Cannon	El Topu
+Desert Eagle | Heat Treated	Isıyla İşlenmiş
+Desert Eagle | Heirloom	Yadigâr
+Desert Eagle | Hypnotic	Hipnotik
+Desert Eagle | Kumicho Dragon	Kumicho Ejderi
+Desert Eagle | Light Rail	Işık Hüzmesi
+Desert Eagle | Mecha Industries	Mecha Sanayi
+Desert Eagle | Meteorite	Meteor
+Desert Eagle | Midnight Storm	Gece Yarısı Fırtınası
+Desert Eagle | Mint Fan	Nane Fanı
+Desert Eagle | Mudder	Çamurlu
+Desert Eagle | Mulberry	Dut
+Desert Eagle | Night	Gece
+Desert Eagle | Night Heist	Gece Soygunu
+Desert Eagle | Ocean Drive	Okyanus Caddesi
+Desert Eagle | Oxide Blaze	Oksit Alevi
+Desert Eagle | Serpent Strike	Yılan Saldırısı
+Desert Eagle | Sunset Storm 壱	Gün Batımı Fırtınası 壱
+Desert Eagle | Sunset Storm 弐	Gün Batımı Fırtınası 弐
+Desert Eagle | The Bronze	Bronz
+Desert Eagle | The Daily Deagle	Daily Deagle
+Desert Eagle | Tilted	Sinirli
+Desert Eagle | Trigger Discipline	Tetik Disiplini
+Desert Eagle | Urban DDPAT	Şehir DDPAT
+Desert Eagle | Urban Rubble	Yıkıntı Şehir
+Dragomir | Sabre Footsoldier	Dragomir | Sabre Askeri
+DreamHack 2013 Souvenir Package	DreamHack 2013 Hatıra Paketi
+DreamHack 2014 Cache Souvenir Package	DreamHack 2014 Cache Hatıra Paketi
+DreamHack 2014 Cobblestone Souvenir Package	DreamHack 2014 Cobblestone Hatıra Paketi
+DreamHack 2014 Dust II Souvenir Package	DreamHack 2014 Dust II Hatıra Paketi
+DreamHack 2014 Inferno Souvenir Package	DreamHack 2014 Inferno Hatıra Paketi
+DreamHack 2014 Mirage Souvenir Package	DreamHack 2014 Mirage Hatıra Paketi
+DreamHack 2014 Nuke Souvenir Package	DreamHack 2014 Nuke Hatıra Paketi
+DreamHack 2014 Overpass Souvenir Package	DreamHack 2014 Overpass Hatıra Paketi
+DreamHack Cluj-Napoca 2015 Cache Souvenir Package	DreamHack Kaloşvar 2015 Cache Hatıra Paketi
+DreamHack Cluj-Napoca 2015 Challengers (Foil)	DreamHack Kaloşvar 2015 Meydan Okuyanlar (Parlak)
+DreamHack Cluj-Napoca 2015 Cobblestone Souvenir Package	DreamHack Kaloşvar 2015 Cobblestone Hatıra Paketi
+DreamHack Cluj-Napoca 2015 Dust II Souvenir Package	DreamHack Kaloşvar 2015 Dust II Hatıra Paketi
+DreamHack Cluj-Napoca 2015 Inferno Souvenir Package	DreamHack Kaloşvar 2015 Inferno Hatıra Paketi
+DreamHack Cluj-Napoca 2015 Legends (Foil)	DreamHack Kaloşvar 2015 Efsaneler (Parlak)
+DreamHack Cluj-Napoca 2015 Mirage Souvenir Package	DreamHack Kaloşvar 2015 Mirage Hatıra Paketi
+DreamHack Cluj-Napoca 2015 Overpass Souvenir Package	DreamHack Kaloşvar 2015 Overpass Hatıra Paketi
+DreamHack Cluj-Napoca 2015 Train Souvenir Package	DreamHack Kaloşvar 2015 Train Hatıra Paketi
+Dreams & Nightmares Case	Rüyalar ve Kâbuslar Kasası
+Driver Gloves	Sürücü Eldivenleri
+Driver Gloves | Black Tie	Siyah Kravat
+Driver Gloves | Brocade Crane	İşlemeli Turna
+Driver Gloves | Brocade Flowers	İşlemeli Çiçekler
+Driver Gloves | Convoy	Konvoy
+Driver Gloves | Crimson Weave	Kızıl Örgü
+Driver Gloves | Diamondback	Çıngıraklı Yılan
+Driver Gloves | Dragon Fists	Ejderha Yumruklar
+Driver Gloves | Garden	Bahçe İşlemesi
+Driver Gloves | Hand Sweaters	El Kazağı
+Driver Gloves | Imperial Plaid	İmparatorluk Ekosesi
+Driver Gloves | King Snake	Kral Yılanı
+Driver Gloves | Lunar Weave	Gümüş Örgü
+Driver Gloves | Overtake	Geçiş
+Driver Gloves | Plum Quill	Mor Kabartma
+Driver Gloves | Queen Jaguar	Kraliçe Jaguar
+Driver Gloves | Racing Green	Yarış Yeşili
+Driver Gloves | Rezan the Red	Kırmızı Rezan
+Driver Gloves | Snow Leopard	Kar Leoparı
+Driver Gloves | Wave Chaser	Dalga Avcısı
+Dual Berettas	Çift Beretta
+Dual Berettas | Angel Eyes	Meleksi Gözler
+Dual Berettas | Anodized Navy	Eloksal Donanma
+Dual Berettas | Balance	Denge
+Dual Berettas | Black Limba	Siyah Limba
+Dual Berettas | Briar	Funda
+Dual Berettas | Cartel	Kartel
+Dual Berettas | Cobalt Quartz	Kobalt Kuvars
+Dual Berettas | Cobra Strike	Kobra Saldırısı
+Dual Berettas | Colony	Koloni
+Dual Berettas | Contractor	Paralı Asker
+Dual Berettas | Demolition	Yıkım
+Dual Berettas | Drift Wood	Sürüklenen Ahşap
+Dual Berettas | Dualing Dragons	Çifte Ejderhalar
+Dual Berettas | Duelist	Düellocu
+Dual Berettas | Emerald	Zümrüt
+Dual Berettas | Flora Carnivora	Etobur Bitki
+Dual Berettas | Heist	Soygun
+Dual Berettas | Hideout	Sığınak
+Dual Berettas | Hydro Strike	Hidro Saldırı
+Dual Berettas | Moon in Libra	Terazi'deki Ay
+Dual Berettas | Mystic Conjunction	Mistik Bağlanma
+Dual Berettas | Oil Change	Yağ Değişimi
+Dual Berettas | Panther	Panter
+Dual Berettas | Polished Malachite	Cilalı Malahit
+Dual Berettas | Pyre	Cenaze Ateşi
+Dual Berettas | Retribution	Cezalandırıcı
+Dual Berettas | Rose Nacre	Sedefli Gül
+Dual Berettas | Royal Consorts	Asil Yoldaşlar
+Dual Berettas | Shred	Parça
+Dual Berettas | Silver Pour	Gümüş Döküm
+Dual Berettas | Stained	Lekeli
+Dual Berettas | Sweet Little Angels	Tatlı Küçük Melekler
+Dual Berettas | Switch Board	Santral
+Dual Berettas | Tread	İncelik
+Dual Berettas | Twin Turbo	Çift Turbo
+Dual Berettas | Urban Shock	Şehir Şoku
+Dual Berettas | Ventilators	Havalandırmalar
+Dust II Pin	Dust II Broşu
+EMS Katowice 2014 Challengers	EMS Katowice 2014 Meydan Okuyanlar
+EMS Katowice 2014 Legends	EMS Katowice 2014 Efsaneler
+EMS One 2014 Souvenir Package	EMS One 2014 Hatıra Paketi
+ESL One Cologne 2014 Cache Souvenir Package	ESL One Köln 2014 Cache Hatıra Paketi
+ESL One Cologne 2014 Challengers	ESL One Köln 2014 Meydan Okuyanlar
+ESL One Cologne 2014 Cobblestone Souvenir Package	ESL One Köln 2014 Cobblestone Hatıra Paketi
+ESL One Cologne 2014 Dust II Souvenir Package	ESL One Köln 2014 Dust II Hatıra Paketi
+ESL One Cologne 2014 Inferno Souvenir Package	ESL One Köln 2014 Inferno Hatıra Paketi
+ESL One Cologne 2014 Legends	ESL Köln 2014 Efsaneler
+ESL One Cologne 2014 Mirage Souvenir Package	ESL One Köln 2014 Mirage Hatıra Paketi
+ESL One Cologne 2014 Nuke Souvenir Package	ESL One Köln 2014 Nuke Hatıra Paketi
+ESL One Cologne 2014 Overpass Souvenir Package	ESL One Köln 2014 Overpass Hatıra Paketi
+ESL One Cologne 2015 Cache Souvenir Package	ESL One Köln 2015 Cache Hatıra Paketi
+ESL One Cologne 2015 Challengers (Foil)	ESL One Köln 2015 Meydan Okuyanlar (Parlak)
+ESL One Cologne 2015 Cobblestone Souvenir Package	ESL One Köln 2015 Cobblestone Hatıra Paketi
+ESL One Cologne 2015 Dust II Souvenir Package	ESL One Köln 2015 Dust II Hatıra Paketi
+ESL One Cologne 2015 Inferno Souvenir Package	ESL One Köln 2015 Inferno Hatıra Paketi
+ESL One Cologne 2015 Legends (Foil)	ESL One Köln 2015 Efsaneler (Parlak)
+ESL One Cologne 2015 Mirage Souvenir Package	ESL One Köln 2015 Mirage Hatıra Paketi
+ESL One Cologne 2015 Overpass Souvenir Package	ESL One Köln 2015 Overpass Hatıra Paketi
+ESL One Cologne 2015 Train Souvenir Package	ESL One Köln 2015 Train Hatıra Paketi
+ESL One Katowice 2015 Cache Souvenir Package	ESL One Katowice 2015 Cache Hatıra Paketi
+ESL One Katowice 2015 Cobblestone Souvenir Package	ESL One Katowice 2015 Cobblestone Hatıra Paketi
+ESL One Katowice 2015 Dust II Souvenir Package	ESL One Katowice 2015 Dust II Hatıra Paketi
+ESL One Katowice 2015 Inferno Souvenir Package	ESL One Katowice 2015 Inferno Hatıra Paketi
+ESL One Katowice 2015 Mirage Souvenir Package	ESL One Katowice 2015 Mirage Hatıra Paketi
+ESL One Katowice 2015 Nuke Souvenir Package	ESL One Katowice 2015 Nuke Hatıra Paketi
+ESL One Katowice 2015 Overpass Souvenir Package	ESL One Katowice 2015 Overpass Hatıra Paketi
+Easy Peasy Pin	Çocuk Oyuncağı Broşu
+Elite Trapper Solman | Guerrilla Warfare	Seçkin Avcı Solman | Gerilla Savaşı
+Enforcer | Phoenix	İnfazcı | Anka
+Enfu Sticker Capsule	Enfu Çıkartma Kapsülü
+Espionage Sticker Capsule	Casusluk Çıkartma Kapsülü
+FAMAS | Afterimage	Hayal Etkisi
+FAMAS | Bad Trip	Paranoya
+FAMAS | Byproduct	Yan Ürün
+FAMAS | CaliCamo	Kali Kamuflaj
+FAMAS | Colony	Koloni
+FAMAS | Commemoration	Kutlama
+FAMAS | Contrast Spray	Kontrast Spreyi
+FAMAS | Corp Defense	Şirket Savunması
+FAMAS | Crypsis	Kamufle
+FAMAS | Cyanospatter	Mavi Lekeler
+FAMAS | Dark Water	Kara Su
+FAMAS | Decommissioned	Tedavülden Kalkmış
+FAMAS | Djinn	Cin
+FAMAS | Doomkitty	Lanetli Kedi
+FAMAS | Eye of Athena	Athena'nın Gözü
+FAMAS | Faulty Wiring	Hatalı Elektrik Tesisatı
+FAMAS | Grey Ghost	Gri Hayalet
+FAMAS | Half Sleeve	Yarım Kollu
+FAMAS | Halftone Wash	Ara Ton Yıkama
+FAMAS | Hexane	Heksan
+FAMAS | Macabre	Dehşetli
+FAMAS | Mecha Industries	Mecha Endüstrisi
+FAMAS | Meltdown	Erime
+FAMAS | Meow 36	Miyav 36
+FAMAS | Neural Net	Sinir Ağı
+FAMAS | Night Borre	Gece Borre
+FAMAS | Palm	Palmiye
+FAMAS | Prime Conspiracy	Asal Komplo
+FAMAS | Pulse	Nabız
+FAMAS | Rapid Eye Movement	Hızlı Göz Hareketi
+FAMAS | Roll Cage	Ralli
+FAMAS | Sergeant	Çavuş
+FAMAS | Snake Song	Yılan Şarkısı
+FAMAS | Spitfire	Ateş Püsküren
+FAMAS | Sundown	Gün Batımı
+FAMAS | Survivor Z	Mücadeleci Z
+FAMAS | Teardown	Yırtık
+FAMAS | Valence	Valans
+FAMAS | Waters of Nephthys	Neftis'in Suları
+FAMAS | Yeti Camo	Yeti Kamuflajı
+Falchion Case	Pala Kasası
+Falchion Case Key	Pala Kasası Anahtarı
+Falchion Knife	Pala Bıçağı
+Falchion Knife | Autotronic	Ototronik
+Falchion Knife | Black Laminate	Siyah Laminant
+Falchion Knife | Blue Steel	Mavi Çelik
+Falchion Knife | Boreal Forest	Kuzey Ormanı
+Falchion Knife | Bright Water	Parlak Su
+Falchion Knife | Case Hardened	Sertleştirilmiş Kasa
+Falchion Knife | Crimson Web	Kızıl Ağ
+Falchion Knife | Damascus Steel	Şam Çeliği
+Falchion Knife | Fade	Solgun
+Falchion Knife | Forest DDPAT	Orman DDPAT
+Falchion Knife | Freehand	Boşel
+Falchion Knife | Lore	Mazi
+Falchion Knife | Marble Fade	Solgun Mermer
+Falchion Knife | Night	Gece
+Falchion Knife | Rust Coat	Pas Kaplı
+Falchion Knife | Safari Mesh	Safari Ağı
+Falchion Knife | Scorched	Alazlanmış
+Falchion Knife | Slaughter	Katliam
+Falchion Knife | Stained	Lekeli
+Falchion Knife | Tiger Tooth	Kaplan Dişi
+Falchion Knife | Ultraviolet	Morötesi
+Falchion Knife | Urban Masked	Gizli Şehir
+Feral Predators Capsule	Vahşi Avcılar Kapsülü
+Fever Case	Ateş Kasası
+Five-SeveN | Angry Mob	Sinirli Kalabalık
+Five-SeveN | Anodized Gunmetal	Eloksal Metal
+Five-SeveN | Autumn Thicket	Sonbahar Çalılığı
+Five-SeveN | Berries And Cherries	Aynasızlar
+Five-SeveN | Boost Protocol	Destekli Zıplama Protokolü
+Five-SeveN | Buddy	Dost
+Five-SeveN | Candy Apple	Elma Şekeri
+Five-SeveN | Capillary	Kılcal Damar
+Five-SeveN | Case Hardened	Sertleştirilmiş Kasa
+Five-SeveN | Contractor	Paralı Asker
+Five-SeveN | Coolant	Soğutucu
+Five-SeveN | Copper Galaxy	Bakır Galaksi
+Five-SeveN | Crimson Blossom	Kızıl Çiçek
+Five-SeveN | Dark Polymer	Koyu Polimer
+Five-SeveN | Desert Seal	Çöl Mührü
+Five-SeveN | Fairy Tale	Peri Masalı
+Five-SeveN | Fall Hazard	Düşme Tehlikesi
+Five-SeveN | Flame Test	Alev Testi
+Five-SeveN | Forest Night	Ormanda Gece
+Five-SeveN | Fowl Play	Av Kuşu
+Five-SeveN | Fraise Crane	Pembe Turna
+Five-SeveN | Heat Treated	Isıyla İşlenmiş
+Five-SeveN | Hot Shot	Sıcak Atış
+Five-SeveN | Hybrid	Hibrit
+Five-SeveN | Hyper Beast	Hiper Canavar
+Five-SeveN | Jungle	Orman
+Five-SeveN | Midnight Paintover	Geceyarısı Boyası
+Five-SeveN | Monkey Business	Maymun İşi
+Five-SeveN | Nightshade	Nergis Zambağı
+Five-SeveN | Orange Peel	Portakal Kabuğu
+Five-SeveN | Scrawl	Karalama
+Five-SeveN | Scumbria	Uskumru
+Five-SeveN | Silver Quartz	Gümüş Kuvars
+Five-SeveN | Sky Blue	Gök Mavisi
+Five-SeveN | Triumvirate	Üçlü Yönetim
+Five-SeveN | Urban Hazard	Şehir Tehlikesi
+Five-SeveN | Violent Daimyo	Şiddetli Daimyo
+Five-SeveN | Withered Vine	Solmuş Sarmaşık
+Flip Knife	Sustalı Bıçak
+Flip Knife | Autotronic	Ototronik
+Flip Knife | Black Laminate	Siyah Laminant
+Flip Knife | Blue Steel	Mavi Çelik
+Flip Knife | Boreal Forest	Kuzey Ormanı
+Flip Knife | Bright Water	Parlak Su
+Flip Knife | Case Hardened	Sertleştirilmiş Kasa
+Flip Knife | Crimson Web	Kızıl Ağ
+Flip Knife | Damascus Steel	Şam Çeliği
+Flip Knife | Fade	Solgun
+Flip Knife | Forest DDPAT	Orman DDPAT
+Flip Knife | Freehand	Boşel
+Flip Knife | Lore	Mazi
+Flip Knife | Marble Fade	Solgun Mermer
+Flip Knife | Night	Gece
+Flip Knife | Rust Coat	Pas Kaplı
+Flip Knife | Safari Mesh	Safari Ağı
+Flip Knife | Scorched	Alazlanmış
+Flip Knife | Slaughter	Katliam
+Flip Knife | Stained	Lekeli
+Flip Knife | Tiger Tooth	Kaplan Dişi
+Flip Knife | Ultraviolet	Morötesi
+Flip Knife | Urban Masked	Gizli Şehir
+Fracture Case	Parçalanmış Kasası
+G3SG1 | Ancient Ritual	Kadim Ayin
+G3SG1 | Arctic Camo	Kutup Kamuflaj
+G3SG1 | Azure Zebra	Lacivert Zebra
+G3SG1 | Black Sand	Kara Kum
+G3SG1 | Chronos	Kronos
+G3SG1 | Contractor	Paralı Asker
+G3SG1 | Desert Storm	Çöl Fırtınası
+G3SG1 | Digital Mesh	Dijital Ağ
+G3SG1 | Dream Glade	Rüya Bahçesi
+G3SG1 | Flux	Akıntı
+G3SG1 | Green Apple	Yeşil Elma
+G3SG1 | Green Cell	Yeşil Hücre
+G3SG1 | High Seas	Yüksek Dalgalar
+G3SG1 | Hunter	Avcı
+G3SG1 | Jungle Dashed	Orman Tireli
+G3SG1 | Keeping Tabs	Yakın Takip
+G3SG1 | Murky	Kasvetli
+G3SG1 | New Roots	Yeni Kökler
+G3SG1 | Orange Crash	Turuncu Kaza
+G3SG1 | Orange Kimono	Turuncu Kimono
+G3SG1 | Polar Camo	Polar Kamuflaj
+G3SG1 | Red Jasper	Kırmızı Jasper
+G3SG1 | Safari Mesh	Safari Ağı
+G3SG1 | Scavenger	Leşçil
+G3SG1 | Stinger	Akrep
+G3SG1 | The Executioner	Cellat
+G3SG1 | VariCamo	Vari Kamuflaj
+G3SG1 | Ventilator	Vantilatör
+G3SG1 | Violet Murano	Menekşe Murano
+Galil AR | Acid Dart	Asitli Dart
+Galil AR | Amber Fade	Solgun Sarı
+Galil AR | Aqua Terrace	Akua Teras
+Galil AR | Black Sand	Kara Kum
+Galil AR | Blue Titanium	Mavi Titanyum
+Galil AR | CAUTION!	DİKKAT!
+Galil AR | Cerberus	Kerberos
+Galil AR | Chatterbox	Geveze
+Galil AR | Chromatic Aberration	Renk Sapmaları
+Galil AR | Cold Fusion	Soğuk Füzyon
+Galil AR | Control	Kontrol
+Galil AR | Crimson Tsunami	Kızıl Tsunami
+Galil AR | Dusk Ruins	Karanlık Harabeler
+Galil AR | Eco	Eko
+Galil AR | Firefight	Çatışma
+Galil AR | Green Apple	Yeşil Elma
+Galil AR | Grey Smoke	Gri Duman
+Galil AR | Hunting Blind	Kör Avcılık
+Galil AR | Metallic Squeezer	Metalik Sıkacak
+Galil AR | O-Ranger	Koruncu
+Galil AR | Orange DDPAT	Turuncu DDPAT
+Galil AR | Phoenix Blacklight	Anka Kara Işığı
+Galil AR | Rainbow Spoon	Gökkuşağı Kaşığı
+Galil AR | Robin's Egg	Yeşilimtırak
+Galil AR | Rocket Pop	Roket Patlaması
+Galil AR | Sage Spray	Adaçayı Spreyi
+Galil AR | Sandstorm	Kum Fırtınası
+Galil AR | Shattered	Kırılmış
+Galil AR | Signal	Sinyal
+Galil AR | Sky Mandala	Gökyüzü Desenli Mandala
+Galil AR | Stone Cold	Taş Soğuğu
+Galil AR | Sugar Rush	Tatlı Krizi
+Galil AR | Tornado	Kasırga
+Galil AR | Tuxedo	Smokin
+Galil AR | Urban Rubble	Yıkıntı Şehir
+Galil AR | VariCamo	Vari Kamuflaj
+Galil AR | Winter Forest	Kış Ormanı
+Gallery Case	Galeri Kasası
+Gamma 2 Case	Gamma 2 Kasası
+Gamma 2 Case Key	Gamma 2 Kasası Anahtarı
+Gamma Case	Gamma Kasası
+Gamma Case Key	Gamma Kasası Anahtarı
+Getaway Sally | The Professionals	Doğaçlama Ustası Sally | Profesyoneller
+Gift Package	Hediye Paketi
+Glock-18 | Blue Fissure	Mavi Çatlak
+Glock-18 | Brass	Pirinç
+Glock-18 | Bullet Queen	Mermiler Kraliçesi
+Glock-18 | Bunsen Burner	Bunsen Lambası
+Glock-18 | Candy Apple	Elma Şekeri
+Glock-18 | Catacombs	Yeraltı Mezarlığı
+Glock-18 | Clear Polymer	Şeffaf Polimer
+Glock-18 | Coral Bloom	Mercan Çiçekleri
+Glock-18 | Death Rattle	Ölü Yılan
+Glock-18 | Dragon Tattoo	Ejderha Dövmesi
+Glock-18 | Fade	Solgun
+Glock-18 | Fully Tuned	Tam Ayarlı
+Glock-18 | Ghost Protocol	Hayalet Protokol
+Glock-18 | Glockingbird	Glock Kuşu
+Glock-18 | Gold Toof	Altın Diş
+Glock-18 | Green Line	Yeşil Hat
+Glock-18 | Grinder	Öğütücü
+Glock-18 | Groundwater	Yeraltı Suyu
+Glock-18 | High Beam	Uzun Far
+Glock-18 | Ifrit Lattice	İfrit Kafesi
+Glock-18 | Ironwork	Demir İşçiliği
+Glock-18 | Mirror Mosaic	Aynalı Mozaik
+Glock-18 | Moonrise	Ay Doğması
+Glock-18 | Night	Gece
+Glock-18 | Nuclear Garden	Nükleer Bahçe
+Glock-18 | Ocean Topo	Okyanus Topoğrafyası
+Glock-18 | Off World	Dünya Dışı
+Glock-18 | Oxide Blaze	Oksit Alevi
+Glock-18 | Pink DDPAT	Pembe DDPAT
+Glock-18 | Ramese's Reach	Ramses'in Başarısı
+Glock-18 | Reactor	Reaktör
+Glock-18 | Red Tire	Kırmızı Tekerlek
+Glock-18 | Royal Legion	Kraliyet Lejyonu
+Glock-18 | Sacrifice	Fedakârlık
+Glock-18 | Sand Dune	Kumul
+Glock-18 | Shinobu	Şinobu
+Glock-18 | Snack Attack	Abur Cubur Saldırısı
+Glock-18 | Steel Disruption	Parçalı Çelik
+Glock-18 | Synth Leaf	Sentetik Yaprak
+Glock-18 | Teal Graf	Turkuaz Grafiti
+Glock-18 | Trace Lock	Hedef Kilidi
+Glock-18 | Twilight Galaxy	Alacakaranlık Galaksi
+Glock-18 | Umbral Rabbit	Alacakaranlık Tavşanı
+Glock-18 | Warhawk	Savaş Şahini
+Glock-18 | Wasteland Rebel	Çöl İsyancısı
+Glock-18 | Water Elemental	Su Elementali
+Glock-18 | Weasel	Gelincik
+Glock-18 | Winterized	Kışa Hazır
+Glock-18 | Wraiths	Ruhlar
+Glove Case	Eldiven Kasası
+Glove Case Key	Eldiven Kasası Anahtarı
+Ground Rebel  | Elite Crew	Saha Asisi | Seçkin Tayfa
+Guardian 2 Pin	Muhafız 2 Broşu
+Guardian 3 Pin	Muhafız 3 Broşu
+Guardian Elite Pin	Seçkin Muhafız Broşu
+Guardian Pin	Muhafız Broşu
+Gut Knife	Kancalı Bıçak
+Gut Knife | Autotronic	Ototronik
+Gut Knife | Black Laminate	Siyah Laminant
+Gut Knife | Blue Steel	Mavi Çelik
+Gut Knife | Boreal Forest	Kuzey Ormanı
+Gut Knife | Bright Water	Parlak Su
+Gut Knife | Case Hardened	Sertleştirilmiş Kasa
+Gut Knife | Crimson Web	Kızıl Ağ
+Gut Knife | Damascus Steel	Şam Çeliği
+Gut Knife | Fade	Solgun
+Gut Knife | Forest DDPAT	Orman DDPAT
+Gut Knife | Freehand	Boşel
+Gut Knife | Lore	Mazi
+Gut Knife | Marble Fade	Solgun Mermer
+Gut Knife | Night	Gece
+Gut Knife | Rust Coat	Pas Kaplı
+Gut Knife | Safari Mesh	Safari Ağı
+Gut Knife | Scorched	Alazlanmış
+Gut Knife | Slaughter	Katliam
+Gut Knife | Stained	Lekeli
+Gut Knife | Tiger Tooth	Kaplan Dişi
+Gut Knife | Ultraviolet	Morötesi
+Gut Knife | Urban Masked	Gizli Şehir
+Half-Life: Alyx Collectible Pins Capsule	Toplanabilir Broş Kapsülü - Half-Life: Alyx
+Half-Life: Alyx Patch Pack	Half-Life: Alyx Yama Paketi
+Half-Life: Alyx Sticker Capsule	Half-Life: Alyx Çıkartma Kapsülü
+Halo Capsule	Halo Kapsülü
+Hand Wraps	El Sargıları
+Hand Wraps | Arboreal	Ağaçsı
+Hand Wraps | Badlands	Çorak Arazi
+Hand Wraps | CAUTION!	DİKKAT!
+Hand Wraps | Cobalt Skulls	Kobalt Kuru Kafaları
+Hand Wraps | Constrictor	Boa Yılanı
+Hand Wraps | Desert Shamagh	Çöl Poşusu
+Hand Wraps | Duct Tape	Koli Bandı
+Hand Wraps | Giraffe	Zürafa
+Hand Wraps | Leather	Deri
+Hand Wraps | Overprint	Üst Baskı
+Hand Wraps | Slaughter	Katliam
+Hand Wraps | Spruce DDPAT	Çam DDPAT
+Headcrab Glyph Pin	Kafayengeci Glifi Broşu
+Health Pin	Sağlık Broşu
+Horizon Case	Ufuk Kasası
+Horizon Case Key	Ufuk Kasası Anahtarı
+Howl Pin	Uluma Broşu
+Huntsman Case Key	Avcı Kasası Anahtarı
+Huntsman Knife	Avcı Bıçağı
+Huntsman Knife | Autotronic	Ototronik
+Huntsman Knife | Black Laminate	Siyah Laminant
+Huntsman Knife | Blue Steel	Mavi Çelik
+Huntsman Knife | Boreal Forest	Kuzey Ormanı
+Huntsman Knife | Bright Water	Parlak Su
+Huntsman Knife | Case Hardened	Sertleştirilmiş Kasa
+Huntsman Knife | Crimson Web	Kızıl Ağ
+Huntsman Knife | Damascus Steel	Şam Çeliği
+Huntsman Knife | Fade	Solgun
+Huntsman Knife | Forest DDPAT	Orman DDPAT
+Huntsman Knife | Freehand	Boşel
+Huntsman Knife | Lore	Mazi
+Huntsman Knife | Marble Fade	Solgun Mermer
+Huntsman Knife | Night	Gece
+Huntsman Knife | Rust Coat	Pas Kaplı
+Huntsman Knife | Safari Mesh	Safari Ağı
+Huntsman Knife | Scorched	Alazlanmış
+Huntsman Knife | Slaughter	Katliam
+Huntsman Knife | Stained	Lekeli
+Huntsman Knife | Tiger Tooth	Kaplan Dişi
+Huntsman Knife | Ultraviolet	Morötesi
+Huntsman Knife | Urban Masked	Gizli Şehir
+Huntsman Weapon Case	Avcı Silah Kasası
+Hydra Gloves	Hydra Eldivenleri
+Hydra Gloves | Case Hardened	Sertleştirilmiş Kabuk
+Hydra Gloves | Emerald	Zümrüt
+Hydra Gloves | Mangrove	Mangrov
+Hydra Gloves | Rattler	Çıngıraklı Yılan
+Hydra Pin	Hydra Broşu
+Inferno 2 Pin	Inferno 2 Broşu
+Inferno Pin	Inferno Broşu
+Initiators Music Kit Box	Initiators Müzik Kiti Kutusu
+Italy Pin	Italy Broşu
+Jackass Sticker Capsule	Jackass Çıkartma Kapsülü
+John 'Van Healen' Kask | SWAT	John \"Van Healen\" Kask | SWAT
+Jungle Rebel | Elite Crew	Orman Asisi | Seçkin Tayfa
+Karambit | Autotronic	Ototronik
+Karambit | Black Laminate	Siyah Laminant
+Karambit | Blue Steel	Mavi Çelik
+Karambit | Boreal Forest	Kuzey Ormanı
+Karambit | Bright Water	Parlak Su
+Karambit | Case Hardened	Sertleştirilmiş Kasa
+Karambit | Crimson Web	Kızıl Ağ
+Karambit | Damascus Steel	Şam Çeliği
+Karambit | Fade	Solgun
+Karambit | Forest DDPAT	Orman DDPAT
+Karambit | Freehand	Boşel
+Karambit | Lore	Mazi
+Karambit | Marble Fade	Solgun Mermer
+Karambit | Night	Gece
+Karambit | Rust Coat	Pas Kaplı
+Karambit | Safari Mesh	Safari Ağı
+Karambit | Scorched	Alazlanmış
+Karambit | Slaughter	Katliam
+Karambit | Stained	Lekeli
+Karambit | Tiger Tooth	Kaplan Dişi
+Karambit | Ultraviolet	Morötesi
+Karambit | Urban Masked	Gizli Şehir
+Katowice 2019 Cache Souvenir Package	Katowice 2019 Cache Hatıra Paketi
+Katowice 2019 Dust II Souvenir Package	Katowice 2019 Dust II Hatıra Paketi
+Katowice 2019 Inferno Souvenir Package	Katowice 2019 Inferno Hatıra Paketi
+Katowice 2019 Legends Autograph Capsule	Katowice 2019 Efsaneler İmza Kapsülü
+Katowice 2019 Minor Challengers Autograph Capsule	Katowice 2019 Minor Meydan Okuyanlar İmza Kapsülü
+Katowice 2019 Mirage Souvenir Package	Katowice 2019 Mirage Hatıra Paketi
+Katowice 2019 Nuke Souvenir Package	Katowice 2019 Nuke Hatıra Paketi
+Katowice 2019 Overpass Souvenir Package	Katowice 2019 Overpass Hatıra Paketi
+Katowice 2019 Returning Challengers Autograph Capsule	Katowice 2019 Geri Dönen Meydan Okuyanlar İmza Kapsülü
+Katowice 2019 Train Souvenir Package	Katowice 2019 Train Hatıra Paketi
+Katowice 2019 Viewer Pass	Katowice 2019 İzleyici Bileti
+Kilowatt Case	Kilovat Kasası
+Krakow 2017 Cache Souvenir Package	Krakov 2017 Cache Hatıra Paketi
+Krakow 2017 Challengers Autograph Capsule	Krakov 2017 Meydan Okuyanlar İmza Kapsülü
+Krakow 2017 Cobblestone Souvenir Package	Krakov 2017 Cobblestone Hatıra Paketi
+Krakow 2017 Inferno Souvenir Package	Krakov 2017 Inferno Hatıra Paketi
+Krakow 2017 Legends Autograph Capsule	Krakov 2017 Efsaneler İmza Kapsülü
+Krakow 2017 Mirage Souvenir Package	Krakov 2017 Mirage Hatıra Paketi
+Krakow 2017 Nuke Souvenir Package	Krakov 2017 Nuke Hatıra Paketi
+Krakow 2017 Overpass Souvenir Package	Krakov 2017 Overpass Hatıra Paketi
+Krakow 2017 Train Souvenir Package	Krakov 2017 Train Hatıra Paketi
+Kukri Knife	Kukri Bıçağı
+Kukri Knife | Blue Steel	Mavi Çelik
+Kukri Knife | Boreal Forest	Kuzey Ormanı
+Kukri Knife | Case Hardened	Sertleştirilmiş Kasa
+Kukri Knife | Crimson Web	Kızıl Ağ
+Kukri Knife | Fade	Solgun
+Kukri Knife | Forest DDPAT	Orman DDPAT
+Kukri Knife | Night Stripe	Gece Çizgisi
+Kukri Knife | Safari Mesh	Safari Ağı
+Kukri Knife | Scorched	Alazlanmış
+Kukri Knife | Slaughter	Katliam
+Kukri Knife | Stained	Lekeli
+Kukri Knife | Urban Masked	Gizli Şehir
+Lambda Pin	Lambda Broşu
+Lieutenant 'Tree Hugger' Farlow | SWAT	Üsteğmen \"Ağaç Sevici\" Farlow | SWAT
+Lieutenant Rex Krikey | SEAL Frogman	Üsteğmen Rex Krikey | SEAL Kurbağa Adamı
+Little Kev | The Professionals	Küçük Kev | Profesyoneller
+London 2018 Cache Souvenir Package	Londra 2018 Cache Hatıra Paketi
+London 2018 Dust II Souvenir Package	Londra 2018 Dust II Hatıra Paketi
+London 2018 Inferno Souvenir Package	Londra 2018 Inferno Hatıra Paketi
+London 2018 Legends Autograph Capsule	Londra 2018 Efsaneler İmza Kapsülü
+London 2018 Minor Challengers Autograph Capsule	Londra 2018 Minör Meydan Okuyanları İmza Kapsülü
+London 2018 Mirage Souvenir Package	Londra 2018 Mirage Hatıra Paketi
+London 2018 Nuke Souvenir Package	Londra 2018 Nuke Hatıra Paketi
+London 2018 Overpass Souvenir Package	Londra 2018 Overpass Hatıra Paketi
+London 2018 Returning Challengers Autograph Capsule	Londra 2018 Geri Dönen Meydan Okuyanlar İmza Kapsülü
+London 2018 Train Souvenir Package	Londra 2018 Train Hatıra Paketi
+Lt. Commander Ricksaw | NSWC SEAL	Binbaşı Ricksaw | NSWC SEAL
+M249 | Blizzard Marbleized	Soğuk Mermer
+M249 | Bock Blocks	Gıdak Bloklar
+M249 | Contrast Spray	Kontrast Spreyi
+M249 | Deep Relief	Topografya
+M249 | Emerald Poison Dart	Zümrüt Zehirli Dart
+M249 | Gator Mesh	Kertenkele Ağı
+M249 | Humidor	Nem kontrollü tütünlük
+M249 | Hypnosis	Hipnoz
+M249 | Impact Drill	Darbeli Matkap
+M249 | Jungle	Orman
+M249 | Jungle DDPAT	Orman DDPAT
+M249 | Midnight Palm	Gece Yarısı Palmiyesi
+M249 | Nebula Crusader	Nebula Savaşçısı
+M249 | O.S.I.P.R.	SGGEET
+M249 | Predator	Yırtıcı
+M249 | Sage Camo	Yeşil Kamuflaj
+M249 | Shipping Forecast	Deniz Havası Tahmini
+M249 | Sleet	Tipi
+M249 | Spectre	Hayalet
+M249 | Spectrogram	Spektrogram
+M249 | Submerged	Batık
+M249 | System Lock	Sistem Kilidi
+M249 | Warbird	Savaş Kuşu
+M4A1-S | Atomic Alloy	Atomik Alaşım
+M4A1-S | Black Lotus	Siyah Lotus
+M4A1-S | Blood Tiger	Kan Kaplanı
+M4A1-S | Blue Phosphor	Mavi Fosfor
+M4A1-S | Boreal Forest	Kuzey Ormanı
+M4A1-S | Briefing	Brifing
+M4A1-S | Bright Water	Parlak Su
+M4A1-S | Chantico's Fire	Chantico'nun Ateşi
+M4A1-S | Control Panel	Kontrol Paneli
+M4A1-S | Dark Water	Kara Su
+M4A1-S | Electrum	Elektrum
+M4A1-S | Fade	Solgun
+M4A1-S | Fatal Glitch	Ölümcül Bozulma
+M4A1-S | Fizzy POP	Gazoz
+M4A1-S | Flashback	Geri Dönüş
+M4A1-S | Glitched Paint	Bozuk Ekran
+M4A1-S | Golden Coil	Altın Yılan
+M4A1-S | Guardian	Muhafız
+M4A1-S | Hot Rod	Sıcak Güç
+M4A1-S | Hyper Beast	Hiper Canavar
+M4A1-S | Icarus Fell	İkarus Düştü
+M4A1-S | Imminent Danger	Yakın Tehlike
+M4A1-S | Knight	Şövalye
+M4A1-S | Leaded Glass	Kurşunlu Vitray
+M4A1-S | Liquidation	Tasfiye
+M4A1-S | Master Piece	Şaheser
+M4A1-S | Mecha Industries	Mecha Endüstrisi
+M4A1-S | Moss Quartz	Yosun Kuvars
+M4A1-S | Mud-Spec	Çamur Kamuflajı
+M4A1-S | Night Terror	Karabasan
+M4A1-S | Nightmare	Kabus
+M4A1-S | Party Animal	Parti Canavarı
+M4A1-S | Player Two	İkinci Oyuncu
+M4A1-S | Rose Hex	Altıgen Gül
+M4A1-S | Solitude	Issızlık
+M4A1-S | Stratosphere	Stratosfer
+M4A1-S | VariCamo	Vari Kamuflaj
+M4A1-S | Wash me plz	Beni yıka lütfen
+M4A1-S | Welcome to the Jungle	Ormana Hoş Geldin
+M4A4 | Aeolian Dark	Kara Yel
+M4A4 | Bullet Rain	Mermi Yağmuru
+M4A4 | Buzz Kill	Seri Leş
+M4A4 | Choppa	Askeri Kamuflaj
+M4A4 | Converter	Dönüştürücü
+M4A4 | Cyber Security	Siber Güvenlik
+M4A4 | Dark Blossom	Koyu Renk Çiçek
+M4A4 | Dark Operative	Karanlık Ajan
+M4A4 | Daybreak	Şafak
+M4A4 | Desert Storm	Çöl Fırtınası
+M4A4 | Desert-Strike	Çöl Saldırısı
+M4A4 | Desolate Space	Tenha Boşluk
+M4A4 | Etch Lord	Gravür Lordu
+M4A4 | Evil Daimyo	Zalim Daimyo
+M4A4 | Eye of Horus	Horus'un Gözü
+M4A4 | Faded Zebra	Solgun Zebra
+M4A4 | Full Throttle	Tam Gaz
+M4A4 | Global Offensive	Küresel Saldırı
+M4A4 | Hellfire	Cehennem Ateşi
+M4A4 | Hellish	Cehennemî
+M4A4 | Howl	Uluma
+M4A4 | In Living Color	Renk Cümbüşü
+M4A4 | Jungle Tiger	Orman Kaplanı
+M4A4 | Magnesium	Magnezyum
+M4A4 | Mainframe	Ana Bilgisayar
+M4A4 | Modern Hunter	Modern Avcı
+M4A4 | Naval Shred Camo	Deniz Kamuflajı
+M4A4 | Poly Mag	Şeffaf Şarjör
+M4A4 | Poseidon	Poseydon
+M4A4 | Radiation Hazard	Radyasyon Tehlikesi
+M4A4 | Red DDPAT	Kırmızı DDPAT
+M4A4 | Royal Paladin	Asil Paladin
+M4A4 | Sheet Lightning	Şimşek Bulutu
+M4A4 | Spider Lily	Örümcek Zambağı
+M4A4 | Steel Work	Çelik İşi
+M4A4 | The Battlestar	Savaş Yıldızı
+M4A4 | The Coalition	Koalisyon
+M4A4 | The Emperor	İmparator
+M4A4 | Tooth Fairy	Diş Perisi
+M4A4 | Tornado	Kasırga
+M4A4 | Turbine	Türbin
+M4A4 | Urban DDPAT	Şehir DDPAT
+M4A4 | X-Ray	X Işını
+M4A4 | Zubastick	Isırmatik
+M4A4 | 龍王 (Dragon King)	龍王 (Ejderha Kral)
+M9 Bayonet | Autotronic	Ototronik
+M9 Bayonet | Black Laminate	Siyah Laminant
+M9 Bayonet | Blue Steel	Mavi Çelik
+M9 Bayonet | Boreal Forest	Kuzey Ormanı
+M9 Bayonet | Bright Water	Parlak Su
+M9 Bayonet | Case Hardened	Sertleştirilmiş Kasa
+M9 Bayonet | Crimson Web	Kızıl Ağ
+M9 Bayonet | Damascus Steel	Şam Çeliği
+M9 Bayonet | Fade	Solgun
+M9 Bayonet | Forest DDPAT	Orman DDPAT
+M9 Bayonet | Freehand	Boşel
+M9 Bayonet | Lore	Mazi
+M9 Bayonet | Marble Fade	Solgun Mermer
+M9 Bayonet | Night	Gece
+M9 Bayonet | Rust Coat	Pas Kaplı
+M9 Bayonet | Safari Mesh	Safari Ağı
+M9 Bayonet | Scorched	Alazlanmış
+M9 Bayonet | Slaughter	Katliam
+M9 Bayonet | Stained	Lekeli
+M9 Bayonet | Tiger Tooth	Kaplan Dişi
+M9 Bayonet | Ultraviolet	Morötesi
+M9 Bayonet | Urban Masked	Gizli Şehir
+MAC-10 | Acid Hex	Asitgen
+MAC-10 | Allure	Cazibe
+MAC-10 | Amber Fade	Solgun Sarı
+MAC-10 | Arabesque Mosaic	Arabesk Mozaik
+MAC-10 | Bronzer	Bronzlaştırıcı
+MAC-10 | Button Masher	Buton Basıcı
+MAC-10 | Calf Skin	Dana Derisi
+MAC-10 | Candy Apple	Elma Şekeri
+MAC-10 | Carnivore	Etobur
+MAC-10 | Case Hardened	Sertleştirilmiş Kasa
+MAC-10 | Cat Fight	Kavgacı Kedi
+MAC-10 | Classic Crate	Klasik Kutu
+MAC-10 | Commuter	Gezgin
+MAC-10 | Copper Borre	Bakır Borre
+MAC-10 | Curse	Lanet
+MAC-10 | Derailment	Raydan Çıkma
+MAC-10 | Disco Tech	Disko Teknolojisi
+MAC-10 | Echoing Sands	Yankılanan Kumlar
+MAC-10 | Ensnared	Tuzağa Düşmüş
+MAC-10 | Fade	Solgun
+MAC-10 | Gold Brick	Altın Tuğla
+MAC-10 | Graven	Oyma
+MAC-10 | Heat	Kızgın
+MAC-10 | Hot Snakes	Alevli Yılanlar
+MAC-10 | Indigo	Çivit
+MAC-10 | Lapis Gator	Lapis Kertenkele
+MAC-10 | Last Dive	Son Dalış
+MAC-10 | Light Box	Işık Kutusu
+MAC-10 | Malachite	Bakır Taşı
+MAC-10 | Monkeyflage	Maymunflaj
+MAC-10 | Neon Rider	Neon Sürücü
+MAC-10 | Nuclear Garden	Nükleer Bahçe
+MAC-10 | Oceanic	Okyanus
+MAC-10 | Palm	Palmiye
+MAC-10 | Pipe Down	Kızıl Boru
+MAC-10 | Pipsqueak	Farecik
+MAC-10 | Poplar Thicket	Kavak Çalılığı
+MAC-10 | Rangeen	Süslü
+MAC-10 | Red Filigree	Kırmızı Filigran
+MAC-10 | Sienna Damask	Koyu Kahverengi Şam
+MAC-10 | Silver	Gümüş
+MAC-10 | Snow Splash	Kar Sıçraması
+MAC-10 | Stalker	İz Sürücü
+MAC-10 | Storm Camo	Fırtına Kamuflaj
+MAC-10 | Strats	Stratejiler
+MAC-10 | Surfwood	Sörf Tahtası
+MAC-10 | Tatter	Parçalanmış
+MAC-10 | Tornado	Kasırga
+MAC-10 | Toybox	Oyuncak Sandığı
+MAC-10 | Ultraviolet	Morötesi
+MAC-10 | Urban DDPAT	Şehir DDPAT
+MAC-10 | Video Cam	Video Kamera
+MAC-10 | Whitefish	Beyaz Balık
+MAG-7 | BI83 Spectrum	BI83 Spektrumu
+MAG-7 | Bulldozer	Buldozer
+MAG-7 | Carbon Fiber	Karbon Fiber
+MAG-7 | Chainmail	Zincir Zırh
+MAG-7 | Cinquedea	Beş Parmak
+MAG-7 | Cobalt Core	Kobalt Çekirdeği
+MAG-7 | Copper Coated	Bakır Kaplama
+MAG-7 | Copper Oxide	Bakır Oksit
+MAG-7 | Core Breach	Çekirdek Bozunması
+MAG-7 | Counter Terrace	Anti Teras
+MAG-7 | Firestarter	Kundakçı
+MAG-7 | Foresight	Öngörü
+MAG-7 | Hard Water	Sert Su
+MAG-7 | Hazard	Tehlike
+MAG-7 | Heat	Kızgın
+MAG-7 | Heaven Guard	Gökyüzü Muhafızı
+MAG-7 | Insomnia	Uykusuzluk
+MAG-7 | Irradiated Alert	Radyasyon Uyarısı
+MAG-7 | Justice	Adalet
+MAG-7 | MAGnitude	MAGnitüd
+MAG-7 | Memento	Andaç
+MAG-7 | Metallic DDPAT	Metalik DDPAT
+MAG-7 | Monster Call	Canavar Çağrısı
+MAG-7 | Navy Sheen	Parlak Lacivert
+MAG-7 | Petroglyph	Mağara Sanatı
+MAG-7 | Prism Terrace	Prizma Teras
+MAG-7 | Resupply	İkmal
+MAG-7 | Rust Coat	Pas Kaplı
+MAG-7 | Sand Dune	Kumul
+MAG-7 | Seabird	Deniz Kuşu
+MAG-7 | Silver	Gümüş
+MAG-7 | Storm	Fırtına
+MAG-7 | Wildwood	Vahşi Orman
+MLG Columbus 2016 Cache Souvenir Package	MLG Columbus 2016 Cache Hatıra Paketi
+MLG Columbus 2016 Cobblestone Souvenir Package	MLG Columbus 2016 Cobblestone Hatıra Paketi
+MLG Columbus 2016 Dust II Souvenir Package	MLG Columbus 2016 Dust II Hatıra Paketi
+MLG Columbus 2016 Inferno Souvenir Package	MLG Columbus 2016 Inferno Hatıra Paketi
+MLG Columbus 2016 Mirage Souvenir Package	MLG Columbus 2016 Mirage Hatıra Paketi
+MLG Columbus 2016 Nuke Souvenir Package	MLG Columbus 2016 Nuke Hatıra Paketi
+MLG Columbus 2016 Overpass Souvenir Package	MLG Columbus 2016 Overpass Hatıra Paketi
+MLG Columbus 2016 Train Souvenir Package	MLG Columbus 2016 Train Hatıra Paketi
+MP5-SD | Acid Wash	Asitle Yıkama
+MP5-SD | Agent	Ajan
+MP5-SD | Autumn Twilly	Sonbahar Eşarbı
+MP5-SD | Bamboo Garden	Bambu Bahçesi
+MP5-SD | Co-Processor	Yardımcı İşlemci
+MP5-SD | Desert Strike	Çöl Saldırısı
+MP5-SD | Dirt Drop	Çamurluk
+MP5-SD | Focus	Odak
+MP5-SD | Gold Leaf	Altın Yaprak
+MP5-SD | Kitbash	Eğreti
+MP5-SD | Lab Rats	Kobay Fareleri
+MP5-SD | Lime Hex	Misket Limonu
+MP5-SD | Liquidation	Tasfiye
+MP5-SD | Neon Squeezer	Neon Sıkacak
+MP5-SD | Oxide Oasis	Oksit Vahası
+MP5-SD | Phosphor	Fosfor
+MP5-SD | Picnic	Piknik
+MP5-SD | Savannah Halftone	Çöl Ara Tonu
+MP5-SD | Snow Splash	Kar Sıçraması
+MP5-SD | Statics	Statik
+MP7 | Abyssal Apparition	Uçurum Hayaleti
+MP7 | Amberline	Çizik Amber
+MP7 | Anodized Navy	Eloksal Donanma
+MP7 | Armor Core	Zırh Çekirdeği
+MP7 | Army Recon	Ordu Gözcüsü
+MP7 | Asterion	Asteryon
+MP7 | Astrolabe	Usturlap
+MP7 | Base-2	İkili
+MP7 | Bloodsport	Kan Sporu
+MP7 | Cirrus	Sirüs
+MP7 | Coral Paisley	Mercan Pateh
+MP7 | Fade	Solgun
+MP7 | Forest DDPAT	Orman DDPAT
+MP7 | Full Stop	Son Durak
+MP7 | Groundwater	Yeraltı Suyu
+MP7 | Guerrilla	Gerilla
+MP7 | Gunsmoke	Silah Dumanı
+MP7 | Just Smile	Sadece Gülümse
+MP7 | Mischief	Yaramaz
+MP7 | Motherboard	Anakart
+MP7 | Nemesis	Ezelî Rakip
+MP7 | Neon Ply	Neon Kaplama
+MP7 | Ocean Foam	Okyanus Köpüğü
+MP7 | Olive Plaid	Zeytin Ekose
+MP7 | Orange Peel	Portakal Kabuğu
+MP7 | Powercore	Güç Çekirdeği
+MP7 | Prey	Av
+MP7 | Scorched	Alazlanmış
+MP7 | Short Ochre	Kısa Sarı
+MP7 | Skulls	Kafatasları
+MP7 | Smoking Kills	Sigara İçmek Öldürür
+MP7 | Special Delivery	Özel Teslimat
+MP7 | Sunbaked	Güneşte Pişmiş
+MP7 | Tall Grass	Uzun Çimen
+MP7 | Teal Blossom	Deniz Mavisi Çiçek
+MP7 | Urban Hazard	Şehir Tehlikesi
+MP7 | Vault Heist	Kasa Dairesi Soygunu
+MP7 | Whiteout	Beyaz Körlük
+MP9 | Airlock	Hava Kilidi
+MP9 | Arctic Tri-Tone	Buzul Üç Ton
+MP9 | Army Sheen	Parlak Ordu
+MP9 | Bee-Tron	Arımatik
+MP9 | Bioleak	Biyolojik Sızıntı
+MP9 | Black Sand	Kara Kum
+MP9 | Broken Record	Bozuk Plak
+MP9 | Buff Blue	Parlak Mavi
+MP9 | Bulldozer	Buldozer
+MP9 | Capillary	Kılcal Damar
+MP9 | Cobalt Paisley	Kobalt Şal
+MP9 | Dark Age	Karanlık Çağ
+MP9 | Dart	Ok
+MP9 | Deadly Poison	Ölümcül Zehir
+MP9 | Dizzy	Sersem
+MP9 | Dry Season	Kurak Mevsim
+MP9 | Dune Asp	Çöl Engereği
+MP9 | Featherweight	Tüy Siklet
+MP9 | Food Chain	Besin Zinciri
+MP9 | Goo	Yapışkan
+MP9 | Green Plaid	Yeşil Ekose
+MP9 | Hot Rod	Sıcak Güç
+MP9 | Hypnotic	Hipnotik
+MP9 | Latte Rush	Latte Saati
+MP9 | Modest Threat	Mütevazı Tehdit
+MP9 | Mount Fuji	Fuji Dağı
+MP9 | Multi-Terrain	Çoklu Arazi
+MP9 | Music Box	Müzik Kutusu
+MP9 | Old Roots	Eski Kökler
+MP9 | Orange Peel	Portakal Kabuğu
+MP9 | Pandora's Box	Pandora'nın Kutusu
+MP9 | Pine	Çam
+MP9 | Rose Iron	Demir Gül
+MP9 | Ruby Poison Dart	Yakut Zehirli Dart
+MP9 | Sand Dashed	Kum Tireli
+MP9 | Sand Scale	Kum Ölçeği
+MP9 | Setting Sun	Akşam Güneşi
+MP9 | Shredded	Parçalı
+MP9 | Slide	Kızak
+MP9 | Spy Prototype	Casus Prototipi
+MP9 | Stained Glass	Vitray
+MP9 | Starlight Protector	Yıldız Işığı Muhafızı
+MP9 | Storm	Fırtına
+MP9 | Urban Sovereign	Kentin Hakimi
+MP9 | Wild Lily	Yabani Zambak
+Markus Delrow | FBI HRT	Markus Delrow | FBI Rehine Kurtarma Ekibi
+Masterminds 2 Music Kit Box	Masterminds 2 Müzik Kiti Kutusu
+Masterminds Music Kit Box	Masterminds Müzik Kiti Kutusu
+Michael Syfers  | FBI Sniper	Michael Syfers | FBI Keskin Nişancısı
+Militia Pin	Militia Broşu
+Mirage Pin	Mirage Broşu
+Moto Gloves	Motorcu Eldivenleri
+Moto Gloves | 3rd Commando Company	3. Komando Bölüğü
+Moto Gloves | Blood Pressure	Tansiyon
+Moto Gloves | Cool Mint	Serin Esinti
+Moto Gloves | Eclipse	Tutulma
+Moto Gloves | Finish Line	Bitiş Çizgisi
+Moto Gloves | Polygon	Poligon
+Moto Gloves | Smoke Out	Egzoz Dumanı
+Moto Gloves | Spearmint	Yeşil Nane
+Moto Gloves | Transport	Nakil
+Moto Gloves | Turtle	Kaplumbağa
+Music Kit	Müzik Kiti
+Music Kit | TWERL and Ekko & Sidetrack, Under Bright Lights	TWERL ve Ekko & Sidetrack, Under Bright Lights
+Music Kit | The Verkkars & n0thing, Flashbang Dance	The Verkkars ve n0thing, Flashbang Dance
+Music Kit | Tree Adams and Ben Bromfield, M.U.D.D. FORCE	Tree Adams ve Ben Bromfield, M.U.D.D. FORCE
+Music Kit | Various Artists, Hotline Miami	Çeşitli Sanatçılar, Hotline Miami
+NIGHTMODE Music Kit Box	NIGHTMODE Müzik Kiti Kutusu
+Navaja Knife	Navaja Bıçağı
+Navaja Knife | Blue Steel	Mavi Çelik
+Navaja Knife | Boreal Forest	Kuzey Ormanı
+Navaja Knife | Case Hardened	Sertleştirilmiş Kasa
+Navaja Knife | Crimson Web	Kızıl Ağ
+Navaja Knife | Damascus Steel	Şam Çeliği
+Navaja Knife | Fade	Solgun
+Navaja Knife | Forest DDPAT	Orman DDPAT
+Navaja Knife | Marble Fade	Solgun Mermer
+Navaja Knife | Night Stripe	Gece Çizgisi
+Navaja Knife | Rust Coat	Pas Kaplı
+Navaja Knife | Safari Mesh	Safari Ağı
+Navaja Knife | Scorched	Alazlanmış
+Navaja Knife | Slaughter	Katliam
+Navaja Knife | Stained	Lekeli
+Navaja Knife | Tiger Tooth	Kaplan Dişi
+Navaja Knife | Ultraviolet	Morötesi
+Navaja Knife | Urban Masked	Gizli Şehir
+Negev | Anodized Navy	Eloksal Donanma
+Negev | Army Sheen	Parlak Ordu
+Negev | Boroque Sand	Barok Kum Rengi
+Negev | Bulkhead	Bölme
+Negev | CaliCamo	Kali Kamuflaj
+Negev | Dazzle	Parıltı
+Negev | Desert-Strike	Çöl Saldırısı
+Negev | Drop Me	Beni At
+Negev | Infrastructure	Altyapı
+Negev | Lionfish	Aslan Balığı
+Negev | Loudmouth	Gürültücü
+Negev | Nuclear Waste	Nükleer Atık
+Negev | Palm	Palmiye
+Negev | Phoenix Stencil	Anka Şablonu
+Negev | Power Loader	Güç Yükleyici
+Negev | Prototype	Prototip
+Negev | Raw Ceramic	Ham Seramik
+Negev | Sour Grapes	Ekşi Üzüm
+Negev | Terrain	Arazi
+Negev | Ultralight	Fosfor
+Negev | Wall Bang	Duvardan Vuruş
+Nomad Knife	Göçebe Bıçağı
+Nomad Knife | Blue Steel	Mavi Çelik
+Nomad Knife | Boreal Forest	Kuzey Ormanı
+Nomad Knife | Case Hardened	Sertleştirilmiş Kasa
+Nomad Knife | Crimson Web	Kızıl Ağ
+Nomad Knife | Damascus Steel	Şam Çeliği
+Nomad Knife | Fade	Solgun
+Nomad Knife | Forest DDPAT	Orman DDPAT
+Nomad Knife | Marble Fade	Solgun Mermer
+Nomad Knife | Night Stripe	Gece Çizgisi
+Nomad Knife | Rust Coat	Pas Kaplı
+Nomad Knife | Safari Mesh	Safari Ağı
+Nomad Knife | Scorched	Alazlanmış
+Nomad Knife | Slaughter	Katliam
+Nomad Knife | Stained	Lekeli
+Nomad Knife | Tiger Tooth	Kaplan Dişi
+Nomad Knife | Ultraviolet	Morötesi
+Nomad Knife | Urban Masked	Gizli Şehir
+Nova | Antique	Antika
+Nova | Army Sheen	Parlak Ordu
+Nova | Baroque Orange	Barok Turuncusu
+Nova | Blaze Orange	Alev Turuncusu
+Nova | Bloomstick	Çiçekli Dal
+Nova | Caged Steel	Çelik Kafes
+Nova | Candy Apple	Elma Şekeri
+Nova | Clear Polymer	Şeffaf Polimer
+Nova | Currents	Esinti
+Nova | Dark Sigil	Karanlık Mühür
+Nova | Forest Leaves	Orman Yaprakları
+Nova | Ghost Camo	Hayalet Kamuflaj
+Nova | Graphite	Grafit
+Nova | Green Apple	Yeşil Elma
+Nova | Hyper Beast	Hiper Canavar
+Nova | Interlock	Kenetlenme
+Nova | Marsh Grass	Bataklık Otu
+Nova | Modern Hunter	Modern Avcı
+Nova | Moon in Libra	Terazi'deki Ay
+Nova | Morning Sun	Gündüz Güneşi
+Nova | Ocular	Oküler
+Nova | Plume	Kuş Tüyü
+Nova | Polar Mesh	Polar Ağı
+Nova | Predator	Yırtıcı
+Nova | Quick Sand	Akarkum
+Nova | Rain Station	Yağmur İstasyonu
+Nova | Ranger	Korucu
+Nova | Red Quartz	Kırmızı Kuvars
+Nova | Rising Skull	Yükselen Kafatası
+Nova | Rising Sun	Doğan Güneş
+Nova | Rust Coat	Pas Kaplı
+Nova | Sand Dune	Kumul
+Nova | Smart Gun	Akıllı Silah
+Nova | Sobek's Bite	Sobek'in Isırığı
+Nova | Tempest	Bora
+Nova | Toy Soldier	Oyuncak Asker
+Nova | Turquoise Pour	Turkuaz Döküm
+Nova | Walnut	Ceviz
+Nova | Wild Six	Vahşi Altı
+Nova | Windblown	Karahindiba
+Nova | Wood Fired	Odun Ateşi
+Nuke Pin	Nuke Broşu
+Number K | The Professionals	Sayı K | Profesyoneller
+Office Pin	Office Broşu
+Officer Jacques Beltram | Gendarmerie Nationale	Officier Jacques Beltram | Gendarmerie Nationale
+Operation Bloodhound Access Pass	Kan Tazısı Operasyonu Erişim Bileti
+Operation Bravo Case	Bravo Operasyonu Kasası
+Operation Bravo Pass	Bravo Operasyonu Bileti
+Operation Breakout All Access Pass	Firar Operasyonu Tam Erişim Bileti
+Operation Breakout Case Key	Firar Operasyonu Kasası Anahtarı
+Operation Breakout Weapon Case	Firar Operasyonu Silah Kasası
+Operation Broken Fang Case	Kırık Diş Operasyonu Kasası
+Operation Broken Fang Premium Pass	Kırık Diş Operasyonu Seçkin Bileti
+Operation Hydra Access Pass	Hydra Operasyonu Erişim Bileti
+Operation Hydra Case	Hydra Operasyonu Kasası
+Operation Hydra Case Key	Hydra Operasyonu Kasası Anahtarı
+Operation Payback Pass	İntikam Operasyonu Bileti
+Operation Phoenix Case Key	Anka Operasyonu Kasası Anahtarı
+Operation Phoenix Pass	Anka Operasyonu Bileti
+Operation Phoenix Weapon Case	Anka Operasyonu Silah Kasası
+Operation Riptide Case	Girdap Operasyonu Kasası
+Operation Riptide Premium Pass	Girdap Operasyonu Seçkin Bileti
+Operation Shattered Web Premium Pass	Parçalanmış Ağ Operasyonu Seçkin Bileti
+Operation Vanguard Access Pass	Öncü Operasyonu Erişim Bileti
+Operation Vanguard Case Key	Öncü Operasyonu Kasası Anahtarı
+Operation Vanguard Weapon Case	Öncü Operasyonu Silah Kasası
+Operation Wildfire Access Pass	Yaban Ateşi Operasyonu Erişim Bileti
+Operation Wildfire Case	Yaban Ateşi Operasyonu Kasası
+Operation Wildfire Case Key	Yaban Ateşi Operasyonu Kasası Anahtarı
+Operator | FBI SWAT	Ajan | FBI SWAT
+Osiris | Elite Crew	Osiris | Seçkin Tayfa
+Overpass Pin	Overpass Broşu
+P2000 | Acid Etched	Gravür
+P2000 | Amber Fade	Solgun Sarı
+P2000 | Chainmail	Zincir Zırh
+P2000 | Coach Class	Ekonomi Sınıfı
+P2000 | Coral Halftone	Ara Ton Mercan
+P2000 | Corticera	Mercan Ağacı
+P2000 | Dispatch	Mesaj
+P2000 | Fire Elemental	Ateş Elementali
+P2000 | Gnarled	Budaklı
+P2000 | Granite Marbleized	Granit Mermer
+P2000 | Grassland	Çayır
+P2000 | Grassland Leaves	Çayır Yaprakları
+P2000 | Grip Tape	Kavrama Bandı
+P2000 | Handgun	El Tabancası
+P2000 | Imperial	İmparator
+P2000 | Imperial Dragon	Görkemli Ejder
+P2000 | Ivory	Fildişi
+P2000 | Lifted Spirits	Yükselen Ruhlar
+P2000 | Marsh	Bataklık
+P2000 | Obsidian	Obsidyen
+P2000 | Ocean Foam	Okyanus Köpüğü
+P2000 | Oceanic	Okyanus
+P2000 | Panther Camo	Panter Kamuflajı
+P2000 | Pathfinder	Kâşif
+P2000 | Pulse	Nabız
+P2000 | Red FragCam	Kırılgan Kırmızı
+P2000 | Red Wing	Kızıl Kanat
+P2000 | Royal Baroque	Asil Barok
+P2000 | Scorpion	Akrep
+P2000 | Silver	Gümüş
+P2000 | Space Race	Uzay Yarışı
+P2000 | Sure Grip	Sağlam Tutuş
+P2000 | Turf	Çimen
+P2000 | Urban Hazard	Şehir Tehlikesi
+P2000 | Wicked Sick	Fena
+P2000 | Woodsman	Korucu
+P250 | Apep's Curse	Apep'in Laneti
+P250 | Bengal Tiger	Bengal Kaplanı
+P250 | Black & Tan	Siyah ve Açık Kahverengi
+P250 | Bone Mask	Kemik Maske
+P250 | Boreal Forest	Kuzey Ormanı
+P250 | Bullfrog	Boğa Kurbağası
+P250 | Cartel	Kartel
+P250 | Cassette	Kaset
+P250 | Constructivist	Konstrüktivist
+P250 | Contaminant	Bulaşıcı Atık
+P250 | Contamination	Kirlilik
+P250 | Copper Oxide	Bakır Oksit
+P250 | Crimson Kimono	Kızıl Kimono
+P250 | Cyber Shell	Siber Kabuk
+P250 | Dark Filigree	Koyu Filigran
+P250 | Digital Architect	Dijital Mimar
+P250 | Drought	Kuraklık
+P250 | Epicenter	Merkez Üssü
+P250 | Exchanger	Eşanjör
+P250 | Facets	Façetalar
+P250 | Facility Draft	Tesis Taslağı
+P250 | Forest Night	Ormanda Gece
+P250 | Gunsmoke	Silah Dumanı
+P250 | Hive	Kovan
+P250 | Iron Clad	Demir Zırhlı
+P250 | Lotus Imprint	Nilüfer Çiçeği Desenli
+P250 | Metallic DDPAT	Metalik DDPAT
+P250 | Mint Kimono	Nane Kimono
+P250 | Modern Hunter	Modern Avcı
+P250 | Muertos	Ölüler Günü
+P250 | Nuclear Threat	Nükleer Tehdit
+P250 | Plum Netting	Mor Ağlar
+P250 | Red Tide	Kızıl Gelgit
+P250 | Ripple	Dalgalanma
+P250 | Sand Dune	Kumul
+P250 | Sedimentary	Tortul
+P250 | See Ya Later	Sonra Görüşürüz
+P250 | Sleet	Tipi
+P250 | Small Game	Küçük Av
+P250 | Splash	Leke
+P250 | Steel Disruption	Parçalı Çelik
+P250 | Supernova	Süpernova
+P250 | Undertow	Anafor
+P250 | Valence	Valans
+P250 | Visions	Görüşler
+P250 | Whiteout	Beyaz Körlük
+P250 | Wingshot	Kanat Atışı
+P250 | X-Ray	X Işını
+P90 | Aeolian Light	Ak Yel
+P90 | Ancient Earth	Kadim Dünya
+P90 | Ash Wood	Odun Külü
+P90 | Attack Vector	Saldırı Vektörü
+P90 | Baroque Red	Barok Kırmızısı
+P90 | Blind Spot	Kör Nokta
+P90 | Blue Tac	Mavi Taktik
+P90 | Chopper	Mavi Alev
+P90 | Cocoa Rampage	Kakao Çıldırışı
+P90 | Cold Blooded	Soğukkanlı
+P90 | Death Grip	Ölümün Kuşatması
+P90 | Death by Kitty	Ecel Kedisi
+P90 | Deathgaze	Ölüm Bakışı
+P90 | Desert DDPAT	Çöl DDPAT
+P90 | Desert Halftone	Yarım Ton Çöl
+P90 | Desert Warfare	Çöl Savaşı
+P90 | Elite Build	Seçkin Yapım
+P90 | Emerald Dragon	Zümrüt Ejderha
+P90 | Facility Negative	Tesis Negatifi
+P90 | Fallout Warning	Atık Tehlikesi
+P90 | Freight	Yük Vagonu
+P90 | Glacier Mesh	Buzul Ağı
+P90 | Grim	Zulüm
+P90 | Leather	Deri
+P90 | Module	Modül
+P90 | Mustard Gas	Hardal Gazı
+P90 | Neoqueen	Yeni Kraliçe
+P90 | Nostalgia	Nostalji
+P90 | Off World	Dünya Dışı
+P90 | Reef Grief	Kederli Resif
+P90 | Run and Hide	Koş ve Saklan
+P90 | Sand Spray	Kum Spreyi
+P90 | Schematic	Şematik
+P90 | Scorched	Alazlanmış
+P90 | Shallow Grave	Sığ Mezar
+P90 | Shapewood	Ahşap
+P90 | Storm	Fırtına
+P90 | Straight Dimes	Düz Kaynak
+P90 | Sunset Lily	Gün Batımı Zambağı
+P90 | Teardown	Yırtık
+P90 | Tiger Pit	Kaplan Çukuru
+P90 | Traction	Çekiş
+P90 | Trigon	Üçgen
+P90 | Verdant Growth	Yemyeşil Büyüme
+P90 | Virus	Virüs
+P90 | Wash me	Beni yıka
+P90 | Wave Breaker	Dalga Kıran
+PP-Bizon | Antique	Antika
+PP-Bizon | Bamboo Print	Bambu Baskısı
+PP-Bizon | Blue Streak	Mavi Şerit
+PP-Bizon | Brass	Pirinç
+PP-Bizon | Breaker Box	Sigorta Kutusu
+PP-Bizon | Candy Apple	Elma Şekeri
+PP-Bizon | Carbon Fiber	Karbon Fiber
+PP-Bizon | Chemical Green	Kimyasal Yeşil
+PP-Bizon | Cobalt Halftone	Noktalı Kobalt
+PP-Bizon | Cold Cell	Soğuk Hücre
+PP-Bizon | Death Rattle	Ölü Yılan
+PP-Bizon | Embargo	Ambargo
+PP-Bizon | Facility Sketch	Tesis Planı
+PP-Bizon | Forest Leaves	Orman Yaprakları
+PP-Bizon | Fuel Rod	Yakıt Çubuğu
+PP-Bizon | Harvester	Hasatçı
+PP-Bizon | High Roller	Savurgan
+PP-Bizon | Irradiated Alert	Radyasyon Uyarısı
+PP-Bizon | Judgement of Anubis	Anubis'in Adaleti
+PP-Bizon | Jungle Slipstream	Orman Rüzgarı
+PP-Bizon | Lumen	Lümen
+PP-Bizon | Modern Hunter	Modern Avcı
+PP-Bizon | Night Ops	Gece Operasyonu
+PP-Bizon | Night Riot	Gece İsyanı
+PP-Bizon | Photic Zone	Fotik Alan
+PP-Bizon | Runic	Rünik
+PP-Bizon | Rust Coat	Pas Kaplı
+PP-Bizon | Sand Dashed	Kum Tireli
+PP-Bizon | Seabird	Deniz Kuşu
+PP-Bizon | Space Cat	Uzay Kedisi
+PP-Bizon | Thermal Currents	Sıcak Esinti
+PP-Bizon | Traitor	Hain
+PP-Bizon | Urban Dashed	Şehir Tireli
+PP-Bizon | Water Sigil	Su Mührü
+PP-Bizon | Wood Block Camo	Ahşap Blok Kamuflaj
+Pallet of Presents	Hediye Paleti
+Paracord Knife	Paraşüt Kordonu Saplı Bıçak
+Paracord Knife | Blue Steel	Mavi Çelik
+Paracord Knife | Boreal Forest	Kuzey Ormanı
+Paracord Knife | Case Hardened	Sertleştirilmiş Kasa
+Paracord Knife | Crimson Web	Kızıl Ağ
+Paracord Knife | Damascus Steel	Şam Çeliği
+Paracord Knife | Fade	Solgun
+Paracord Knife | Forest DDPAT	Orman DDPAT
+Paracord Knife | Marble Fade	Solgun Mermer
+Paracord Knife | Night Stripe	Gece Çizgisi
+Paracord Knife | Rust Coat	Pas Kaplı
+Paracord Knife | Safari Mesh	Safari Ağı
+Paracord Knife | Scorched	Alazlanmış
+Paracord Knife | Slaughter	Katliam
+Paracord Knife | Stained	Lekeli
+Paracord Knife | Tiger Tooth	Kaplan Dişi
+Paracord Knife | Ultraviolet	Morötesi
+Paracord Knife | Urban Masked	Gizli Şehir
+Paris 2023 Ancient Souvenir Package	Paris 2023 Ancient Hatıra Paketi
+Paris 2023 Anubis Souvenir Package	Paris 2023 Anubis Hatıra Paketi
+Paris 2023 Challengers Autograph Capsule	Paris 2023 Meydan Okuyanlar İmza Kapsülü
+Paris 2023 Challengers Sticker Capsule	Paris 2023 Meydan Okuyanlar Çıkartma Kapsülü
+Paris 2023 Champions Autograph Capsule	Paris 2023 Şampiyonlar İmza Kapsülü
+Paris 2023 Contenders Autograph Capsule	Paris 2023 Mücadeleciler İmza Kapsülü
+Paris 2023 Contenders Sticker Capsule	Paris 2023 Mücadeleciler Çıkartma Kapsülü
+Paris 2023 Inferno Souvenir Package	Paris 2023 Inferno Hatıra Paketi
+Paris 2023 Legends Autograph Capsule	Paris 2023 Efsaneler İmza Kapsülü
+Paris 2023 Legends Sticker Capsule	Paris 2023 Efsaneler Çıkartma Kapsülü
+Paris 2023 Mirage Souvenir Package	Paris 2023 Mirage Hatıra Paketi
+Paris 2023 Nuke Souvenir Package	Paris 2023 Nuke Hatıra Paketi
+Paris 2023 Overpass Souvenir Package	Paris 2023 Overpass Hatıra Paketi
+Paris 2023 Vertigo Souvenir Package	Paris 2023 Vertigo Hatıra Paketi
+Paris 2023 Viewer Pass	Paris 2023 İzleyici Bileti
+Paris 2023 Viewer Pass + 3 Souvenir Tokens	Paris 2023 İzleyici Bileti + 3 Hatıra Jetonu
+Patch	Yama
+Patch | Abandon Hope	Ümidi Bıraksın
+Patch | Anchors Aweigh	Çapa Kalktı
+Patch | Aquatic Offensive	Su Saldırısı
+Patch | Bayonet Frog	Süngü Kurbağası
+Patch | Bloodhound	Kan Tazısı
+Patch | Breakout	Firar
+Patch | Chicken Lover	Tavuk Sever
+Patch | City 17	Şehir 17
+Patch | Combine Helmet	İttifak Miğferi
+Patch | Copper Lambda	Bakır Lambda
+Patch | Crazy Banana	Çılgın Muz
+Patch | Cruising Ray	Seyir Işığı
+Patch | Danger Zone	Tehlikeli Bölge
+Patch | Dead Men	Ölüler
+Patch | Death From Below	Derinlerden Gelen Ölüm
+Patch | Dragon	Ejder
+Patch | Easy Peasy	Çocuk Oyuncağı
+Patch | Elder God	Kadim Tanrı
+Patch | Giant Squid	Dev Mürekkep Balığı
+Patch | Health	Sağlık
+Patch | Howl	Uluma
+Patch | Longevity	Uzun Ömür
+Patch | Mad Sushi	Çılgın Suşi
+Patch | Meal Time	Yemek Vakti
+Patch | Metal Gold Nova I	Metal Altın Nova I
+Patch | Metal Gold Nova Master	Metal Usta Altın Nova
+Patch | Metal Legendary Eagle	Metal Efsanevi Kartal
+Patch | Metal Master Guardian Elite	Metal Seçkin Usta Muhafız
+Patch | Metal Master Guardian I	Metal Usta Muhafız I
+Patch | Metal Silver	Metal Gümüş
+Patch | Metal Supreme Master First Class	Metal Birinci Sınıf Üstün Usta
+Patch | Payback	İntikam
+Patch | Phoenix	Anka
+Patch | Rage	Öfke
+Patch | Shattered Web	Parçalanmış Ağ
+Patch | Sunset Wave	Gün Batımı Dalgası
+Patch | Sustenance!	Yiyecek!
+Patch | The Boss	Patron
+Patch | Vanguard	Öncü
+Patch | Vigilance	Tetikte
+Patch | Welcome to the Clutch	Clutch'a Hoş Geldiniz
+Patch | Wildfire	Yaban Ateşi
+Perfect World Graffiti Box	Perfect World Grafiti Kutusu
+Perfect World Sticker Capsule 1	Perfect World Çıkartma Kapsülü 1
+Perfect World Sticker Capsule 2	Perfect World Çıkartma Kapsülü 2
+Phoenix Pin	Anka Broşu
+Pinups Capsule	Poster Kapsülü
+Poorly Drawn Capsule	Çiziktirilmişler Kapsülü
+Primeiro Tenente | Brazilian 1st Battalion	Primeiro Tenente | Brezilya 1. Taburu
+Prisma 2 Case	Prizma 2 Kasası
+Prisma Case	Prizma Kasası
+Prisma Case Key	Prizma Kasası Anahtarı
+Prof. Shahmat | Elite Crew	Prof. Şahmat | Seçkin Tayfa
+R8 Revolver | Amber Fade	Solgun Sarı
+R8 Revolver | Banana Cannon	Muz Topu
+R8 Revolver | Blaze	Alev
+R8 Revolver | Bone Forged	Kadim Kadavra
+R8 Revolver | Bone Mask	Kemik Maske
+R8 Revolver | Canal Spray	Canal Sprey
+R8 Revolver | Cobalt Grip	Kobalt Kabza
+R8 Revolver | Crazy 8	Çılgın 8
+R8 Revolver | Crimson Web	Kızıl Ağ
+R8 Revolver | Dark Chamber	Karanlık Hazne
+R8 Revolver | Desert Brush	Çöl Çalısı
+R8 Revolver | Fade	Solgun
+R8 Revolver | Grip	Kavrama
+R8 Revolver | Inlay	Kakma
+R8 Revolver | Junk Yard	Hurdalık
+R8 Revolver | Leafhopper	Yaprak Piresi
+R8 Revolver | Llama Cannon	Lama Topu
+R8 Revolver | Mauve Aside	Leylak Bir Yana
+R8 Revolver | Memento	Yadigâr
+R8 Revolver | Monarch	Hükûmdar
+R8 Revolver | Night	Gece
+R8 Revolver | Phoenix Marker	Anka Keçeli Kalemi
+R8 Revolver | Reboot	Yeniden Başlat
+R8 Revolver | Skull Crusher	Kafatası Ezici
+R8 Revolver | Survivalist	Hayatta Kalma Uzmanı
+Radicals Box	Radikaller Kutusu
+Recoil Case	Yılan Kasası
+Revolution Case	Devrim Kasası
+Revolver Case	Revolver Kasası
+Revolver Case Key	Revolver Kasası Anahtarı
+Rezan The Ready | Sabre	Becerikli Rezan | Sabre
+Rezan the Redshirt | Sabre	Kırmızı Gömlek Rezan | Sabre
+Rio 2022 Ancient Souvenir Package	Rio 2022 Ancient Hatıra Paketi
+Rio 2022 Challengers Autograph Capsule	Rio 2022 Meydan Okuyanlar İmza Kapsülü
+Rio 2022 Challengers Sticker Capsule	Rio 2022 Meydan Okuyanlar Çıkartma Kapsülü
+Rio 2022 Champions Autograph Capsule	Rio 2022 Şampiyonlar İmza Kapsülü
+Rio 2022 Contenders Autograph Capsule	Rio 2022 Mücadeleciler İmza Kapsülü
+Rio 2022 Contenders Sticker Capsule	Rio 2022 Mücadeleciler Çıkartma Kapsülü
+Rio 2022 Dust II Souvenir Package	Rio 2022 Dust II Hatıra Paketi
+Rio 2022 Inferno Souvenir Package	Rio 2022 Inferno Hatıra Paketi
+Rio 2022 Legends Autograph Capsule	Rio 2022 Efsaneler İmza Kapsülü
+Rio 2022 Legends Sticker Capsule	Rio 2022 Efsaneler Çıkartma Kapsülü
+Rio 2022 Mirage Souvenir Package	Rio 2022 Mirage Hatıra Paketi
+Rio 2022 Nuke Souvenir Package	Rio 2022 Nuke Hatıra Paketi
+Rio 2022 Overpass Souvenir Package	Rio 2022 Overpass Hatıra Paketi
+Rio 2022 Vertigo Souvenir Package	Rio 2022 Vertigo Hatıra Paketi
+Rio 2022 Viewer Pass	Rio 2022 İzleyici Bileti
+Rio 2022 Viewer Pass + 3 Souvenir Tokens	Rio 2022 İzleyici Bileti + 3 Hatıra Paketi Jetonu
+SCAR-20 | Arctic Camo Panels	Arktik Kamuflajlı Paneller
+SCAR-20 | Army Sheen	Parlak Ordu
+SCAR-20 | Bloodsport	Avcılık Sporu
+SCAR-20 | Blueprint	Plan
+SCAR-20 | Brass	Pirinç
+SCAR-20 | Caged	Kafes
+SCAR-20 | Carbon Fiber	Karbon Fiber
+SCAR-20 | Cardiac	Kardiyak
+SCAR-20 | Contractor	Paralı Asker
+SCAR-20 | Crimson Web	Kızıl Ağ
+SCAR-20 | Emerald	Zümrüt
+SCAR-20 | Enforcer	Otomatik İnfaz
+SCAR-20 | Fragments	Parçalar
+SCAR-20 | Green Marine	Yeşil Denizci
+SCAR-20 | Grotto	Mağara
+SCAR-20 | Jungle Slipstream	Orman Rüzgarı
+SCAR-20 | Outbreak	Salgın
+SCAR-20 | Palm	Palmiye
+SCAR-20 | Poultrygeist	Tavukların Geçiti
+SCAR-20 | Powercore	Güç Çekirdeği
+SCAR-20 | Sand Mesh	Kum Ağı
+SCAR-20 | Short Ochre	Kısa Sarı
+SCAR-20 | Sirocco Script	Sirocco Yazısı
+SCAR-20 | Splash Jam	Reçel Lekesi
+SCAR-20 | Stone Mosaico	Taş Mozaik
+SCAR-20 | Storm	Fırtına
+SCAR-20 | Torn	Yırtık
+SCAR-20 | Trail Blazer	Yol Gösterici
+SCAR-20 | Wild Berry	Yabani Böğürtlen
+SCAR-20 | Zinc	Çinko
+SG 553 | Aerial	Havadan
+SG 553 | Anodized Navy	Eloksal Donanma
+SG 553 | Army Sheen	Parlak Ordu
+SG 553 | Barricade	Barikat
+SG 553 | Basket Halftone	Ara Ton Sepet
+SG 553 | Berry Gel Coat	Böğürtlenli Kaplama
+SG 553 | Bleached	Kemik Beyazı
+SG 553 | Bulldozer	Buldozer
+SG 553 | Candy Apple	Elma Şekeri
+SG 553 | Colony IV	4. Koloni
+SG 553 | Damascus Steel	Şam Çeliği
+SG 553 | Danger Close	Yakın Tehlike
+SG 553 | Darkwing	Kara Kanat
+SG 553 | Desert Blossom	Çöl Çiçeği
+SG 553 | Dragon Tech	Ejderha Teknolojisi
+SG 553 | Fallout Warning	Atık Tehlikesi
+SG 553 | Gator Mesh	Kertenkele Ağı
+SG 553 | Hazard Pay	Risk Ödemesi
+SG 553 | Hypnotic	Hipnotik
+SG 553 | Lush Ruins	Bereketli Harabeler
+SG 553 | Night Camo	Gece Kamuflajı
+SG 553 | Phantom	Hayalet
+SG 553 | Pulse	Nabız
+SG 553 | Safari Print	Safari Baskısı
+SG 553 | Tiger Moth	Kaplan Güve
+SG 553 | Tornado	Kasırga
+SG 553 | Traveler	Yolcu
+SG 553 | Ultraviolet	Morötesi
+SG 553 | Wave Spray	Dalga Spreyi
+SG 553 | Waves Perforated	Delikli Dalgalar
+SSG 08 | Abyss	Abis
+SSG 08 | Acid Fade	Solgun Asit
+SSG 08 | Azure Glyph	Mavi Glif
+SSG 08 | Big Iron	Büyük Demir
+SSG 08 | Blood in the Water	Sudaki Kan
+SSG 08 | Bloodshot	Kan Çanağı
+SSG 08 | Blue Spruce	Mavi Ladin
+SSG 08 | Blush Pour	Pembe Birleşim
+SSG 08 | Calligrafaux	Kaligrafi
+SSG 08 | Carbon Fiber	Karbon Fiber
+SSG 08 | Dark Water	Kara Su
+SSG 08 | Death Strike	Ölüm Saldırısı
+SSG 08 | Death's Head	Kuru Kafa Kelebeği
+SSG 08 | Detour	Sapma
+SSG 08 | Dragonfire	Ejder Ateşi
+SSG 08 | Fever Dream	Hezeyan
+SSG 08 | Ghost Crusader	Hayalet Akıncı
+SSG 08 | Green Ceramic	Yeşil Seramik
+SSG 08 | Grey Smoke	Gri Duman
+SSG 08 | Halftone Whorl	Ara Ton Kıvrım
+SSG 08 | Hand Brake	El Freni
+SSG 08 | Jungle Dashed	Orman Tireli
+SSG 08 | Lichen Dashed	Yosun Tireli
+SSG 08 | Mainframe 001	Ana Bilgisayar 001
+SSG 08 | Mayan Dreams	Mayalı Düşleri
+SSG 08 | Memorial	Anıt
+SSG 08 | Orange Filigree	Turuncu Filigran
+SSG 08 | Parallax	Paralaks
+SSG 08 | Prey	Av
+SSG 08 | Rapid Transit	Hızlı Ulaşım
+SSG 08 | Red Stone	Kızıl Taş
+SSG 08 | Sand Dune	Kumul
+SSG 08 | Sea Calico	Deniz Pamuğu
+SSG 08 | Slashed	Kesilmiş
+SSG 08 | Spring Twilly	İlkbahar Eşarbı
+SSG 08 | Threat Detected	Tehdit Saptandı
+SSG 08 | Tiger Tear	Kaplan Pençesi
+SSG 08 | Tropical Storm	Tropikal Fırtına
+Safecracker Voltzmann | The Professionals	Kasa Hırsızı Voltzmann | Profesyoneller
+Sawed-Off | Amber Fade	Solgun Sarı
+Sawed-Off | Analog Input	Analog Girdi
+Sawed-Off | Apocalypto	Apokalipto
+Sawed-Off | Bamboo Shadow	Bambu Gölgesi
+Sawed-Off | Black Sand	Kara Kum
+Sawed-Off | Brake Light	Fren Lambası
+Sawed-Off | Clay Ambush	Kil Tuzağı
+Sawed-Off | Copper	Bakır
+Sawed-Off | Crimson Batik	Kızıl Batik
+Sawed-Off | Devourer	Yok Edici
+Sawed-Off | First Class	Birinci Sınıf
+Sawed-Off | Forest DDPAT	Orman DDPAT
+Sawed-Off | Full Stop	Son Durak
+Sawed-Off | Fusion	Füzyon
+Sawed-Off | Highwayman	Eşkıya
+Sawed-Off | Irradiated Alert	Radyasyon Uyarısı
+Sawed-Off | Jungle Thicket	Orman Çalılığı
+Sawed-Off | Kiss♥Love	Öpücük♥Aşk
+Sawed-Off | Limelight	Dikkat Çeker
+Sawed-Off | Lunar Wyrm	Ay Yılanı
+Sawed-Off | Morris	Bahar Dansı
+Sawed-Off | Mosaico	Mozaik
+Sawed-Off | Orange DDPAT	Turuncu DDPAT
+Sawed-Off | Parched	Susuz
+Sawed-Off | Rust Coat	Pas Kaplı
+Sawed-Off | Sage Spray	Adaçayı Spreyi
+Sawed-Off | Serenity	Huzur
+Sawed-Off | Snake Camo	Yılan Kamuflaj
+Sawed-Off | Spirit Board	Ruh Tahtası
+Sawed-Off | The Kraken	Kraken
+Sawed-Off | Wasteland Princess	Çöl Prensesi
+Sawed-Off | Zander	Uzun Levrek
+Seal Team 6 Soldier | NSWC SEAL	Seal Team 6 Askeri | NSWC SEAL
+Sealed Dead Hand Terminal	Mühürlü Ölü El Terminali
+Sealed Genesis Terminal	Mühürlü Doğuş Terminali
+Sealed Graffiti	Mühürlü Grafiti
+Sealed Graffiti | 8-Ball	8-Top
+Sealed Graffiti | Ace	As
+Sealed Graffiti | Applause	Alkış
+Sealed Graffiti | BEEP	BİP
+Sealed Graffiti | BOOM	BUM
+Sealed Graffiti | Backstab	Sırtından Bıçaklama
+Sealed Graffiti | Banana	Muz
+Sealed Graffiti | Blood Boiler	Kanlı Kazan
+Sealed Graffiti | Bock Bock	Gıdak Gıdak
+Sealed Graffiti | Broken Heart	Kırık Kalp
+Sealed Graffiti | Cerberus	Kerberos
+Sealed Graffiti | Chabo	Japonez
+Sealed Graffiti | Chef Kiss	Şefin Öpücüğü
+Sealed Graffiti | Chess King	Satranç Kralı
+Sealed Graffiti | Choke	Basireti Bağlanma
+Sealed Graffiti | Clutch King	Clutch Kralı
+Sealed Graffiti | Cocky	Ukala
+Sealed Graffiti | Crown	Taç
+Sealed Graffiti | Dead Now	Öldü
+Sealed Graffiti | Death Sentence	Ölüm Cezası
+Sealed Graffiti | Denied	Reddedildi
+Sealed Graffiti | Double	Çift
+Sealed Graffiti | Drug War Veteran	Tecrübeli Uyuşturucu Savaşçısı
+Sealed Graffiti | Easy Peasy	Çocuk Oyuncağı
+Sealed Graffiti | Eat It	Ye Onu
+Sealed Graffiti | Eco	Eko
+Sealed Graffiti | Eye Spy	Casus Göz
+Sealed Graffiti | Fancy Koi	Süslü Koi Balığı
+Sealed Graffiti | Fart	Pırt
+Sealed Graffiti | Fire Serpent	Ateş Yılanı
+Sealed Graffiti | Flickshot	Ani Vuruş
+Sealed Graffiti | God of Fortune	Talih Tanrısı
+Sealed Graffiti | Goofy	Şapşal
+Sealed Graffiti | Grimace	Ekşi Surat
+Sealed Graffiti | Guardian	Muhafız
+Sealed Graffiti | Guardian Dragon	Muhafız Ejder
+Sealed Graffiti | Hamster Hawk	Hamster Kartal
+Sealed Graffiti | Happy Cat	Mutlu Kedi
+Sealed Graffiti | Heart	Kalp
+Sealed Graffiti | Hop	Şerbetçi Otu
+Sealed Graffiti | Howling Dawn	Uluyan Şafak
+Sealed Graffiti | Jump Shot	Zıplama Vuruşu
+Sealed Graffiti | Kawaii Killer CT	Sevimli Katil AT
+Sealed Graffiti | Kawaii Killer Terrorist	Sevimli Katil Terörist
+Sealed Graffiti | Keep the Change	Üstü Kalsın
+Sealed Graffiti | King Me	Beni Kral İlan Et
+Sealed Graffiti | Kiss	Öpücük
+Sealed Graffiti | Kisses	Öpücükler
+Sealed Graffiti | Lightbulb	Ampul
+Sealed Graffiti | Little Bock	Civciv
+Sealed Graffiti | Little Crown	Küçük Taç
+Sealed Graffiti | Little EZ	EZ
+Sealed Graffiti | Longevity	Uzun Ömür
+Sealed Graffiti | Loser	Ezik
+Sealed Graffiti | Mr. Teeth	Bay Diş
+Sealed Graffiti | NT	İD
+Sealed Graffiti | Nice Shot	İyi Atış
+Sealed Graffiti | Noodles	Erişte
+Sealed Graffiti | Noscope	Dürbünsüz
+Sealed Graffiti | OMG	Aman Tanrım
+Sealed Graffiti | Okay	Tamam
+Sealed Graffiti | Old School	Geleneksel
+Sealed Graffiti | Oops	Aman
+Sealed Graffiti | Phoenix	Anka
+Sealed Graffiti | Piggles	Domuzcuk
+Sealed Graffiti | Pocket BBQ	Cepte Barbekü
+Sealed Graffiti | Puke	Kusmuk
+Sealed Graffiti | Question Mark	Soru İşareti
+Sealed Graffiti | Quickdraw	Hızlıçekim
+Sealed Graffiti | Rage	Öfke
+Sealed Graffiti | Rage Mode	Öfke Modu
+Sealed Graffiti | Real MVP	Gerçek EDO
+Sealed Graffiti | Recoil AK-47	Geri Tepme - AK-47
+Sealed Graffiti | Recoil AUG	Geri Tepme - AUG
+Sealed Graffiti | Recoil AWP	Geri Tepme - AWP
+Sealed Graffiti | Recoil CZ-75	Geri Tepme - CZ-75
+Sealed Graffiti | Recoil FAMAS	Geri Tepme - FAMAS
+Sealed Graffiti | Recoil Galil AR	Geri Tepme - Galil AR
+Sealed Graffiti | Recoil M4A1-S	Geri Tepme - M4A1-S
+Sealed Graffiti | Recoil M4A4	Geri Tepme - M4A4
+Sealed Graffiti | Recoil MAC-10	Geri Tepme - MAC-10
+Sealed Graffiti | Recoil MP7	Geri Tepme - MP7
+Sealed Graffiti | Recoil MP9	Geri Tepme - MP9
+Sealed Graffiti | Recoil P90	Geri Tepme - P90
+Sealed Graffiti | Recoil PP-Bizon	Geri Tepme - PP-Bizon
+Sealed Graffiti | Recoil SG 553	Geri Tepme - SG 553
+Sealed Graffiti | Recoil UMP-45	Geri Tepme - UMP-45
+Sealed Graffiti | Recoil XM1014	Geri Tepme - XM1014
+Sealed Graffiti | Rice Bomb	Pirinç Bombası
+Sealed Graffiti | Rising Skull	Yükselen Kafatası
+Sealed Graffiti | Rly	Cidden mi?!
+Sealed Graffiti | Shave Master	Rende Ustası
+Sealed Graffiti | Sheriff	Şerif
+Sealed Graffiti | Shining Star	Parlak Yıldız
+Sealed Graffiti | Shooting Star Return	Kayan Yıldızın Dönüşü
+Sealed Graffiti | Silver Bullet	Gümüş Mermi
+Sealed Graffiti | Skull n' Crosshairs	Kafatası ve Göstergeler
+Sealed Graffiti | Smarmy	Sırnaşık
+Sealed Graffiti | Smirk	Sırıtma
+Sealed Graffiti | Smooch	Buse
+Sealed Graffiti | Sorry	Pardon
+Sealed Graffiti | Speechless	Suskun
+Sealed Graffiti | Still Happy	Hâlâ Mutlu
+Sealed Graffiti | Take Flight	Topukla
+Sealed Graffiti | Terror Rice	Korkunç Pirinç
+Sealed Graffiti | Thoughtfull	Düşünceli
+Sealed Graffiti | Toasted	Kızarmış
+Sealed Graffiti | Tombstone	Mezartaşı
+Sealed Graffiti | Toy Tiger	Oyuncak Kaplan
+Sealed Graffiti | Twin Koi	İkiz Koi Balığı
+Sealed Graffiti | Uh Oh	Eyvah
+Sealed Graffiti | Unicorn	Tek Boynuzlu At
+Sealed Graffiti | Water Gun	Su Tabancası
+Sealed Graffiti | Welcome to the Clutch	Clutch'a Hoş Geldiniz
+Sealed Graffiti | Winged Defuser	Kanatlı Bomba İmhacısı
+Sealed Graffiti | Wings	Kanatlar
+Sealed Graffiti | Worry	Endişe
+Sealed Graffiti | X-Axes	Çapraz Baltalar
+Sealed Graffiti | X-Knives	Çapraz Bıçaklar
+Sealed Graffiti | Zombie Hop	Zombi
+Sergeant Bombson | SWAT	Başçavuş Bombson | SWAT
+Shadow Case	Gölge Kasası
+Shadow Case Key	Gölge Kasası Anahtarı
+Shadow Daggers	Gölge Hançerler
+Shadow Daggers | Autotronic	Ototronik
+Shadow Daggers | Black Laminate	Siyah Laminant
+Shadow Daggers | Blue Steel	Mavi Çelik
+Shadow Daggers | Boreal Forest	Kuzey Ormanı
+Shadow Daggers | Bright Water	Parlak Su
+Shadow Daggers | Case Hardened	Sertleştirilmiş Kasa
+Shadow Daggers | Crimson Web	Kızıl Ağ
+Shadow Daggers | Damascus Steel	Şam Çeliği
+Shadow Daggers | Fade	Solgun
+Shadow Daggers | Forest DDPAT	Orman DDPAT
+Shadow Daggers | Freehand	Boşel
+Shadow Daggers | Lore	Mazi
+Shadow Daggers | Marble Fade	Solgun Mermer
+Shadow Daggers | Night	Gece
+Shadow Daggers | Rust Coat	Pas Kaplı
+Shadow Daggers | Safari Mesh	Safari Ağı
+Shadow Daggers | Scorched	Alazlanmış
+Shadow Daggers | Slaughter	Katliam
+Shadow Daggers | Stained	Lekeli
+Shadow Daggers | Tiger Tooth	Kaplan Dişi
+Shadow Daggers | Ultraviolet	Morötesi
+Shadow Daggers | Urban Masked	Gizli Şehir
+Shanghai 2024 Ancient Souvenir Package	Şanghay 2024 Ancient Hatıra Paketi
+Shanghai 2024 Anubis Souvenir Package	Şanghay 2024 Anubis Hatıra Paketi
+Shanghai 2024 Challengers Autograph Capsule	Şanghay 2024 Meydan Okuyanlar İmza Kapsülü
+Shanghai 2024 Challengers Sticker Capsule	Şanghay 2024 Meydan Okuyanlar Çıkartma Kapsülü
+Shanghai 2024 Champions Autograph Capsule	Şanghay 2024 Şampiyonlar İmza Kapsülü
+Shanghai 2024 Contenders Autograph Capsule	Şanghay 2024 Mücadeleciler İmza Kapsülü
+Shanghai 2024 Contenders Sticker Capsule	Şanghay 2024 Mücadeleciler Çıkartma Kapsülü
+Shanghai 2024 Dust II Souvenir Package	Şanghay 2024 Dust II Hatıra Paketi
+Shanghai 2024 Inferno Souvenir Package	Şanghay 2024 Inferno Hatıra Paketi
+Shanghai 2024 Legends Autograph Capsule	Şanghay 2024 Efsaneler İmza Kapsülü
+Shanghai 2024 Legends Sticker Capsule	Şanghay 2024 Efsaneler Çıkartma Kapsülü
+Shanghai 2024 Mirage Souvenir Package	Şanghay 2024 Mirage Hatıra Paketi
+Shanghai 2024 Nuke Souvenir Package	Şanghay 2024 Nuke Hatıra Paketi
+Shanghai 2024 Vertigo Souvenir Package	Şanghay 2024 Vertigo Hatıra Paketi
+Shanghai 2024 Viewer Pass	Şanghay 2024 İzleyici Bileti
+Shanghai 2024 Viewer Pass + 3 Souvenir Tokens	Şanghay 2024 İzleyici Bileti + 3 Hatıra Jetonu
+Shattered Web Case	Parçalanmış Ağ Kasası
+Singapore 2026 Viewer Pass	Singapur 2026 İzleyici Bileti
+Singapore 2026 Viewer Pass + 900 Tokens	Singapur 2026 İzleyici Bileti + 900 Jeton
+Sir Bloody Darryl Royale | The Professionals	Sör Kanlı Royale Darryl | Profesyoneller
+Sir Bloody Loudmouth Darryl | The Professionals	Sör Kanlı Geveze Darryl | Profesyoneller
+Sir Bloody Miami Darryl | The Professionals	Sör Kanlı Miami Darryl | Profesyoneller
+Sir Bloody Silent Darryl | The Professionals	Sör Kanlı Sessiz Darryl | Profesyoneller
+Sir Bloody Skullhead Darryl | The Professionals	Sör Kanlı Kurukafa Darryl | Profesyoneller
+Skeleton Knife	İskelet Bıçak
+Skeleton Knife | Blue Steel	Mavi Çelik
+Skeleton Knife | Boreal Forest	Kuzey Ormanı
+Skeleton Knife | Case Hardened	Sertleştirilmiş Kasa
+Skeleton Knife | Crimson Web	Kızıl Ağ
+Skeleton Knife | Damascus Steel	Şam Çeliği
+Skeleton Knife | Fade	Solgun
+Skeleton Knife | Forest DDPAT	Orman DDPAT
+Skeleton Knife | Marble Fade	Solgun Mermer
+Skeleton Knife | Night Stripe	Gece Çizgisi
+Skeleton Knife | Rust Coat	Pas Kaplı
+Skeleton Knife | Safari Mesh	Safari Ağı
+Skeleton Knife | Scorched	Alazlanmış
+Skeleton Knife | Slaughter	Katliam
+Skeleton Knife | Stained	Lekeli
+Skeleton Knife | Tiger Tooth	Kaplan Dişi
+Skeleton Knife | Ultraviolet	Morötesi
+Skeleton Knife | Urban Masked	Gizli Şehir
+Skill Groups Capsule	Yetenek Grubu Kapsülü
+Slid3 Capsule	Slid3 Kapsülü
+Slingshot | Phoenix	Sapan | Anka
+Snakebite Case	Yılan Isırığı Kasası
+Soldier | Phoenix	Asker | Anka
+Special Agent Ava | FBI	Özel Ajan Ava | FBI
+Specialist Gloves	Uzman Eldivenleri
+Specialist Gloves | Big Swell	Dev Dalga
+Specialist Gloves | Blackbook	Kara Kitap
+Specialist Gloves | Buckshot	Saçma
+Specialist Gloves | Chocolate Chesterfield	Kapitone Çikolata
+Specialist Gloves | Cloud Chaser	Bulut Avcısı
+Specialist Gloves | Crimson Kimono	Kızıl Kimono
+Specialist Gloves | Crimson Web	Kızıl Ağ
+Specialist Gloves | Emerald Web	Zümrüt Ağ
+Specialist Gloves | Fade	Solgun
+Specialist Gloves | Field Agent	Saha Ajanı
+Specialist Gloves | Forest DDPAT	Orman DDPAT
+Specialist Gloves | Foundation	Temel
+Specialist Gloves | Lime Polycam	Açık Yeşil Kamuflaj
+Specialist Gloves | Lt. Commander	Binbaşı
+Specialist Gloves | Marble Fade	Solgun Mermer
+Specialist Gloves | Pillow Punchers	Yastık Yumruklar
+Specialist Gloves | Sunburst	Güneş Patlaması
+Specialist Gloves | Tiger Strike	Kaplan Saldırısı
+Spectrum 2 Case	Spektrum 2 Kasası
+Spectrum 2 Case Key	Spektrum 2 Kasası Anahtarı
+Spectrum Case	Spektrum Kasası
+Spectrum Case Key	Spektrum Kasası Anahtarı
+Sport Gloves	Spor Eldivenler
+Sport Gloves | Amphibious	Amfibik
+Sport Gloves | Arid	Kurak
+Sport Gloves | Big Game	Büyük Av
+Sport Gloves | Blaze	Alev
+Sport Gloves | Bronze Morph	Bronz Karışımı
+Sport Gloves | Creme Pinstripe	Krem Çizgili
+Sport Gloves | Frosty	Kırağı
+Sport Gloves | Hedge Maze	Labirent
+Sport Gloves | Occult	Ezoterik Motif
+Sport Gloves | Pandora's Box	Pandora'nın Kutusu
+Sport Gloves | Red Racer	Kırmızı Yarışçı
+Sport Gloves | Scarlet Shamagh	Al Poşu
+Sport Gloves | Slingshot	Sapan
+Sport Gloves | Superconductor	Süper İletken
+Sport Gloves | Ultra Violent	Parlak Menekşe
+Sport Gloves | Violet Beadwork	Mor Boncuk İşlemesi
+Sticker	Çıkartma
+Sticker Capsule	Çıkartma Kapsülü
+Sticker Capsule 2	Çıkartma Kapsülü 2
+Sticker | 360 No Scope	360° Dürbünsüz Vuruş
+Sticker | Abalone Strafe (Holo)	Strafe - Deniz Kulağı (Holo)
+Sticker | Ace Clutch Co. (Holo)	Ace Clutch A.Ş. (Holo)
+Sticker | Ace Devil (Foil)	Ace Devil (Parlak)
+Sticker | Aceberry (Glitter)	Ölü Meyve (Parıltılı)
+Sticker | Aces High	Maça Ası
+Sticker | Aces High (Holo)	Maça Ası (Holo)
+Sticker | Aeldari Avatar	Aeldari Avatarı
+Sticker | After Hours Stabbyfish	Bıçaklı Balık (Mesai Sonrası)
+Sticker | Agent Kucumber	Ajan salatalıK
+Sticker | Agent Select	Ajan Seçimi
+Sticker | Aim And Fire	Nişan Al ve Ateş Et
+Sticker | Ain't A Rental (Foil)	Kiralık Değil (Parlak)
+Sticker | Airhorn	Havalı Korna
+Sticker | Airhorn (Glitter)	Havalı Korna (Parıltılı)
+Sticker | Akihabara Accept Surf Ava (Foil)	Sörfçü Ava - Akihabara Benimsemesi (Parlak)
+Sticker | All Hail the King (Foil)	Krala Selam Durun (Parlak)
+Sticker | Ancient Beast	Kadim Canavar
+Sticker | Ancient Beast (Foil)	Kadim Canavar (Parlak)
+Sticker | Ancient Marauder	Kadim Yağmacı
+Sticker | Ancient Protector	Kadim Koruyucu
+Sticker | Angry T	Öfkeli T
+Sticker | Apple A Day (Glitter)	Günde Bir Elma (Parıltılı)
+Sticker | Approaching Site (Foil)	Alana Yaklaşılıyor (Parlak)
+Sticker | Arms Race	Silahlı Yarışı
+Sticker | Assassin	Suikastçı
+Sticker | Assassin (Holo)	Suikastçı (Holo)
+Sticker | Assterisk (Foil)	Assterisk (Parlak)
+Sticker | Assterisk (Glitter)	Assterisk (Parıltılı)
+Sticker | Awp Country	Awp Diyarı
+Sticker | B'nana Strike	Muz Saldırısı
+Sticker | B-A-N-A-N-A-S (Foil)	M-U-Z-L-A-R (Parlak)
+Sticker | Baaa-ckstabber!	Sırtından Bıçaaa-klayan!
+Sticker | Baby Cerberus	Yavru Kerberos
+Sticker | Baby Fire Serpent	Yavru Ateş Yılanı
+Sticker | Baby Howl	Yavru Uluma
+Sticker | Baby Lore	Yavru Bilgin Ejderha
+Sticker | Baby Medusa	Yavru Medusa
+Sticker | Backstab	Sırtından Bıçaklama
+Sticker | Badge of Service	Hizmet Rozeti
+Sticker | Banana	Muz
+Sticker | Bananart (Foil)	Muz Sanatı (Parlak)
+Sticker | Basilisk (Foil)	Basilisk (Parlak)
+Sticker | Batter Up	Vurucu
+Sticker | Battle Scarred	Savaş Görmüş
+Sticker | Battle Scarred (Holo)	Savaş Görmüş (Parlak)
+Sticker | Battlefield Portal	Battlefield Portalı
+Sticker | Beaky Decade	Gagalı 10 Yıl
+Sticker | Big Clucks (Foil)	Big Clucks (Parlak)
+Sticker | Big Red Rocket	Büyük Kırmızı Roket
+Sticker | Big Red Rocket (Glitter)	Büyük Kırmızı Roket (Parıltılı)
+Sticker | Bite Me (Foil)	Bite Me (Parlak)
+Sticker | Black Dog	Siyah Köpek
+Sticker | Black Jaggyfish	Keskin Diş (Siyah)
+Sticker | Black Shark Shooter	Nişancı Köpek Balığı (Siyah)
+Sticker | Blaze Breeze	Alev Esintisi
+Sticker | Blaze Surf K (Foil)	Sörfçü K - Alev (Parlak)
+Sticker | Blinky	Kısık Gözler
+Sticker | Blitzkrieg	Yıldırım Harekâtı
+Sticker | Blood Boiler	Kanlı Kazan
+Sticker | Blood Moon Tentaskull	Dokunaçkafatası (Kanlı Ay)
+Sticker | Blood Moon Wave Rider	Dalgaların Ustası (Kanlı Ay)
+Sticker | Bloodthirster (Foil)	Bloodthirster (Parlak)
+Sticker | Blue Gem (Glitter)	Mavi Cevher (Parıltılı)
+Sticker | Blue Gnar	Dino (Mavi)
+Sticker | Blue Lethal	Ölümcül (Mavi)
+Sticker | Blue Shark Shooter	Nişancı Köpek Balığı (Mavi)
+Sticker | Blue Swallow	Mavi Kırlangıç
+Sticker | Bolt Charge	Şimşek Akımı
+Sticker | Bolt Charge (Foil)	Şimşek Akımı (Parlak)
+Sticker | Bolt Energy	Şimşek Enerjisi
+Sticker | Bolt Energy (Foil)	Şimşek Enerjisi (Parlak)
+Sticker | Bolt Strike	Yıldırım Çarpması
+Sticker | Bolt Strike (Foil)	Yıldırım Çarpması (Parlak)
+Sticker | Bomb Code	Bomba Kodu
+Sticker | Bomb Doge	Bomba Köpeği
+Sticker | Bomb On Board	Sırtımda Bomba Var
+Sticker | Bomb Planted (Holo)	Bomba kuruldu (Holo)
+Sticker | Bomb Squad (Foil)	Bomba İmha Ekibi (Parlak)
+Sticker | Bombsquad	Bomba İmhacısı
+Sticker | Bombsquad (Foil)	Bomba İmhacısı (Parlak)
+Sticker | Boner Snap	Kemik Kırılması
+Sticker | Boner Snap (Holo)	Kemik Kırılması (Holo)
+Sticker | Boom (Foil)	Boom (Parlak)
+Sticker | Boom Blast	Patlama Etkisi
+Sticker | Boom Blast (Glitter)	Patlama Etkisi (Parıltılı)
+Sticker | Boom Detonation	İnfilak
+Sticker | Boom Detonation (Glitter)	İnfilak (Parıltılı)
+Sticker | Boom Epicenter	Patlama Merkezi
+Sticker | Boom Epicenter (Glitter)	Patlama Merkezi (Parıltılı)
+Sticker | Boom Trail	Patlama Yolu
+Sticker | Boom Trail (Glitter)	Patlama Yolu (Parıltılı)
+Sticker | Boost (Holo)	Destekli Zıplama (Holo)
+Sticker | Boreal Blast	Kuzey Ormanı Esintisi
+Sticker | Born To Peek (Foil)	Born To Peek (Parlak)
+Sticker | Bossy Burger	Patron Burger
+Sticker | Box Logo	Kutu Logosu
+Sticker | Broken Fang	Kırık Diş
+Sticker | Broken Fang (Holo)	Kırık Diş (Holo)
+Sticker | Bubble Gum Skill Surf (Holo)	Yetenekli Sörfçü - Balonlu Sakız (Holo)
+Sticker | BullHit (Lenticular)	Kurşun Deliği (Merceksi)
+Sticker | Bullet Hell (Foil)	Bullet Hell (Parlak)
+Sticker | Bullet Rain	Kurşun Yağmuru
+Sticker | Bullet Rain (Foil)	Kurşun Yağmuru (Parlak)
+Sticker | Bum A Smoke	Yak Bir Tane
+Sticker | Burn Them All	Yak Onların Hepsini
+Sticker | Burnout (Lenticular)	Yanan Lastik (Merceksi)
+Sticker | C-S On The Go	Yolda CS
+Sticker | CS On The Mind	Kafadaki CS
+Sticker | CS20 Classic (Holo)	CS20 Klasik (Holo)
+Sticker | CT Tracks (Glitter)	AT Ayak İzi (Parıltılı)
+Sticker | CT in Banana	Muzdaki AT
+Sticker | Call Your Flashes	İlk Flaşta Aşk
+Sticker | Camper (Foil)	Camper (Parlak)
+Sticker | Candy Apples	Elma Şekeri
+Sticker | Candy Buttery (Holo)	Pürüzsüz - Bonbon (Holo)
+Sticker | Cat Call	Kedi Çağrısı
+Sticker | Cbbl (Holo)	Cobblestone (Holo)
+Sticker | Censored	Sansürlü
+Sticker | Censored (Foil)	Sansürlü (Parlak)
+Sticker | Cerberus	Kerberos
+Sticker | Chabo	Japonez
+Sticker | Chaos Marine (Foil)	Chaos Marine (Parlak)
+Sticker | Checkered Kukri	Damalı Kukri
+Sticker | Chi Bomb	Ki Bombası
+Sticker | Chicken Lover	Tavuk Sever
+Sticker | Chicken Strike	Tavuk Saldırısı
+Sticker | Chicken Whisperer	Tavuklu Köyün Kavalcısı
+Sticker | Chicken of the Sky	Gökyüzünün Tavuğu
+Sticker | Chief (Foil)	Chief (Parlak)
+Sticker | Chompers	Sivri Dişler
+Sticker | Choose Wisely	Akıllıca Seç
+Sticker | Chrome Dome (Holo)	Krom Kafa (Holo)
+Sticker | Clavis (Foil)	Clavis (Parlak)
+Sticker | Clicking Heads	Kafa Tıklayıcısı
+Sticker | Clown Nose	Palyaço Burnu
+Sticker | Clown Wig	Palyaço Peruğu
+Sticker | Coiled Strike	Sarmal Saldırı
+Sticker | Coiled Strike (Holo)	Sarmal Saldırı (Holo)
+Sticker | Combine Helmet	İttifak Miğferi
+Sticker | Combine Helmet (Holo)	İttifak Miğferi (Holo)
+Sticker | Come Here Boy	Gel Buraya
+Sticker | Cone Zone (Holo)	Koni Bölgesi (Holo)
+Sticker | Conspiracy Club (Holo)	Komplo Kulübü (Holo)
+Sticker | Coral Skill Surf (Holo)	Yetenekli Sörfçü - Mercan (Holo)
+Sticker | Cotton Candy Flow (Holo)	Akıntı - Pamuk Şekeri (Holo)
+Sticker | Countdown	Geri Sayım
+Sticker | Countdown (Foil)	Geri Sayım (Parlak)
+Sticker | Countdown (Holo)	Geri Sayım (Holo)
+Sticker | Counter-Tech	Anti-Terörist Teknolojisi
+Sticker | Crimson Web Poison Frog (Foil)	Zehirli Kurbağa - Kızıl Ağ (Parlak)
+Sticker | Crown (Foil)	Taç (Parlak)
+Sticker | Cry Baby	Ağlak
+Sticker | Cubix Connexion	Kübik Bağlantı
+Sticker | Cursed Penmanship	Lanetli İmza
+Sticker | Cutie (Holo)	Tatlış (Holo)
+Sticker | Cyber Chicken (Holo)	Siber Tavuk (Holo)
+Sticker | DJ Safecracker (Lenticular)	DJ Kasa Hırsızı (Merceksi)
+Sticker | Dark Water Surf Ava (Foil)	Sörfçü Ava - Kara Su (Parlak)
+Sticker | Dead Eye	Keskin Nişancı
+Sticker | Dead Eye (Holo)	Keskin Nişancı (Holo)
+Sticker | Death Comes	Ecel Gelir
+Sticker | Defusal Sprint	Tez İmha
+Sticker | Defuse It (Holo)	İmha Et (Holo)
+Sticker | Delicious Tears	Leziz Gözyaşları
+Sticker | Dessert Eagle	Tatlı Kartalı
+Sticker | Devouring Flame	Yiyip Bitiren Alev
+Sticker | Devouring Flame (Holo)	Yiyip Bitiren Alev (Holo)
+Sticker | Digi-Strike (Lenticular)	Sanal Bebek (Merceksi)
+Sticker | Digital Dashboard (Lenticular)	Dijital Gösterge (Merceksi)
+Sticker | Dinked	Dinkledi
+Sticker | Dirty Money	Kirli Para
+Sticker | Distinguished Master Guardian	Güzide Usta Muhafız
+Sticker | Distinguished Master Guardian (Holo)	Güzide Usta Muhafız (Holo)
+Sticker | Don't Worry	Endişelenme
+Sticker | Don't Worry (Foil)	Endişelenme (Parlak)
+Sticker | Don't Worry (Holo)	Endişelenme (Holo)
+Sticker | Don't Worry, I'm Pro	Endişelenme, Ben Pro'yum
+Sticker | Doomed	Lanetlenmiş
+Sticker | Door Stuck (Foil)	Kapı Sıkıştı (Folyo)
+Sticker | Doppler Poison Frog (Foil)	Zehirli Kurbağa - Doppler (Parlak)
+Sticker | Doru The Fox	Tilki Doru
+Sticker | Dragon	Ejder
+Sticker | Dragon (Foil)	Ejder (Parlak)
+Sticker | Dragon Fruit (Foil)	Ejder Meyvesi (Parlak)
+Sticker | Dragon Lore (Foil)	Bilgin Ejderha (Parlak)
+Sticker | Dragon Lore Surf Ava (Foil)	Sörfçü Ava - Bilgin Ejderha (Parlak)
+Sticker | Dragon Tale	Bir Ejderha Hikâyesi
+Sticker | Dragon's Keep	Ejderhanın Kalesi
+Sticker | DreamHack Winter 2014	DreamHack Kış 2014
+Sticker | DreamHack Winter 2014 (Foil)	DreamHack Kış 2014 (Parlak)
+Sticker | Dreams And Mimics	Rüyâlar ve Canavarlar
+Sticker | Drug War Veteran	Tecrübeli Uyuşturucu Savaşçısı
+Sticker | Dust FA (Foil)	Dust Futbol Federasyonu (Parlak)
+Sticker | Dystopian Gaze (Lenticular)	Distopik Bakış (Merceksi)
+Sticker | ESL One Cologne 2014 (Blue)	ESL One Köln 2014 (Mavi)
+Sticker | ESL One Cologne 2014 (Red)	ESL One Köln 2014 (Kırmızı)
+Sticker | Early Bird (Foil)	Erkenci (Parlak)
+Sticker | Easy For Ricksaw	Ricksaw için Kolay
+Sticker | Easy Peasy	Çocuk Oyuncağı
+Sticker | Eco Mode (Foil)	Eco Mode (Parlak)
+Sticker | Eco Rush	Eko Saldırı
+Sticker | Econometer (Lenticular)	Ekonometre (Merceksi)
+Sticker | Electric Avenue (Lenticular)	Electric Avenue (Merceksi)
+Sticker | Emperor (Foil)	Emperor (Parlak)
+Sticker | Endless Cycle	Sonsuz Döngü
+Sticker | Enemy Spotted	Düşman Görüldü
+Sticker | Enemy Spotted (Holo)	Düşman Görüldü (Parlak)
+Sticker | Ethereal Gaze (Foil)	Ruhani Bakış (Parlak)
+Sticker | Evidence (Holo)	Delil (Holo)
+Sticker | Exo Jumper	Exo Zıplatıcısı
+Sticker | Explosive Strength	Patlayıcı Güç
+Sticker | Explosives	Patlayıcılar
+Sticker | Explosives (Foil)	Patlayıcılar (Parlak)
+Sticker | Extermination	İmha
+Sticker | Eyes In The Sky (Foil)	Gözler Yukarıda (Parlak)
+Sticker | Eyes of Farlow	Farlow'un Gözleri
+Sticker | Face Me (Foil)	Karşıma Çık (Parlak)
+Sticker | Factory Sealed (Foil)	Fabrika Mühürlü (Parlak)
+Sticker | Fade Lethal	Ölümcül (Solgun)
+Sticker | Fade Mangos	Solgun Mangolar
+Sticker | Fancy Koi	Süslü Koi Balığı
+Sticker | Fancy Koi (Foil)	Süslü Koi Balığı (Parlak)
+Sticker | Fearsome	Korkunç
+Sticker | Fearsome (Holo)	Korkunç (Holo)
+Sticker | Fight like a Girl	Kız Gibi Dövüş
+Sticker | Fire Serpent Surf K (Foil)	Sörfçü K - Ateş Yılanı (Parlak)
+Sticker | Fire in the Hole (Holo)	Bomba Geliyor (Holo)
+Sticker | Fireball	Ateş Topu
+Sticker | Firestarter (Holo)	Kundakçı (Holo)
+Sticker | First Lap (Holo)	İlk Tur (Holo)
+Sticker | Flame Buttery (Holo)	Pürüzsüz - Ateş (Holo)
+Sticker | Flame Tier6 (Holo)	6. Seviye - Ateş (Holo)
+Sticker | Flammable (Foil)	Yanıcı (Parlak)
+Sticker | Flashbang	Flaş Bombası
+Sticker | Flashblack (Holo)	Karartıcı Flaş (Holo)
+Sticker | Flex	Kaslı
+Sticker | Flick Shotter	Hızlı Atıcı
+Sticker | Flickshot	Ani Vuruş
+Sticker | Fly High	Yüksekten Uçan
+Sticker | Fools Gold Wave Rider	Dalgaların Ustası (Pirit)
+Sticker | Forge Tier6 (Holo)	6. Seviye - Demirhane (Holo)
+Sticker | Forty Two	Kırk İki
+Sticker | Free Range	Gezen Tavuk
+Sticker | Freeze (Lenticular)	Kıpırdama (Merceksi)
+Sticker | Fresh Cut	Taze Kesilmiş
+Sticker | Friend Code	Arkadaş Kodu
+Sticker | Froggles (Holo)	Dalış Maskesi (Holo)
+Sticker | From The Deep	Derin Sulardan
+Sticker | From The Deep (Glitter)	Derin Sulardan (Parıltılı)
+Sticker | From The Source	Kaynaktan
+Sticker | From The Vine (Holo)	Sarmaşıktan (Holo)
+Sticker | Fruit Fly (Foil)	Meyve Sineği (Parlak)
+Sticker | Get Clucked	Al Sana
+Sticker | Get Smoked (Holo)	Dumanlı (Holo)
+Sticker | Glare	Ters Bakış
+Sticker | Global Elite	Dünyaca Seçkin
+Sticker | Global Elite (Foil)	Dünyaca Seçkin (Parlak)
+Sticker | Global TV (Lenticular)	Global TV (Merceksi)
+Sticker | Gloves On	Eldiven Zorunludur
+Sticker | Go Boom (Glitter)	Go Boom (Parıltılı)
+Sticker | God of Fortune	Talih Tanrısı
+Sticker | Gold Nova	Altın Nova
+Sticker | Gold Nova (Holo)	Altın Nova (Holo)
+Sticker | Gold Teef (Foil)	Altın Dişler (Parlak)
+Sticker | Gold Web	Altın Ağ
+Sticker | Gold Web (Foil)	Altın Ağ (Parlak)
+Sticker | Golf Cart	Golf Arabası
+Sticker | Gonna Leave A Mark	İz Bırakır
+Sticker | Gonna Leave A Mark (Holo)	İz Bırakır (Holo)
+Sticker | Good As New (Foil)	Yeni Gibi (Parlak)
+Sticker | Good Game	İyi Oyun
+Sticker | Good Luck	İyi Şanslar
+Sticker | Good Sports	Sportmen
+Sticker | Good Versus Evil	İyiye Karşı Kötü
+Sticker | Googly Eye (Lenticular)	Oynar Göz (Merceksi)
+Sticker | Great Wave	Büyük Dalga
+Sticker | Great Wave (Foil)	Büyük Dalga (Parlak)
+Sticker | Great Wave (Holo)	Büyük Dalga (Holo)
+Sticker | Green Bombster	Bombacı (Yeşil)
+Sticker | Green Cyclawps	Tek Göz (Yeşil)
+Sticker | Green Gnar	Dino (Yeşil)
+Sticker | Green Lethal	Ölümcül (Yeşil)
+Sticker | Green Shark Shooter	Nişancı Köpek Balığı (Yeşil)
+Sticker | Green Swallow	Yeşil Kırlangıç
+Sticker | Green's Problem	Yeşilin Sorunu
+Sticker | Guardian Dragon	Muhafız Ejder
+Sticker | Guardian Dragon (Foil)	Muhafız Ejder (Parlak)
+Sticker | Guinea Pig (Holo)	Gine Domuzu (Holo)
+Sticker | Gutted	Tertemiz
+Sticker | Hamster Hawk	Hamster Kartal
+Sticker | Handheld (Lenticular)	El C4'ü (Merceksi)
+Sticker | Hands Off (Foil)	Sakın Dokunma (Parlak)
+Sticker | Hard Cluck Life	Gıdaksız Hayat
+Sticker | Hard Cluck Life (Foil)	Gıdaksız Hayat (Parlak)
+Sticker | Hard Cluck Life (Holo)	Gıdaksız Hayat (Holo)
+Sticker | Harp of War (Holo)	Savaş Arpı (Holo)
+Sticker | Have Fun	İyi Eğlenceler
+Sticker | Head In Hands	Kafa Ellerde
+Sticker | Head In Hands (Glitter)	Kafa Ellerde (Parıltılı)
+Sticker | Headhunter (Foil)	Kelle Avcısı (Parlak)
+Sticker | Headless Chicken	Kafasız Tavuk
+Sticker | Headshot Guarantee	Kafadan Vuruş Garanti
+Sticker | Health (Gold)	Sağlık (Altın)
+Sticker | Heckler	Alaycı
+Sticker | Hello AK-47	Selam AK-47
+Sticker | Hello AK-47 (Gold)	Selam AK-47 (Altın)
+Sticker | Hello AUG	Selam AUG
+Sticker | Hello AUG (Gold)	Selam AUG (Altın)
+Sticker | Hello AWP	Selam AWP
+Sticker | Hello AWP (Gold)	Selam AWP (Altın)
+Sticker | Hello CZ75-Auto	Selam CZ75-Auto
+Sticker | Hello CZ75-Auto (Gold)	Selam CZ75-Auto (Altın)
+Sticker | Hello FAMAS	Selam FAMAS
+Sticker | Hello FAMAS (Gold)	Selam FAMAS (Altın)
+Sticker | Hello Galil AR	Selam Galil AR
+Sticker | Hello Galil AR (Gold)	Selam Galil AR (Altın)
+Sticker | Hello M4A1-S	Selam M4A1-S
+Sticker | Hello M4A1-S (Gold)	Selam M4A1-S (Altın)
+Sticker | Hello M4A4	Selam M4A4
+Sticker | Hello M4A4 (Gold)	Selam M4A4 (Altın)
+Sticker | Hello MAC-10	Selam MAC-10
+Sticker | Hello MAC-10 (Gold)	Selam MAC-10 (Altın)
+Sticker | Hello MP7	Selam MP7
+Sticker | Hello MP7 (Gold)	Selam MP7 (Altın)
+Sticker | Hello MP9	Selam MP9
+Sticker | Hello MP9 (Gold)	Selam MP9 (Altın)
+Sticker | Hello P90	Selam P90
+Sticker | Hello P90 (Gold)	Selam P90 (Altın)
+Sticker | Hello PP-Bizon	Selam PP-Bizon
+Sticker | Hello PP-Bizon (Gold)	Selam PP-Bizon (Altın)
+Sticker | Hello SG 553	Selam SG 553
+Sticker | Hello SG 553 (Gold)	Selam SG 553 (Altın)
+Sticker | Hello UMP-45	Selam UMP-45
+Sticker | Hello UMP-45 (Gold)	Selam UMP-45 (Altın)
+Sticker | Hello XM1014	Selam XM1014
+Sticker | Hello XM1014 (Gold)	Selam XM1014 (Altın)
+Sticker | Hi, My Game Is	Selam, Oyunumun Adı
+Sticker | Hidden Hero (Foil)	Gizli Kahraman (Parlak)
+Sticker | High Five!	Çak Bi' Beşlik!
+Sticker | High Five! (Glitter)	Çak Bi' Beşlik! (Parıltılı)
+Sticker | High Heat	Yüksek Isı
+Sticker | Hippocamp	At Balığı
+Sticker | Hippocamp (Holo)	At Balığı (Holo)
+Sticker | Hostage Rescue	Rehine Kurtarma
+Sticker | Hot Pepper (Holo)	Acı Biber (Holo)
+Sticker | Hot Rod Heat	Yarış Alevi
+Sticker | Howling Dawn	Şafakta Uluyan
+Sticker | Hydro Geyser	Hidro Gayzer
+Sticker | Hydro Stream	Hidro Akış
+Sticker | Hydro Wave	Hidro Dalga
+Sticker | Hypnoteyes (Holo)	Hipnotize Gözler (Holo)
+Sticker | Hypnotic Surf K (Foil)	Sörfçü K - Hipnotik (Parlak)
+Sticker | I Conquered	Fethettim
+Sticker | I'm Lit	Alev Alevim
+Sticker | In The Fire (Foil)	Ateşler İçinde (Parlak)
+Sticker | Incineration	Kül Etme
+Sticker | Incineration (Holo)	Kül Etme (Holo)
+Sticker | Inferno Diorama (Foil)	Inferno Dioraması (Parlak)
+Sticker | Infinite Diamond (Holo)	Sonsuz Elmas (Holo)
+Sticker | Infinite Triangle (Holo)	Sonsuz Üçgen (Holo)
+Sticker | Juice Box (Holo)	Meyve Suyu Kutusu (Holo)
+Sticker | Just Trolling	Sadece Trollüyorum
+Sticker | Kawaii Eyes (Glitter)	Kawaii Gözler (Parıltılı)
+Sticker | Kawaii Killer CT	Sevimli Katil AT
+Sticker | Kawaii Killer Terrorist	Sevimli Katil Terörist
+Sticker | Kill Count	Leş Sayısı
+Sticker | Kill Count (Holo)	Leş Sayısı (Holo)
+Sticker | Killjoy	Oyunbozan
+Sticker | Killjoy (Holo)	Oyunbozan (Holo)
+Sticker | Killometer	Kilometre
+Sticker | King Crasswater (Foil)	Kral Crasswater (Parlak)
+Sticker | King on the Field	Kral Oyuna Girdi
+Sticker | Knife Club	Bıçak Kulübü
+Sticker | Knife Streak (Holo)	Bıçak Serisi (Holo)
+Sticker | Knife's Edge	Bıçağın Kenarı
+Sticker | Knives Out	Bıçaklar
+Sticker | Laser Beam	Lazer Işını
+Sticker | Last Vance (Gold)	Last Vance (Altın)
+Sticker | Leaving The Station (Holo)	İstasyondan Ayrıl (Holo)
+Sticker | Lefty (CT)	Solak (AT)
+Sticker | Lefty (T)	Solak (T)
+Sticker | Legendary	Efsanevi
+Sticker | Legendary (Foil)	Efsanevi (Parlak)
+Sticker | Legendary Eagle	Efsanevi Kartal
+Sticker | Legendary Eagle (Holo)	Efsanevi Kartal (Holo)
+Sticker | Legendary Eagle Master	Usta Efsanevi Kartal
+Sticker | Legendary Eagle Master (Holo)	Usta Efsanevi Kartal (Holo)
+Sticker | Lemin	Limon
+Sticker | Let's Roll-oll	Hadi Başlayalım-lım
+Sticker | Let's Roll-oll (Holo)	Hadi Başlayalım-lım (Holo)
+Sticker | Liquid Fire	Sıvı Ateş
+Sticker | Liquid Fire (Holo)	Sıvı Ateş (Holo)
+Sticker | Lit (Holo)	Alev (Holo)
+Sticker | Little Mischief	Küçük Haylaz
+Sticker | Llama Cannon	Lama Topu
+Sticker | Lock In	Kilitli
+Sticker | Longevity	Uzun Ömür
+Sticker | Longevity (Foil)	Uzun Ömür (Parlak)
+Sticker | Lore Poison Frog (Foil)	Zehirli Kurbağa - Mazi (Parlak)
+Sticker | Lorena (Foil)	Lorena (Parlak)
+Sticker | Lost In Smoke (Foil)	Lost In Smoke (Parlak)
+Sticker | Lotus (Glitter)	Lotus (Parıltılı)
+Sticker | Loving Eyes (Holo)	Sevgi Dolu Gözler (Holo)
+Sticker | Lucas (Foil)	Lucas (Parlak)
+Sticker | Luck Skill	Şanslı Yetenek
+Sticker | Luck Skill (Foil)	Şanslı Yetenek (Parlak)
+Sticker | Lucky 13	Şanslı 13
+Sticker | Lucky 13 (Foil)	Şanslı 13 (Parlak)
+Sticker | Lucky Cat (Foil)	Şanslı Kedi (Parlak)
+Sticker | Lucky Charms (Foil)	Uğurlu Süsler (Parlak)
+Sticker | Lurker (Foil)	Lurker (Parlak)
+Sticker | Magic Rush Ball (Lenticular)	Sihirli Rush Topu (Merceksi)
+Sticker | Mahjong Rooster	Mahjong Horozu
+Sticker | Manticore	Mantikor
+Sticker | Manticore (Holo)	Mantikor (Holo)
+Sticker | Massive Pear	İri Armut
+Sticker | Master Guardian	Usta Muhafız
+Sticker | Master Guardian (Holo)	Usta Muhafız (Holo)
+Sticker | Master Guardian Elite	Seçkin Usta Muhafız
+Sticker | Master Guardian Elite (Holo)	Seçkin Usta Muhafız (Holo)
+Sticker | Mastermind	Üst Akıl
+Sticker | Mastermind (Holo)	Üst Akıl (Holo)
+Sticker | Mercury Flick (Holo)	Flick - Cıva (Holo)
+Sticker | Miami Buttery (Holo)	Pürüzsüz - Miami (Holo)
+Sticker | Miami Flick (Holo)	Flick - Miami (Holo)
+Sticker | Miami Flow (Holo)	Akıntı - Miami (Holo)
+Sticker | Miami Skill Surf (Holo)	Yetenekli Sörfçü - Miami (Holo)
+Sticker | Miami Stabbyfish	Bıçaklı Balık (Miami)
+Sticker | Miami Tier6 (Holo)	6. Seviye - Miami (Holo)
+Sticker | Miami Wave Rider	Dalgaların Ustası (Miami)
+Sticker | Mimicapsule	Mimikapsül
+Sticker | Mind Games (Holo)	Akıl Oyunları (Holo)
+Sticker | Mister Chief	Bay Chief
+Sticker | Mondays	Pazartesiler
+Sticker | Monster	Canavar
+Sticker | Mood Ring Strafe (Holo)	Strafe - Ruh Hâli Yüzüğü (Holo)
+Sticker | Move It	Hareket Et
+Sticker | Move It (Foil)	Hareket Et (Parlak)
+Sticker | Move It (Holo)	Hareket Et (Holo)
+Sticker | Mr. Chompy	Bay Koparan
+Sticker | Mr. Chompy (Foil)	Bay Koparan (Parlak)
+Sticker | Mustachio (Foil)	Bıyık (Parlak)
+Sticker | My Little Friend	Benim Küçük Dostum
+Sticker | My Other Awp	Diğer Awp Silahım
+Sticker | NITRO! (Lenticular)	NITRO! (Merceksi)
+Sticker | Nelu the Bear	Ayı Nelu
+Sticker | Neon MVP (Lenticular)	Neon MVP (Merceksi)
+Sticker | Neon Opal Strafe (Holo)	Strafe - Neon Opal (Holo)
+Sticker | New Sheriff (Foil)	Yeni Şerif (Parlak)
+Sticker | Nice Shot	İyi Atış
+Sticker | Ninja Defuse	Ninja Bomba İmhası
+Sticker | No Pats	Vatansız
+Sticker | No Pats (Holo)	Vatansız (Holo)
+Sticker | Noble	Asil
+Sticker | Noble (Holo)	Asil (Holo)
+Sticker | Noble Steed	Asil At
+Sticker | Noodles	Erişte
+Sticker | Not A Bot	Bot Değil
+Sticker | Not For Resale	Tekrar Satılamaz
+Sticker | Nuke Beast	Nuke Canavarı
+Sticker | Obey SAS	SAS'e İtaat
+Sticker | Ocean Sunset Flick (Holo)	Flick - Okyanusta Gün Batımı (Holo)
+Sticker | Ocean Sunset Skill Surf (Holo)	Yetenekli Sörfçü - Okyanusta Gün Batımı (Holo)
+Sticker | Ocean Sunset Stabbyfish	Bıçaklı Balık (Okyanusta Gün Batımı)
+Sticker | Old School (Lenticular)	Eski Moda (Merceksi)
+Sticker | On An Eco (Foil)	Çevre Dostu (Parlak)
+Sticker | One Shot One Kill	Bir Atışta Bir Leş
+Sticker | Opal Flick (Holo)	Flick - Opal (Holo)
+Sticker | Operation Riptide	Girdap Operasyonu
+Sticker | Orange Gnar	Dino (Turuncu)
+Sticker | Ouchie (Foil)	Uf Oldu (Parlak)
+Sticker | Overloaded (Glitter)	Aşırı Yük (Parıltılı)
+Sticker | Overpass Diorama (Foil)	Overpass Dioraması (Parlak)
+Sticker | PAC AI (Foil)	PAC AI (Parlak)
+Sticker | Pain Train (Holo)	Acı Treni (Holo)
+Sticker | Pandamonium	Panda Terörü
+Sticker | Partyboy	Partici
+Sticker | Partyboy (Lenticular)	Partici (Merceksi)
+Sticker | Peek Me (Foil)	Karşıma Çık (Parlak)
+Sticker | Peek-A-Boo	Ce-ee
+Sticker | Peekle	Turşu
+Sticker | Pepper Gauge (Lenticular)	Acı Namlu (Merceksi)
+Sticker | Phoenix (Foil)	Anka (Parlak)
+Sticker | Phoenix Reborn	Anka Yeniden Doğuyor
+Sticker | Phoenix Reborn (Foil)	Anka Yeniden Doğuyor (Parlak)
+Sticker | Piece Of Cake	Çantada Keklik
+Sticker | Pigeon Master	Güvercin Ustası
+Sticker | Pineapple On Pizza (Lenticular)	Ananaslı Pizza (Merceksi)
+Sticker | Pink Jaggyfish	Keskin Diş (Pembe)
+Sticker | Pixel Avenger	Terörist Piksel
+Sticker | Pixiu (Foil)	Pixiu (Parlak)
+Sticker | Please Be Patient	Lütfen Sabırlı Olun
+Sticker | Please Return To	Lütfen Şuraya İade Edin
+Sticker | Pocket BBQ	Cepte Barbekü
+Sticker | Poo Cocktail Supreme (Lenticular)	Spesiyal Kaka Kokteyli (Merceksi)
+Sticker | Poorly Drawn Ava	Çiziktirilmiş Ava
+Sticker | Poorly Drawn Ava (Holo)	Çiziktirilmiş Ava (Holo)
+Sticker | Poorly Drawn Balkan	Çiziktirilmiş Balkan
+Sticker | Poorly Drawn Balkan (Holo)	Çiziktirilmiş Balkan (Holo)
+Sticker | Poorly Drawn Bloody Darryl	Çiziktirilmiş Kanlı Darryl
+Sticker | Poorly Drawn Bloody Darryl (Holo)	Çiziktirilmiş Kanlı Darryl (Holo)
+Sticker | Poorly Drawn Chicken	Çiziktirilmiş Tavuk
+Sticker | Poorly Drawn Chicken (Holo)	Çiziktirilmiş Tavuk (Holo)
+Sticker | Poorly Drawn FBI	Çiziktirilmiş FBI
+Sticker | Poorly Drawn FBI (Holo)	Çiziktirilmiş FBI (Holo)
+Sticker | Poorly Drawn IDF	Çiziktirilmiş IDF
+Sticker | Poorly Drawn IDF (Holo)	Çiziktirilmiş IDF (Holo)
+Sticker | Poorly Drawn Leet Crew	Çiziktirilmiş \"Leet Crew\"
+Sticker | Poorly Drawn Leet Crew (Holo)	Çiziktirilmiş \"Leet Crew\" (Holo)
+Sticker | Poorly Drawn Number K	Çiziktirilmiş Sayı K
+Sticker | Poorly Drawn Number K (Holo)	Çiziktirilmiş Sayı K (Holo)
+Sticker | Poorly Drawn SAS	Çiziktirilmiş SAS
+Sticker | Poorly Drawn SAS (Holo)	Çiziktirilmiş SAS (Holo)
+Sticker | Poorly Drawn Terrorist	Çiziktirilmiş Terörist
+Sticker | Poorly Drawn Terrorist (Holo)	Çiziktirilmiş Terörist (Holo)
+Sticker | Pop Pup	Yavru Pop
+Sticker | Press Start	Başlat'a Bas
+Sticker | Primaris Keychain	Primaris Anahtarlığı
+Sticker | Pros Don't Fake	Pro'lar Fake Atmaz
+Sticker | Pungent Comms	Leş Gibi İletişim
+Sticker | Pure Malt (Foil)	Saf Malt (Parlak)
+Sticker | Purple Bombster	Bombacı (Mor)
+Sticker | Purple Cyclawps	Tek Göz (Mor)
+Sticker | Purple Gnar	Dino (Mor)
+Sticker | Purple Jaggyfish	Keskin Diş (Mor)
+Sticker | Purrurists (Foil)	Purrurists (Parlak)
+Sticker | Pushing Smokes (Glitter)	Pushing Smokes (Parıltılı)
+Sticker | Quality Control (Holo)	Kalite Kontrol (Holo)
+Sticker | Queen Ava (Foil)	Kraliçe Ava (Parlak)
+Sticker | Queen Of Pain	Acı Kraliçesi
+Sticker | Quick Peek	Hızlı Bakış
+Sticker | Radiograph	Radyograf
+Sticker | Radiograph (Foil)	Radyograf (Parlak)
+Sticker | Radiograph (Holo)	Radyograf (Holo)
+Sticker | Radish K	Turp K
+Sticker | Rage	Öfke
+Sticker | Rainbow Route (Holo)	Gökkuşağı Yolu (Holo)
+Sticker | Rat Pack	Sıçan Ekibi
+Sticker | Ready For Battle	Savaşa Hazır
+Sticker | Ready For Battle (Holo)	Savaşa Hazır (Holo)
+Sticker | Red Cyclawps	Tek Göz (Kırmızı)
+Sticker | Red Shades (Foil)	Kırmızı Gözlük (Parlak)
+Sticker | Red Shark Shooter	Nişancı Köpek Balığı (Kırmızı)
+Sticker | Ribbon Tie	Kurdele
+Sticker | Rice Bomb	Pirinç Bombası
+Sticker | Rising Skull	Yükselen Kafatası
+Sticker | Rock, Paper, Scissors (Foil)	Taş, Kâğıt, Makas (Parlak)
+Sticker | Rocket Skates	Roket Patenler
+Sticker | Rocket Skates (Holo)	Roket Patenler (Holo)
+Sticker | Roentgen Raceclub	Röntgen Yarış Kulübü
+Sticker | Romanov's Fire (Foil)	Romanov'un Ateşi (Parlak)
+Sticker | Roosty Boosty (Foil)	Roosty Boosty (Parlak)
+Sticker | Ruby Stream (Lenticular)	Kızıl Akış (Merceksi)
+Sticker | Ruby Wave (Lenticular)	Kızıl Dalga (Merceksi)
+Sticker | Run Boost Lift Kits	Koşarak Destekli Zıplama Kitleri
+Sticker | Run CT, Run	Koş AT, Koş
+Sticker | Run T, Run	Koş T, Koş
+Sticker | SAS Chicken	SAS Tavuk
+Sticker | Safari Shine	Safari Parlaklığı
+Sticker | Safety First (Holo)	Önce Güvenlik (Holo)
+Sticker | Salute!	Selam!
+Sticker | Sand Dune Baja Tour	Kumul Baja Turu
+Sticker | Save Me	Beni Kurtar
+Sticker | Say Cheese (Holo)	Gülümse (Holo)
+Sticker | Scorch Loop	Kavurucu Döngü
+Sticker | Scorch Loop (Reverse)	Kavurucu Döngü (Ters)
+Sticker | Scratch N' Whiff	Kazı Kokla
+Sticker | Seeing Red	Kırmızı Görmek
+Sticker | Seeing Red (Foil)	Kırmızı Görmek (Parlak)
+Sticker | Seek & Destroy	Ara & Yok Et
+Sticker | Sent With Love	Sevgilerimle
+Sticker | Separate Pixels	Ayrı Pikseller
+Sticker | Shattered Web	Parçalanmış Ağ
+Sticker | Shave Master	Rende Ustası
+Sticker | Shifty Tactics	Kurnaz Taktikler
+Sticker | Shooting Star Return	Kayan Yıldızın Dönüşü
+Sticker | Showdown (Foil)	Hesaplaşma (Parlak)
+Sticker | Side Eyes (Lenticular)	Yan Bakış (Merceksi)
+Sticker | Silent Ninja	Sessiz Ninja
+Sticker | Silent Ninja (Foil)	Sessiz Ninja (Parlak)
+Sticker | Silver	Gümüş
+Sticker | Silver (Foil)	Gümüş (Parlak)
+Sticker | Skelly Stabby	İskelet Bıçağı
+Sticker | Skin Lover (Lenticular)	Skinsever (Merceksi)
+Sticker | Skull Bunny	Tavşan Kafatası
+Sticker | Skull Bunny (Glitter)	Tavşan Kafatası (Parıltılı)
+Sticker | Skull Lil Boney	Küçük Şirin Kafatası
+Sticker | Skull Troop	Troop Kafatası
+Sticker | Skulltorgeist	Hedef Kafatası
+Sticker | Smoke Criminal	Sisli Suçlu
+Sticker | Sneaky Beaky Like	Sinsi Bir Tavuk Gibi
+Sticker | Sniper Ahead (Foil)	Keskin Nişancı Var (Parlak)
+Sticker | Snowfall (Glitter)	Kar Tanesi (Parıltılı)
+Sticker | Spartan	Spartalı
+Sticker | Spectators	Seyirciler
+Sticker | Sphinx	Sfenks
+Sticker | Sphinx (Holo)	Sfenks (Holo)
+Sticker | Squeaky Door	Gıcırtılı Kapı
+Sticker | Stalking Prey	Av Peşinde
+Sticker | Stay Frosty	Yerinde Kal
+Sticker | Sticker Bomb Surf Ava (Foil)	Sörfçü Ava - Çıkartma Bombası (Parlak)
+Sticker | Sticker Bomb Surf K (Foil)	Sörfçü K - Çıkartma Bombası (Parlak)
+Sticker | Sting Like A Butterfly	Kelebek Gibi Sok
+Sticker | Stone Scales	Taş Pullar
+Sticker | Stone Scales (Foil)	Taş Pullar (Parlak)
+Sticker | Street Artist (Glitter)	Sokak Sanatçısı (Parıltılı)
+Sticker | Strike A Pose	Poz Ver
+Sticker | Stupid Banana (Foil)	Aptal Muz (Parlak)
+Sticker | Sunset Ocean Tentaskull	Dokunaçkafatası (Okyanusta Gün Batımı)
+Sticker | Support	Destek
+Sticker | Supreme Master First Class	Birinci Sınıf Üstün Usta
+Sticker | Supreme Master First Class (Holo)	Birinci Sınıf Üstün Usta (Holo)
+Sticker | Surf's Up	Sörf
+Sticker | Swag (Foil)	Swag (Parlak)
+Sticker | T On Cat	Kedideki T
+Sticker | T Tracks (Glitter)	T Ayak İzi (Parıltılı)
+Sticker | TV Installation (Lenticular)	TV Kurulumu (Merceksi)
+Sticker | TV On Mirage	Mirage'daki TV
+Sticker | Taste Bud	Tatlı Dil
+Sticker | Taste Buddy (Holo)	Renkli Dil (Holo)
+Sticker | Teamwork (Holo)	Takım Çalışması (Holo)
+Sticker | Temperance	İtidal
+Sticker | Ten Years (Foil)	On Yıl (Parlak)
+Sticker | Terror Rice	Korkunç Pirinç
+Sticker | Terrorist-Tech	Terörist Teknolojisi
+Sticker | Terrorized	Dehşete Düşmüş
+Sticker | The 'Nader	Bombacı
+Sticker | The Awper	Awp'ci
+Sticker | The Baiter	Tuzakçı
+Sticker | The Bomber	Patlatıcı
+Sticker | The Bot	Bot
+Sticker | The Fragger	Leşçi
+Sticker | The Guru	Guru
+Sticker | The Leader	Lider
+Sticker | The Lurker	Pusucu
+Sticker | The Magic Trick	Sihirli Numara
+Sticker | The Magic Trick (Glitter)	Sihirli Numara (Parıltılı)
+Sticker | The Ninja	Ninja
+Sticker | The Pro (Foil)	Pro (Parlak)
+Sticker | The Real MVP (Foil)	The Real MVP (Parlak)
+Sticker | The Samurai	Samuray
+Sticker | The Spartan	Spartalı
+Sticker | The Zombie	Zombi
+Sticker | This Is Fine (Chicken)	Her Şey Yolunda (Tavuk)
+Sticker | This Is Fine (H)	Her Şey Yolunda (H)
+Sticker | This Is Fine (T)	Her Şey Yolunda (T)
+Sticker | Thug Life	Gangster Yaşamı
+Sticker | Till Death Do Us Part	Ölüm Bizi Ayırana Dek
+Sticker | To B or not to B	B'ye Gitmek ya da Gitmemek
+Sticker | Too Late	Çok Geç
+Sticker | Too Old for This	Bu İş için Çok Yaşlı
+Sticker | Tornado Chaos (Foil)	Kasırga Kaosu (Parlak)
+Sticker | Toxic (Foil)	Toxic (Parlak)
+Sticker | Toxic Flow (Holo)	Akıntı - Toksik (Holo)
+Sticker | Toxic Tentaskull	Dokunaçkafatası (Toksik)
+Sticker | Toxic Wave Rider	Dalgaların Ustası (Toksik)
+Sticker | Toy Tiger	Oyuncak Kaplan
+Sticker | Trick Or Threat	Tehdit mi Şaka mı
+Sticker | Trick Or Treat	Şeker mi Şaka mı
+Sticker | Try Hard (Holo)	Çaba Göster (Holo)
+Sticker | Turbo Peek (Foil)	Turbo Peek (Parlak)
+Sticker | Twin Koi	İkiz Koi Balığı
+Sticker | Twin Koi (Holo)	İkiz Koi Balığı (Holo)
+Sticker | Ultra Fruity (Holo)	Meyve Tadında (Holo)
+Sticker | Ultraviolet Poison Frog (Foil)	Zehirli Kurbağa - Ultraviyole (Parlak)
+Sticker | Unicorn	Tek Boynuzlu At
+Sticker | Unicorn (Holo)	Tek Boynuzlu At (Holo)
+Sticker | V For Victory (Holo)	Zaferin Z'si (Holo)
+Sticker | Vertigo's Hero (Holo)	Vertigo'nun Kahramanı (Holo)
+Sticker | Vice Cursor	Vice İmleci
+Sticker | Vigilance	Tetikte
+Sticker | Vigilance (Holo)	Tetikte (Holo)
+Sticker | Vortigaunt the Painter	Ressam Vortigaunt
+Sticker | W Performance Tires	W Performans Lastikleri
+Sticker | WARNING	UYARI
+Sticker | WARNING (Foil)	UYARI (Parlak)
+Sticker | Wallbang	Duvardan Vuruş
+Sticker | Wanna Fight	Kavga mı İstiyorsun
+Sticker | War Penguin	Savaş Pengueni
+Sticker | Water Gun	Su Tabancası
+Sticker | Watermelon Buttery (Holo)	Pürüzsüz - Karpuz (Holo)
+Sticker | Watermelon Flow (Holo)	Akıntı - Karpuz (Holo)
+Sticker | Watermelon Stabbyfish	Bıçaklı Balık (Karpuz)
+Sticker | Watermelon Strafe (Holo)	Strafe - Karpuz (Holo)
+Sticker | Watermelon Tentaskull	Dokunaçkafatası (Karpuz)
+Sticker | Watermelon Tier6 (Holo)	6. Seviye - Karpuz (Holo)
+Sticker | Web Stuck	Ağa Yakalanmış
+Sticker | Web Stuck (Holo)	Ağa Yakalanmış (Holo)
+Sticker | Welcome to the Clutch	Clutch'a Hoş Geldiniz
+Sticker | Well Played	İyi Oyundu
+Sticker | White Bombster	Bombacı (Beyaz)
+Sticker | Winding Scorch	Sarmal Alev
+Sticker | Winding Scorch (Foil)	Sarmal Alev (Parlak)
+Sticker | Windy Walking Club	Windy Walking Kulübü
+Sticker | Winged Defuser	Kanatlı Bomba İmhacısı
+Sticker | Witch	Cadı
+Sticker | Witchcraft	Büyücü
+Sticker | Work For Ammo	Mermi Tokluğuna
+Sticker | Yellow Bombster	Bombacı (Sarı)
+Sticker | Yellow Cyclawps	Tek Göz (Sarı)
+Sticker | Yellow Jaggyfish	Keskin Diş (Sarı)
+Sticker | Yellow Lethal	Ölümcül (Sarı)
+Sticker | Zap Cat	Çarpan Kedi
+Sticker | Zeused	Zeuslandın
+Sticker | Zombie Hop	Zombi
+Sticker | Zombie Lover	Zombi Sever
+Stiletto Knife	Stiletto Bıçak
+Stiletto Knife | Blue Steel	Mavi Çelik
+Stiletto Knife | Boreal Forest	Kuzey Ormanı
+Stiletto Knife | Case Hardened	Sertleştirilmiş Kasa
+Stiletto Knife | Crimson Web	Kızıl Ağ
+Stiletto Knife | Damascus Steel	Şam Çeliği
+Stiletto Knife | Fade	Solgun
+Stiletto Knife | Forest DDPAT	Orman DDPAT
+Stiletto Knife | Marble Fade	Solgun Mermer
+Stiletto Knife | Night Stripe	Gece Çizgisi
+Stiletto Knife | Rust Coat	Pas Kaplı
+Stiletto Knife | Safari Mesh	Safari Ağı
+Stiletto Knife | Scorched	Alazlanmış
+Stiletto Knife | Slaughter	Katliam
+Stiletto Knife | Stained	Lekeli
+Stiletto Knife | Tiger Tooth	Kaplan Dişi
+Stiletto Knife | Ultraviolet	Morötesi
+Stiletto Knife | Urban Masked	Gizli Şehir
+Stockholm 2021 Ancient Souvenir Package	Stockholm 2021 Ancient Hatıra Paketi
+Stockholm 2021 Challengers Patch Pack	Stockholm 2021 Meydan Okuyanlar Yama Paketi
+Stockholm 2021 Challengers Sticker Capsule	Stockholm 2021 Meydan Okuyanlar Çıkartma Kapsülü
+Stockholm 2021 Champions Autograph Capsule	Stockholm 2021 Şampiyonlar İmza Kapsülü
+Stockholm 2021 Contenders Patch Pack	Stockholm 2021 Mücadeleciler Yama Paketi
+Stockholm 2021 Contenders Sticker Capsule	Stockholm 2021 Mücadeleciler Çıkartma Kapsülü
+Stockholm 2021 Dust II Souvenir Package	Stockholm 2021 Dust II Hatıra Paketi
+Stockholm 2021 Finalists Autograph Capsule	Stockholm 2021 Finalistler İmza Kapsülü
+Stockholm 2021 Inferno Souvenir Package	Stockholm 2021 Inferno Hatıra Paketi
+Stockholm 2021 Legends Patch Pack	Stockholm 2021 Efsaneler Yama Paketi
+Stockholm 2021 Legends Sticker Capsule	Stockholm 2021 Efsaneler Çıkartma Kapsülü
+Stockholm 2021 Mirage Souvenir Package	Stockholm 2021 Mirage Hatıra Paketi
+Stockholm 2021 Nuke Souvenir Package	Stockholm 2021 Nuke Hatıra Paketi
+Stockholm 2021 Overpass Souvenir Package	Stockholm 2021 Overpass Hatıra Paketi
+Stockholm 2021 Vertigo Souvenir Package	Stockholm 2021 Vertigo Hatıra Paketi
+Stockholm 2021 Viewer Pass	Stockholm 2021 İzleyici Bileti
+Stockholm 2021 Viewer Pass + 3 Souvenir Tokens	Stockholm 2021 İzleyici Bileti + 3 Hatıra Jetonu
+Street Soldier | Phoenix	Sokak Askeri | Anka
+Sugarface Capsule	Bebek Surat Kapsülü
+Survival Knife	Hayatta Kalma Bıçağı
+Survival Knife | Blue Steel	Mavi Çelik
+Survival Knife | Boreal Forest	Kuzey Ormanı
+Survival Knife | Case Hardened	Sertleştirilmiş Kasa
+Survival Knife | Crimson Web	Kızıl Ağ
+Survival Knife | Damascus Steel	Şam Çeliği
+Survival Knife | Fade	Solgun
+Survival Knife | Forest DDPAT	Orman DDPAT
+Survival Knife | Marble Fade	Solgun Mermer
+Survival Knife | Night Stripe	Gece Çizgisi
+Survival Knife | Rust Coat	Pas Kaplı
+Survival Knife | Safari Mesh	Safari Ağı
+Survival Knife | Scorched	Alazlanmış
+Survival Knife | Slaughter	Katliam
+Survival Knife | Stained	Lekeli
+Survival Knife | Tiger Tooth	Kaplan Dişi
+Survival Knife | Ultraviolet	Morötesi
+Survival Knife | Urban Masked	Gizli Şehir
+Sustenance! Pin	Yiyecek! Broşu
+Tacticians Music Kit Box	Taktisyenler Müzik Kiti Kutusu
+Tactics Pin	Taktik Broşu
+Talon Knife	Talon Bıçağı
+Talon Knife | Blue Steel	Mavi Çelik
+Talon Knife | Boreal Forest	Kuzey Ormanı
+Talon Knife | Case Hardened	Sertleştirilmiş Kasa
+Talon Knife | Crimson Web	Kızıl Ağ
+Talon Knife | Damascus Steel	Şam Çeliği
+Talon Knife | Fade	Solgun
+Talon Knife | Forest DDPAT	Orman DDPAT
+Talon Knife | Marble Fade	Solgun Mermer
+Talon Knife | Night Stripe	Gece Çizgisi
+Talon Knife | Rust Coat	Pas Kaplı
+Talon Knife | Safari Mesh	Safari Ağı
+Talon Knife | Scorched	Alazlanmış
+Talon Knife | Slaughter	Katliam
+Talon Knife | Stained	Lekeli
+Talon Knife | Tiger Tooth	Kaplan Dişi
+Talon Knife | Ultraviolet	Morötesi
+Talon Knife | Urban Masked	Gizli Şehir
+Team Roles Capsule	Takım Rolleri Kapsülü
+Tec-9 | Army Mesh	Ordu Ağı
+Tec-9 | Avalanche	Çığ
+Tec-9 | Bamboo Forest	Bambu Ormanı
+Tec-9 | Bamboozle	Kandırılmış
+Tec-9 | Banana Leaf	Muz Yaprağı
+Tec-9 | Blast From the Past	Geçmişten Bir Anı
+Tec-9 | Blue Blast	Mavi Patlama
+Tec-9 | Blue Titanium	Mavi Titanyum
+Tec-9 | Brass	Pirinç
+Tec-9 | Brother	Kardeş
+Tec-9 | Citric Acid	Sitrik Asit
+Tec-9 | Cracked Opal	Çatlamış Opal
+Tec-9 | Cut Out	Kesim
+Tec-9 | Flash Out	Flaş
+Tec-9 | Fubar	Tarumar
+Tec-9 | Fuel Injector	Yakıt Enjektörü
+Tec-9 | Groundwater	Yeraltı Suyu
+Tec-9 | Hades	Ölüler Diyarı
+Tec-9 | Ice Cap	Buz Şapka
+Tec-9 | Mummy's Rot	Kokuşmuş Mumya
+Tec-9 | Nuclear Threat	Nükleer Tehdit
+Tec-9 | Orange Murano	Turuncu Murano
+Tec-9 | Ossified	Kemikleşmiş
+Tec-9 | Perimeter	Çeper
+Tec-9 | Phoenix Chalk	Anka Tebeşiri
+Tec-9 | Raw Ceramic	Ham Seramik
+Tec-9 | Re-Entry	Yeniden Giriş
+Tec-9 | Rebel	İsyancı
+Tec-9 | Red Quartz	Kırmızı Kuvars
+Tec-9 | Remote Control	Uzaktan Kumanda
+Tec-9 | Rust Leaf	Pas Rengi Yaprak
+Tec-9 | Safety Net	Emniyet Ağı
+Tec-9 | Sandstorm	Kum Fırtınası
+Tec-9 | Slag	Cüruf
+Tec-9 | Terrace	Teras
+Tec-9 | Tiger Stencil	Kaplan Şablonu
+Tec-9 | Titanium Bit	Titanyum Matkap
+Tec-9 | Tornado	Kasırga
+Tec-9 | Toxic	Toksik
+Tec-9 | Urban DDPAT	Şehir DDPAT
+Tec-9 | VariCamo	Vari Kamuflaj
+Tec-9 | Whiteout	Beyaz Körlük
+The Boardroom Sticker Capsule	Toplantı Odası Çıkartma Kapsülü
+The Elite Mr. Muhlik | Elite Crew	Seçkin Bay Muhlik | Seçkin Tayfa
+Train Pin	Train Broşu
+Trapper Aggressor | Guerrilla Warfare	Saldırgan Avcı | Gerilla Savaşı
+Trapper | Guerrilla Warfare	Avcı | Gerilla Savaşı
+UMP-45 | Arctic Wolf	Kutup Kurdu
+UMP-45 | Blaze	Alev
+UMP-45 | Bone Pile	Kemik Yığını
+UMP-45 | Briefing	Talimat
+UMP-45 | Caramel	Karamel
+UMP-45 | Carbon Fiber	Karbon Fiber
+UMP-45 | Continuum	Süreklilik
+UMP-45 | Corporal	Onbaşı
+UMP-45 | Crime Scene	Suç Mahali
+UMP-45 | Crimson Foil	Kızıl Folyo
+UMP-45 | Day Lily	Gün Güzeli
+UMP-45 | Delusion	Yanılgı
+UMP-45 | Exposure	Teşhir
+UMP-45 | Facility Dark	Karanlık Tesis
+UMP-45 | Fade	Solgun
+UMP-45 | Fallout Warning	Atık Tehlikesi
+UMP-45 | Fragment	Leş Alıcı
+UMP-45 | Full Stop	Son Durak
+UMP-45 | Gold Bismuth	Altın Bizmut
+UMP-45 | Green Swirl	Yeşil Sarmal
+UMP-45 | Gunsmoke	Silah Dumanı
+UMP-45 | Houndstooth	Kazayağı
+UMP-45 | Indigo	Çivit
+UMP-45 | K.O. Factory	Nakavt Fabrikası
+UMP-45 | Labyrinth	Labirent
+UMP-45 | Late Night Transit	Gece Ulaşımı
+UMP-45 | Mechanism	Mekanizma
+UMP-45 | Metal Flowers	Metal Çiçekler
+UMP-45 | Minotaur's Labyrinth	Minotor'un Labirenti
+UMP-45 | Moonrise	Ay Doğumu
+UMP-45 | Motorized	Motorlu
+UMP-45 | Mudder	Çamurlu
+UMP-45 | Oscillator	Osilatör
+UMP-45 | Plastique	Plastik Patlayıcı
+UMP-45 | Primal Saber	İlkel Kılıç
+UMP-45 | Riot	Başkaldırı
+UMP-45 | Roadblock	Barikat
+UMP-45 | Scaffold	İskele
+UMP-45 | Scorched	Alazlanmış
+UMP-45 | Urban DDPAT	Şehir DDPAT
+UMP-45 | Warm Blooded	Sıcakkanlı
+UMP-45 | Wild Child	Yabani Çocuk
+USP-S | Alpine Camo	Alp Kamuflajı
+USP-S | Ancient Visions	Kadim Düşler
+USP-S | Black Lotus	Siyah Lotus
+USP-S | Bleeding Edge	Kanayan Kenar
+USP-S | Blood Tiger	Kan Kaplanı
+USP-S | Blueprint	Proje
+USP-S | Business Class	Ticari Sınıf
+USP-S | Caiman	Timsah
+USP-S | Check Engine	Motor Kontrol
+USP-S | Cortex	Kabuk
+USP-S | Dark Water	Kara Su
+USP-S | Desert Tactical	Çöl Taktikleri
+USP-S | Flashback	Anımsama
+USP-S | Forest Leaves	Orman Yaprakları
+USP-S | Guardian	Muhafız
+USP-S | Jawbreaker	Çene Kıran
+USP-S | Kill Confirmed	Leş Onaylandı
+USP-S | Lead Conduit	Kurşun Namlu
+USP-S | Monster Mashup	Canavar Çalışması
+USP-S | Night Ops	Gece Operasyonu
+USP-S | Orange Anolis	Turuncu Anolis
+USP-S | Overgrowth	Sarmaşık
+USP-S | Para Green	Asker Yeşili
+USP-S | Pathfinder	Kâşif
+USP-S | Purple DDPAT	Mor DDPAT
+USP-S | Road Rash	Kaza Çizikleri
+USP-S | Royal Blue	Kraliyet Mavisi
+USP-S | Royal Guard	Kraliyet Muhafızı
+USP-S | Silent Shot	Sessiz Atış
+USP-S | Sleeping Potion	Uyku İksiri
+USP-S | Spiral Glitch	Spiral Bozulma
+USP-S | Stainless	Paslanmaz
+USP-S | Target Acquired	Hedef Görüldü
+USP-S | The Traitor	Hain
+USP-S | Ticket to Hell	Cehenneme Bilet
+USP-S | Torque	Tork
+USP-S | Tropical Breeze	Tropikal Esinti
+USP-S | Whiteout	Beyaz Körlük
+Ursus Knife	Ursus Bıçağı
+Ursus Knife | Blue Steel	Mavi Çelik
+Ursus Knife | Boreal Forest	Kuzey Ormanı
+Ursus Knife | Case Hardened	Sertleştirilmiş Kasa
+Ursus Knife | Crimson Web	Kızıl Ağ
+Ursus Knife | Damascus Steel	Şam Çeliği
+Ursus Knife | Fade	Solgun
+Ursus Knife | Forest DDPAT	Orman DDPAT
+Ursus Knife | Marble Fade	Solgun Mermer
+Ursus Knife | Night Stripe	Gece Çizgisi
+Ursus Knife | Rust Coat	Pas Kaplı
+Ursus Knife | Safari Mesh	Safari Ağı
+Ursus Knife | Scorched	Alazlanmış
+Ursus Knife | Slaughter	Katliam
+Ursus Knife | Stained	Lekeli
+Ursus Knife | Tiger Tooth	Kaplan Dişi
+Ursus Knife | Ultraviolet	Morötesi
+Ursus Knife | Urban Masked	Gizli Şehir
+Valeria Phoenix Pin	Valeria Phoenix Broşu
+Victory Pin	Zafer Broşu
+Vortigaunt Pin	Vortigaunt Broşu
+Vypa Sista of the Revolution | Guerrilla Warfare	Devrimden Vypa Sista | Gerilla Savaşı
+Warhammer 40,000 Adeptus Astartes Sticker Capsule	Warhammer 40,000 Adeptus Astartes Çıkartma Kapsülü
+Warhammer 40,000 Imperium Sticker Capsule	Warhammer 40,000 Imperium Çıkartma Kapsülü
+Warhammer 40,000 Sticker Capsule	Warhammer 40,000 Çıkartma Kapsülü
+Warhammer 40,000 Traitor Astartes Sticker Capsule	Warhammer 40,000 Traitor Astartes Çıkartma Kapsülü
+Warhammer 40,000 Xenos Sticker Capsule	Warhammer 40,000 Xenos Çıkartma Kapsülü
+Welcome to the Clutch Pin	Clutch'a Hoş Geldiniz Broşu
+Wildfire Pin	Yaban Ateşi Broşu
+Winter Offensive Case Key	Kış Saldırısı Kasası Anahtarı
+Winter Offensive Weapon Case	Kış Saldırısı Silah Kasası
+X-Ray P250 Package	X Işını P250 Paketi
+XM1014 | Ancient Lore	Kadim Hikâye
+XM1014 | Banana Leaf	Muz Yaprağı
+XM1014 | Black Site	Gizli Üs
+XM1014 | Black Tie	Siyah Kravat
+XM1014 | Blaze Orange	Alev Turuncusu
+XM1014 | Blue Spruce	Mavi Ladin
+XM1014 | Blue Steel	Mavi Çelik
+XM1014 | Blue Tire	Mavi Tekerlek
+XM1014 | Bone Machine	Kemik Makinesi
+XM1014 | CaliCamo	Kali Kamuflaj
+XM1014 | Canvas Cloud	Bulutlu Tuval
+XM1014 | Charter	İmtiyaz
+XM1014 | Copperflage	Bakır Kamuflaj
+XM1014 | Elegant Vines	Zarif Sarmaşıklar
+XM1014 | Entombed	Gömülmüş
+XM1014 | Fallout Warning	Atık Tehlikesi
+XM1014 | Frost Borre	Buzlu Borre
+XM1014 | Grassland	Çayır
+XM1014 | Gum Wall Camo	Sakız Kamuflajı
+XM1014 | Halftone Shift	Ara Ton Geçişi
+XM1014 | Heaven Guard	Gökyüzü Muhafızı
+XM1014 | Hieroglyph	Hiyeroglifler
+XM1014 | Incinegator	Alev Timsahı
+XM1014 | Jungle	Orman
+XM1014 | Mockingbird	Alaycı Kuş
+XM1014 | Monster Melt	Eriyen Canavarlar
+XM1014 | Oxide Blaze	Oksit Alevi
+XM1014 | Quicksilver	Cıva
+XM1014 | Red Leather	Kırmızı Deri
+XM1014 | Red Python	Kırmızı Piton
+XM1014 | Run Run Run	Koş koş koş
+XM1014 | Scumbria	Uskumru
+XM1014 | Seasons	Mevsimler
+XM1014 | Slipstream	Pervane Rüzgarı
+XM1014 | Solitude	Issızlık
+XM1014 | Teclu Burner	Teclu Lambası
+XM1014 | Tranquility	Sükûnet
+XM1014 | Urban Perforated	Delikli Şehir
+XM1014 | VariCamo Blue	Mavi Vari Kamuflaj
+XM1014 | Watchdog	Bekçi Köpeği
+XM1014 | Zombie Offensive	Zombi Offensive
+Zeus x27 | Charged Up	Şarjlı
+Zeus x27 | Dragon Snore	Ejder Horlaması
+Zeus x27 | Earth Mandala	Toprak Desenli Mandala
+Zeus x27 | Electric Blue	Elektrik Mavisi
+Zeus x27 | Olympus	Olimpos
+Zeus x27 | Swamp DDPAT	Bataklık DDPAT
+eSports 2013 Case	eSports 2013 Kasası
+eSports 2013 Winter Case	eSports 2013 Kış Kasası
+eSports 2014 Summer Case	eSports 2014 Yaz Kasası
+eSports Key	eSports Anahtarı
+(Foil)	Parlak
+(Gold)	Altın
+(Glitter)	Parıltılı
