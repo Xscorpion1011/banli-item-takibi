@@ -1,5 +1,5 @@
 // İnternet yokken de açılsın diye sayfayı ve yazı tiplerini saklar. Itemler burada tutulmaz.
-const DEPO = 'banli-item-4';
+const DEPO = 'banli-item-5';
 const TEMEL = ['./', 'takvim.html', 'itemler.txt', 'turkce.txt', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {

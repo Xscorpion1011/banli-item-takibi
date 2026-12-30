@@ -98,7 +98,23 @@ li h3{font-size:22px}
 .teslim{margin:0 20px 18px;min-height:48px;border:0;border-radius:24px;background:#3d1021;color:#fdf3ec;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px}
 .teslim:hover{background:#561a30}
 #biten .ust{justify-content:flex-start;align-items:baseline;gap:4px 16px}
-@media(min-width:800px){#biten li:only-child{display:grid;grid-template-columns:minmax(0,1fr) 220px}#biten li:only-child .teslim{margin:0 24px 0 0;align-self:center}#biten li:only-child .is{grid-column:1/-1}}
+@media(min-width:800px){#biten li:only-child:not(.grup){display:grid;grid-template-columns:minmax(0,1fr) 220px}#biten li:only-child:not(.grup) .teslim{margin:0 24px 0 0;align-self:center}#biten li:only-child:not(.grup) .is{grid-column:1/-1}}
+/* Aynı satıcının itemleri tek kartta */
+ul:has(>.grup){align-items:start}
+.gb{padding:18px 20px 14px}
+.sr{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 16px;padding:16px 20px 8px;border-top:1px solid var(--cizgi)}
+.sr .halka{width:56px;height:56px;grid-row:auto}
+.sr .halka b{font-size:20px}
+.sr .halka span{font-size:12px}
+.sr .halka .ik{width:26px;height:26px}
+.sr h4{margin:0;font:500 19px/1.2 var(--bas);overflow-wrap:anywhere}
+.sr .zaman{margin-top:3px}
+.sn{color:var(--mute);font-size:15px;margin-top:4px;overflow-wrap:anywhere;white-space:pre-line}
+.si{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;margin-top:2px}
+.si button{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;color:var(--samp);font-size:15px;font-weight:500}
+.si button:hover{text-decoration:underline;text-underline-offset:3px}
+.si .teslim{margin:8px 0;padding:0 18px;border-radius:22px;background:#3d1021;color:#fdf3ec;font-weight:600}
+.si .teslim:hover{background:#561a30;text-decoration:none}
 .bos{color:var(--mute);max-width:60ch;padding:26px 0}
 details{border-top:1px solid var(--cizgi);margin-top:28px}
 summary{display:flex;align-items:center;gap:10px;min-height:60px;font:500 20px/1.2 var(--bas);cursor:pointer;list-style:none}
@@ -358,25 +374,41 @@ function kadran(x,n){
 
 /* Kartlar */
 const halka=(f,ic)=>`<div class="halka"><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="34" fill="none" stroke="currentColor" stroke-opacity=".14" stroke-width="4"/>${f?`<circle cx="38" cy="38" r="34" fill="none" stroke="var(--samp)" stroke-width="4" stroke-linecap="round" pathLength="100" stroke-dasharray="${(f*100).toFixed(1)} 100" transform="rotate(-90 38 38)"/>`:''}</svg><div>${ic}</div></div>`;
+const bittiYazi=(x,n)=>`${n-x.bitis<DK?'Az önce':kalan(n-x.bitis).slice(0,2).join(' ')+' önce'} bitti, ${tarih(x.bitis)}`;
+const waBag=(w,m)=>`<a target="_blank" rel="noopener" href="https://wa.me/${w}?text=${esc(encodeURIComponent(m))}">${ik('mesaj')}WhatsApp</a>`;
+const mesajYaz=(ad,bitti)=>`Selam, ${ad} için yazıyorum. `+(bitti?'Ban süresi bitti, teslim alabilir miyim?':'Banda son durum nedir?');
+const noDugme=x=>x.no?`<button type="button" class="no" data-is="kopya" title="Numarayı kopyala" aria-label="${esc(x.no)}, numarayı kopyala">${esc(x.no)}${ik('kopya')}</button>`:'';
+// Bu bölümde görünenden fazlası varsa hepsini gösteren düğme
+const ayniDugme=(x,adet)=>{const s=saticiSay.get(anahtar(x));return x.no&&s>adet&&anahtar({no:$('ara').value})!==anahtar(x)?`<button type="button" class="ayni" data-is="ayni">Bu satıcıdan toplam ${s} item</button>`:''};
+function grupKart(l,n){
+  const x=l[0], bitti=x.bitis<=n, ad=l.find(y=>y.satici)?.satici, w=wa(x.no);
+  return`<div class="gb" data-id="${esc(x.id)}"><h3>${ad?esc(ad):l.length+' item'}</h3><div class="kim">${noDugme(x)}${ad?`<span>${l.length} item</span>`:''}</div>${ayniDugme(x,l.length)}</div><div role="list">${l.map(y=>{
+    const [a,b]=kalan(Math.max(0,y.bitis-n));
+    return`<div class="sr" role="listitem" data-id="${esc(y.id)}">${bitti?halka(0,ik('tik')):halka(oran(y,n),`<b>${a}</b><span>${b}</span>`)}<div><h4>${esc(y.ad)}</h4><p class="zaman">${esc(bitti?bittiYazi(y,n):'Bitiş: '+tarih(y.bitis))}</p>${y.not?`<p class="sn">${esc(y.not)}</p>`:''}<div class="si">${bitti?`<button type="button" class="teslim" data-is="teslim">${ik('tik')}Teslim aldım</button>`:`<button type="button" data-is="hatirlat">${ik('zil')}Hatırlat</button>`}<button type="button" data-is="duzenle">${ik('kalem')}Düzenle</button></div></div></div>`}).join('')}</div><div class="is" data-id="${esc(x.id)}">${w?waBag(w,mesajYaz(l.map(y=>y.ad).join(', '),bitti)):''}<button type="button" data-is="ayniekle">${ik('arti')}Item ekle</button></div>`;
+}
+function grupla(l,on){
+  const m=new Map();
+  for(const x of l){const k=x.no?anahtar(x):x.id;m.has(k)?m.get(k).push(x):m.set(k,[x])}
+  return[...m].map(([k,v])=>v.length>1?{id:on+k,grup:v}:v[0]);
+}
 function kart(x,n){
   const bitti=x.bitis<=n, tes=x.durum==='teslim', w=wa(x.no), is=[];
-  const mesaj=bitti?`Selam, ${x.ad} için yazıyorum. Ban süresi bitti, teslim alabilir miyim?`:`Selam, ${x.ad} için yazıyorum. Banda son durum nedir?`;
   const [a,b]=kalan(Math.max(0,x.bitis-n));
   const zaman=tes?`${x.teslimT?new Date(x.teslimT).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'})+' günü teslim aldın':'Teslim aldın'}`
-    :bitti?`${n-x.bitis<DK?'Az önce':kalan(n-x.bitis).slice(0,2).join(' ')+' önce'} bitti, ${tarih(x.bitis)}`
+    :bitti?bittiYazi(x,n)
     :`Bitiş: ${tarih(x.bitis)}`;
-  if(!tes&&w)is.push(`<a target="_blank" rel="noopener" href="https://wa.me/${w}?text=${esc(encodeURIComponent(mesaj))}">${ik('mesaj')}WhatsApp</a>`);
+  if(!tes&&w)is.push(waBag(w,mesajYaz(x.ad,bitti)));
   if(!tes&&!bitti)is.push(`<button type="button" data-is="hatirlat">${ik('zil')}Hatırlat</button>`);
   if(tes)is.push(`<button type="button" data-is="geri">${ik('geri')}Listeye al</button>`);
   is.push(`<button type="button" data-is="duzenle">${ik('kalem')}Düzenle</button>`);
-  return`<div class="ic">${tes||bitti?halka(0,ik('tik')):halka(oran(x,n),`<b>${a}</b><span>${b}</span>`)}<h3>${esc(x.ad)}</h3><div class="kim">${x.no?`<button type="button" class="no" data-is="kopya" title="Numarayı kopyala" aria-label="${esc(x.no)}, numarayı kopyala">${esc(x.no)}${ik('kopya')}</button>`:''}${x.satici?`<span>${esc(x.satici)}</span>`:''}</div><p class="zaman">${esc(zaman)}</p>${x.not?`<p class="not">${esc(x.not)}</p>`:''}${!tes&&x.no&&saticiSay.get(anahtar(x))>1&&$('ara').value!==x.no?`<button type="button" class="ayni" data-is="ayni">Bu satıcıdan ${saticiSay.get(anahtar(x))} item</button>`:''}</div>${bitti&&!tes?`<button type="button" class="teslim" data-is="teslim">${ik('tik')}Teslim aldım</button>`:''}<div class="is">${is.join('')}</div>`;
+  return`<div class="ic">${tes||bitti?halka(0,ik('tik')):halka(oran(x,n),`<b>${a}</b><span>${b}</span>`)}<h3>${esc(x.ad)}</h3><div class="kim">${noDugme(x)}${x.satici?`<span>${esc(x.satici)}</span>`:''}</div><p class="zaman">${esc(zaman)}</p>${x.not?`<p class="not">${esc(x.not)}</p>`:''}${tes?'':ayniDugme(x,1)}</div>${bitti&&!tes?`<button type="button" class="teslim" data-is="teslim">${ik('tik')}Teslim aldım</button>`:''}<div class="is">${is.join('')}</div>`;
 }
 function esle(ul,liste,n){
   let once=null;
   for(const x of liste){
     let li=satirlar.get(x.id);
-    if(!li){li=document.createElement('li');li.dataset.id=x.id;satirlar.set(x.id,li)}
-    const h=kart(x,n);
+    if(!li){li=document.createElement('li');if(x.grup)li.className='grup';else li.dataset.id=x.id;satirlar.set(x.id,li)}
+    const h=x.grup?grupKart(x.grup,n):kart(x,n);
     if(li._h!==h){li.innerHTML=h;li._h=h}
     const yer=once?once.nextSibling:ul.firstChild;
     if(li!==yer)ul.insertBefore(li,yer);
@@ -392,7 +424,7 @@ function ciz(){
   const teslim=items.filter(x=>x.durum==='teslim').sort((a,b)=>(b.teslimT||0)-(a.teslimT||0));
   const sb=biten.filter(uyar), sk=bekleyen.filter(uyar), st=teslim.filter(uyar);
   saticiSay=new Map(); acik.forEach(x=>saticiSay.set(anahtar(x),(saticiSay.get(anahtar(x))||0)+1));
-  esle($('l-biten'),sb,n); esle($('l-bekleyen'),sk,n); esle($('l-teslim'),st,n);
+  esle($('l-biten'),grupla(sb,'b:'),n); esle($('l-bekleyen'),grupla(sk,'k:'),n); esle($('l-teslim'),st,n);
   $('biten').hidden=!sb.length; $('teslim').hidden=!st.length; $('bekleyen').hidden=!items.length;
   koy('teslim-b',`Teslim aldıkların (${st.length})`);
   const bos=sk.length?'':q?(sb.length||st.length?'Bekleyenler arasında eşleşen yok.':'Aramana uyan item yok.'):'Şu an ban bekleyen item yok.';
@@ -492,9 +524,10 @@ $('ara').oninput=ciz;
 
 document.addEventListener('click',async e=>{
   const is=e.target.closest('[data-is]')?.dataset.is; if(!is)return;
-  const x=items.find(i=>i.id===e.target.closest('li').dataset.id); if(!x)return;
+  const x=items.find(i=>i.id===e.target.closest('[data-id]')?.dataset.id); if(!x)return;
   const bekle=()=>col.doc(x.id).update({durum:'bekliyor',teslimT:0});
   if(is==='duzenle')ac(x.id);
+  if(is==='ayniekle')ac(null,{'f-no':x.no,'f-satici':items.find(i=>i.satici&&anahtar(i)===anahtar(x))?.satici});
   if(is==='ayni'){$('ara').value=x.no;ciz();($('biten').hidden?$('bekleyen'):$('biten')).scrollIntoView();bildir('Yalnız bu satıcının itemleri gösteriliyor.',()=>{$('ara').value='';ciz()})}
   if(is==='teslim')yaz(()=>col.doc(x.id).update({durum:'teslim',teslimT:Date.now()}),`${x.ad} teslim alındı.`,()=>yaz(bekle,`${x.ad} listeye döndü.`));
   if(is==='hatirlat')hatirlat(x);
